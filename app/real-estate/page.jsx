@@ -18,7 +18,7 @@ export const metadata = {
   title: 'Property Management Answering Service | Live Phone Answering',
   description:
     'Live answering for property teams. Our receptionists capture rental enquiries, record tenant maintenance details, and route calls using your instructions across every property you manage.',
-  alternates: { canonical: '/real-estate-answering-service' },
+  alternates: { canonical: '/real-estate' },
   // Kept out of search for now: noindex tells Google not to list the page,
   // while follow still lets it reach the linked pages. Remove this line (and
   // restore the route in app/sitemap.js) when the page should go public.
@@ -27,7 +27,7 @@ export const metadata = {
     type: 'website',
     siteName: 'LivePhoneAnswering',
     locale: 'en_US',
-    url: '/real-estate-answering-service',
+    url: '/real-estate',
     title: 'Property Management Answering Service',
     description:
       'A clear first response and a better next step — live receptionists handle tenant, owner and rental calls using your property call plan.',
@@ -58,7 +58,7 @@ const serviceSchema = {
   serviceType: 'Property management call answering and message handling',
   description:
     'Live receptionists answer calls for property managers and letting teams, capturing rental enquiries, tenant maintenance details and owner messages, then routing calls or delivering summaries using the instructions the business has agreed.',
-  url: `${BASE_URL}/real-estate-answering-service`,
+  url: `${BASE_URL}/real-estate`,
   areaServed: { '@type': 'Country', name: 'United States' },
   provider: {
     '@type': 'Organization',
@@ -75,8 +75,8 @@ export default function PropertyManagementPage() {
       <RatingsTrustBar label="Trusted by 5,000+ high-volume local businesses & multi-line front desks" />
       <PropertyBenefits />
       <PropertyServices />
-      <PropertyIntegrations />
       <PropertyHowItWorks />
+      <PropertyIntegrations />
       <PropertyWhyChooseUs />
       <PropertyReceptionist />
       <PlanPricing

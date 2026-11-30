@@ -20,7 +20,7 @@ export const metadata = {
   title: 'Franchise Answering Service | Live Phone Answering',
   description:
     'Franchise answering service for multi-location brands. Live receptionists answer in your brand name, capture customer enquiries, and route each request to the right franchise location.',
-  alternates: { canonical: '/franchise-answering-service' },
+  alternates: { canonical: '/franchise' },
   // Kept out of search for now: noindex tells Google not to list the page,
   // while follow still lets it reach the linked pages. Remove this line (and
   // restore the route in app/sitemap.js) when the page should go public.
@@ -29,7 +29,7 @@ export const metadata = {
     type: 'website',
     siteName: 'LivePhoneAnswering',
     locale: 'en_US',
-    url: '/franchise-answering-service',
+    url: '/franchise',
     title: 'Franchise Answering Service for Multi-Location Brands',
     description:
       'One brand voice, every location connected — live receptionists follow your approved greeting, territory routing and local call instructions.',
@@ -62,7 +62,7 @@ const pageSchema = [
     serviceType: 'Franchise call answering, territory routing and multi-location message handling',
     description:
       'Live receptionists answer calls for franchise networks using the brand-approved greeting, capture customer enquiries and appointment requests, then route each request to the responsible franchise location or capture a message using the instructions the brand has agreed.',
-    url: `${BASE_URL}/franchise-answering-service`,
+    url: `${BASE_URL}/franchise`,
     areaServed: { '@type': 'Country', name: 'United States' },
     provider: {
       '@type': 'Organization',
@@ -93,8 +93,8 @@ export default function FranchiseAnsweringServicePage() {
       <FranchiseRoles />
       <FranchiseBrandStandards />
       <FranchiseIntegrations />
-      <FranchiseIndustries />
       <FranchiseWhyChooseUs />
+      <FranchiseIndustries />
       <PlanPricing
         headingId="franchise-pricing-heading"
         descriptions={{

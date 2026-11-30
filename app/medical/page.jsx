@@ -20,7 +20,7 @@ export const metadata = {
   title: 'Medical Answering Service | Live Phone Answering',
   description:
     'Professional HIPAA-compliant medical answering service. Secure, 24/7 call handling for healthcare providers, clinics, and practices.',
-  alternates: { canonical: '/medical-answering-service' },
+  alternates: { canonical: '/medical' },
   openGraph: {
     type: 'website',
     siteName: 'LivePhoneAnswering',
@@ -31,7 +31,7 @@ export const metadata = {
     title: 'Medical Answering Service | Live Phone Answering',
     description:
       'Professional HIPAA-compliant medical answering service. Secure, 24/7 call handling for healthcare providers, clinics, and practices.',
-    url: '/medical-answering-service',
+    url: '/medical',
   },
   twitter: {
     card: 'summary_large_image',
@@ -53,7 +53,7 @@ const pageSchema = [
     serviceType: 'Medical call answering, appointment request handling and on-call routing',
     description:
       'Live receptionists answer calls for healthcare practices, capturing patient enquiries, appointment requests and practice messages, then routing calls or delivering summaries using the instructions the practice has approved.',
-    url: `${BASE_URL}/medical-answering-service`,
+    url: `${BASE_URL}/medical`,
     areaServed: { '@type': 'Country', name: 'United States' },
     provider: {
       '@type': 'Organization',
@@ -84,8 +84,8 @@ export default function MedicalAnsweringServicePage() {
       <MedicalIntegrations />
       <MedicalBenefits />
       <MedicalDepartments />
-      <MedicalReceptionist />
       <MedicalWhyChooseUs />
+      <MedicalReceptionist />
       <PlanPricing
         headingId="medical-pricing-heading"
         descriptions={{
