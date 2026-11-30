@@ -5,6 +5,7 @@
   "scripts": {
     "dev": "node scripts/dev.mjs",
     "build": "tailwindcss --postcss ./postcss.build.config.js -i ./styles/globals.src.css -o ./app/globals.css --minify && next build && node scripts/clean-export.mjs",
+    "build:local": "tailwindcss --postcss ./postcss.build.config.js -i ./styles/globals.src.css -o ./app/globals.css --minify && next build --webpack && node scripts/clean-export.mjs",
     "start": "next start"
   },
   "dependencies": {
