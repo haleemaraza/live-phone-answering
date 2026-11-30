@@ -13,7 +13,7 @@ const SERVICES = [
     eyebrow: 'Healthcare',
     title: 'Medical Answering',
     body: 'Compassionate, accurate message taking for medical practices and healthcare providers.',
-    href: '/medical-answering-service',
+    href: '/medical',
   },
   {
     eyebrow: 'Compliance & Security',

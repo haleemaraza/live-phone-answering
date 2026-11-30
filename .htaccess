@@ -12,6 +12,9 @@
     # below so the old path never reaches the .html rewrite.
     RewriteRule ^after-hours-answering-service/?$ /after-hours [R=301,L]
     RewriteRule ^overflow-call-answering/?$ /overflow-call-handling [R=301,L]
+    RewriteRule ^medical-answering-service/?$ /medical [R=301,L]
+    RewriteRule ^franchise-answering-service/?$ /franchise [R=301,L]
+    RewriteRule ^real-estate-answering-service/?$ /real-estate [R=301,L]
 
     # /index.html -> /
     RewriteCond %{THE_REQUEST} \s/+index\.html[\s?] [NC]

@@ -126,7 +126,7 @@ export default function SiteFooter() {
             <ul className="space-y-4">
               {[
                 { href: '/industries-served', label: 'Real Estate' },
-                { href: '/medical-answering-service', label: 'Medical' },
+                { href: '/medical', label: 'Medical' },
                 { href: '/industries-served', label: 'Franchise' },
                 { href: '/industries-served', label: 'Attorney' },
                 { href: '/industries-served', label: 'Hotel' },

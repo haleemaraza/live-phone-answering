@@ -54,7 +54,7 @@ const breadcrumbSchema = {
       '@type': 'ListItem',
       position: CRUMBS.length + 1,
       name: 'Healthcare',
-      item: 'https://livephoneanswering.com/medical-answering-service',
+      item: 'https://livephoneanswering.com/medical',
     },
   ],
 }

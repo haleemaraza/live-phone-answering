@@ -52,7 +52,7 @@ const breadcrumbSchema = {
       '@type': 'ListItem',
       position: CRUMBS.length + 1,
       name: 'Franchise Answering',
-      item: 'https://livephoneanswering.com/franchise-answering-service',
+      item: 'https://livephoneanswering.com/franchise',
     },
   ],
 }

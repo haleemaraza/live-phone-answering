@@ -48,7 +48,7 @@ const breadcrumbSchema = {
       '@type': 'ListItem',
       position: CRUMBS.length + 1,
       name: 'Property Management',
-      item: 'https://livephoneanswering.com/real-estate-answering-service',
+      item: 'https://livephoneanswering.com/real-estate',
     },
   ],
 }
