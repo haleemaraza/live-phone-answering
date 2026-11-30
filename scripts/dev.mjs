@@ -24,10 +24,17 @@ const tailwind = run('tailwind', [
   './styles/globals.src.css',
   '-o',
   './app/globals.css',
+  // --minify matches what `npm run build` writes, so running the dev server
+  // does not leave app/globals.css showing a 7,000-line diff in git.
+  '--minify',
   '--watch',
 ])
 
-const next = run('next', ['next', 'dev'])
+// --webpack here is local-only: Turbopack has no native binding on some
+// machines ("Turbopack is not supported on this platform"), which stops the dev
+// server from starting at all. The deploy is unaffected — the build host runs
+// `npm run build`, which still uses `next build` with Turbopack.
+const next = run('next', ['next', 'dev', '--webpack'])
 
 for (const signal of ['SIGINT', 'SIGTERM']) {
   process.on(signal, () => {
