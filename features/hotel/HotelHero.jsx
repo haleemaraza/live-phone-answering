@@ -37,7 +37,7 @@ const breadcrumbSchema = {
       '@type': 'ListItem',
       position: CRUMBS.length + 1,
       name: 'Hotels',
-      item: 'https://livephoneanswering.com/hotel-answering-service',
+      item: 'https://livephoneanswering.com/hotel',
     },
   ],
 }

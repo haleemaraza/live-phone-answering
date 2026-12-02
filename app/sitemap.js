@@ -20,7 +20,7 @@ const ROUTES = [
   // { path: '/order-taking', changeFrequency: 'monthly', priority: 0.9 },
   // { path: '/real-estate', changeFrequency: 'monthly', priority: 0.9 },
   // { path: '/franchise', changeFrequency: 'monthly', priority: 0.9 },
-  // { path: '/hotel-answering-service', changeFrequency: 'monthly', priority: 0.9 },
+  // { path: '/hotel', changeFrequency: 'monthly', priority: 0.9 },
   { path: '/about-us', changeFrequency: 'monthly', priority: 0.8 },
   { path: '/industries-served', changeFrequency: 'monthly', priority: 0.8 },
   { path: '/how-it-works', changeFrequency: 'monthly', priority: 0.8 },
