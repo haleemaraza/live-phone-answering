@@ -60,8 +60,11 @@ export async function generateMetadata({ params }) {
   }
 
   return {
-    // metaTitle lets a post use a shorter search-results title than its H1.
-    title: `${post.metaTitle ?? post.title} | Live Phone Answering`,
+    // metaTitle is the finished search-results title and is used verbatim: the
+    // ones written for these posts already run 49-61 characters, so appending
+    // the brand would push every one past where Google truncates. A post with
+    // no metaTitle falls back to its H1, which is short enough to carry it.
+    title: post.metaTitle ?? `${post.title} | Live Phone Answering`,
     description: post.description,
     alternates: { canonical: url },
     // Blog posts are kept out of search for now. follow stays on so the links
@@ -85,6 +88,36 @@ export async function generateMetadata({ params }) {
       images: [image.url],
     },
   }
+}
+
+// One list box, numbered when the copy counts things off and ticked otherwise.
+// Shared by sections and by the H3 blocks inside them.
+function ArticleList({ list }) {
+  return (
+    <div className="mt-6 rounded-2xl border border-gray-200/70 bg-[#f7fbf5] p-6 sm:p-7">
+      {list.title && <p className="font-bold text-[#34414A]">{list.title}</p>}
+      {list.ordered ? (
+        <ol className="mt-4 list-decimal space-y-3 pl-5 marker:font-bold marker:text-[#8CA365]">
+          {list.items.map((item) => (
+            <li key={item} className="pl-1 leading-relaxed text-gray-600">
+              {item}
+            </li>
+          ))}
+        </ol>
+      ) : (
+        <ul className="mt-4 list-none space-y-3">
+          {list.items.map((item) => (
+            <li
+              key={item}
+              className="icon-mask icon-check [--icon-size:1.125rem] flex gap-3 leading-relaxed text-gray-600 before:mt-1 before:text-[#8CA365]"
+            >
+              {item}
+            </li>
+          ))}
+        </ul>
+      )}
+    </div>
+  )
 }
 
 export default async function BlogPostPage({ params }) {
@@ -131,7 +164,9 @@ export default async function BlogPostPage({ params }) {
     },
   ]
 
-  const related = BLOG_POSTS.filter((item) => item.slug !== post.slug)
+  // Capped at three so the three-up grid below always fills its row, however
+  // many posts exist.
+  const related = BLOG_POSTS.filter((item) => item.slug !== post.slug).slice(0, 3)
 
   return (
     <main className="w-full">
@@ -246,21 +281,37 @@ export default async function BlogPostPage({ params }) {
                   </h3>
                 )}
 
-                {section.list && (
-                  <div className="mt-6 rounded-2xl border border-gray-200/70 bg-[#f7fbf5] p-6 sm:p-7">
-                    {section.list.title && <p className="font-bold text-[#34414A]">{section.list.title}</p>}
-                    <ul className="mt-4 list-none space-y-3">
-                      {section.list.items.map((item) => (
-                        <li
-                          key={item}
-                          className="icon-mask icon-check [--icon-size:1.125rem] flex gap-3 leading-relaxed text-gray-600 before:mt-1 before:text-[#8CA365]"
-                        >
-                          {item}
-                        </li>
-                      ))}
-                    </ul>
+                {/* `list` takes one list or several, and runs before the H3
+                    blocks below: a section that lists its points and then
+                    expands one of them needs the list first. */}
+                {(Array.isArray(section.list) ? section.list : section.list ? [section.list] : []).map((list) => (
+                  <ArticleList key={list.title ?? list.items[0]} list={list} />
+                ))}
+
+                {/* Several H3 blocks under one H2, each with its own copy. */}
+                {section.subsections?.map((sub) => (
+                  <div key={sub.heading} className="mt-7">
+                    <h3 className="text-xl font-bold leading-snug text-[#34414A] sm:text-2xl">{sub.heading}</h3>
+                    {sub.paragraphs?.map((paragraph) => (
+                      <p
+                        key={paragraph.slice(0, 40)}
+                        className="mt-3 text-base leading-relaxed text-gray-600 sm:text-lg"
+                      >
+                        {paragraph}
+                      </p>
+                    ))}
+                    {sub.list && <ArticleList list={sub.list} />}
+                    {/* Paragraphs that close an H3 block after its list. */}
+                    {sub.outro?.map((paragraph) => (
+                      <p
+                        key={paragraph.slice(0, 40)}
+                        className="mt-4 text-base leading-relaxed text-gray-600 sm:text-lg"
+                      >
+                        {paragraph}
+                      </p>
+                    ))}
                   </div>
-                )}
+                ))}
 
                 {/* Optional comparison table. Scrolls sideways on phones
                     instead of squeezing the columns unreadably. */}
@@ -293,6 +344,13 @@ export default async function BlogPostPage({ params }) {
                     </table>
                   </div>
                 )}
+
+                {/* Paragraphs that close a section after its list or H3 blocks. */}
+                {section.outro?.map((paragraph) => (
+                  <p key={paragraph.slice(0, 40)} className="mt-4 text-base leading-relaxed text-gray-600 sm:text-lg">
+                    {paragraph}
+                  </p>
+                ))}
               </section>
             ))}
 
