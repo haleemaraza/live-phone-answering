@@ -60,7 +60,8 @@ export async function generateMetadata({ params }) {
   }
 
   return {
-    title: `${post.title} | Live Phone Answering`,
+    // metaTitle lets a post use a shorter search-results title than its H1.
+    title: `${post.metaTitle ?? post.title} | Live Phone Answering`,
     description: post.description,
     alternates: { canonical: url },
     // Blog posts are kept out of search for now. follow stays on so the links
@@ -217,6 +218,17 @@ export default async function BlogPostPage({ params }) {
             </nav>
 
             <div>
+            {/* Optional lede: the paragraphs that sit under the H1, before the
+                first section heading. */}
+            {post.intro?.map((paragraph) => (
+              <p
+                key={paragraph.slice(0, 40)}
+                className="mb-4 text-base leading-relaxed text-gray-600 sm:text-lg"
+              >
+                {paragraph}
+              </p>
+            ))}
+
             {post.sections.map((section) => (
               <section key={section.heading} className="mt-10 first:mt-0 scroll-mt-28" id={slugify(section.heading)}>
                 <h2 className="border-l-4 border-[#8CA365] pl-4 text-2xl sm:text-3xl font-bold leading-snug text-[#34414A]">
@@ -227,9 +239,16 @@ export default async function BlogPostPage({ params }) {
                     {paragraph}
                   </p>
                 ))}
+                {/* Optional H3 under the section's H2. */}
+                {section.subheading && (
+                  <h3 className="mt-7 text-xl font-bold leading-snug text-[#34414A] sm:text-2xl">
+                    {section.subheading}
+                  </h3>
+                )}
+
                 {section.list && (
                   <div className="mt-6 rounded-2xl border border-gray-200/70 bg-[#f7fbf5] p-6 sm:p-7">
-                    <p className="font-bold text-[#34414A]">{section.list.title}</p>
+                    {section.list.title && <p className="font-bold text-[#34414A]">{section.list.title}</p>}
                     <ul className="mt-4 list-none space-y-3">
                       {section.list.items.map((item) => (
                         <li
@@ -240,6 +259,38 @@ export default async function BlogPostPage({ params }) {
                         </li>
                       ))}
                     </ul>
+                  </div>
+                )}
+
+                {/* Optional comparison table. Scrolls sideways on phones
+                    instead of squeezing the columns unreadably. */}
+                {section.table && (
+                  <div className="mt-6 overflow-x-auto rounded-2xl border border-gray-200/70">
+                    <table className="w-full min-w-[34rem] border-collapse text-left text-sm sm:text-base">
+                      <thead>
+                        <tr className="bg-[#f2f9ee]">
+                          {section.table.columns.map((column) => (
+                            <th key={column} scope="col" className="px-5 py-3.5 font-bold text-[#34414A]">
+                              {column}
+                            </th>
+                          ))}
+                        </tr>
+                      </thead>
+                      <tbody className="divide-y divide-gray-200/70">
+                        {section.table.rows.map((row) => (
+                          <tr key={row[0]} className="align-top">
+                            <th scope="row" className="px-5 py-4 font-bold text-[#34414A]">
+                              {row[0]}
+                            </th>
+                            {row.slice(1).map((cell, index) => (
+                              <td key={section.table.columns[index + 1]} className="px-5 py-4 leading-relaxed text-gray-600">
+                                {cell}
+                              </td>
+                            ))}
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
                   </div>
                 )}
               </section>

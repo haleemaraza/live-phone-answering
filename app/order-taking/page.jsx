@@ -90,13 +90,13 @@ export default function OrderTakingPage() {
       <RatingsTrustBar label="Trusted by 5,000+ high-volume local businesses & multi-line front desks" />
       <OrderTakingServices />
       <OrderTakingHowItWorks />
-      <OrderRecord />
       <OrderCatalogueRules />
-      <OrderTakingIntegrations />
       <OrderTakingBenefits />
       <OrderBusinessTypes />
+      <OrderTakingIntegrations />
       <OrderTakingReceptionist />
       <OrderTakingWhyChooseUs />
+      <OrderRecord />
       <PlanPricing
         headingId="order-taking-pricing-heading"
         descriptions={{

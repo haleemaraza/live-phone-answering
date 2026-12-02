@@ -21,7 +21,7 @@ export const metadata = {
   title: 'Hotel Answering Service for Reservations & Guest Calls | Live Phone Answering',
   description:
     'Hotel answering service for reservation enquiries and guest calls. Live receptionists answer in your property name, share approved hotel information and pass guest requests to your team.',
-  alternates: { canonical: '/hotel-answering-service' },
+  alternates: { canonical: '/hotel' },
   // Kept out of search for now: noindex tells Google not to list the page,
   // while follow still lets it reach the linked pages. Remove this line (and
   // restore the route in app/sitemap.js) when the page should go public.
@@ -30,7 +30,7 @@ export const metadata = {
     type: 'website',
     siteName: 'LivePhoneAnswering',
     locale: 'en_US',
-    url: '/hotel-answering-service',
+    url: '/hotel',
     title: 'Hotel Answering Service for Reservations and Guest Calls',
     description:
       'A welcoming answer when your front desk needs cover — reservation enquiries, approved property answers and guest messages handled on your instructions.',
@@ -63,7 +63,7 @@ const pageSchema = [
     serviceType: 'Hotel reservation enquiry handling and guest call answering',
     description:
       "Live receptionists answer calls for hotels using the property's approved greeting, capture reservation enquiries and booking change requests, answer approved property questions, and pass guest messages to the designated hotel contact under the instructions the property has agreed.",
-    url: `${BASE_URL}/hotel-answering-service`,
+    url: `${BASE_URL}/hotel`,
     areaServed: { '@type': 'Country', name: 'United States' },
     provider: {
       '@type': 'Organization',
