@@ -95,8 +95,8 @@ export default function HotelAnsweringServicePage() {
       <HotelIntegrations />
       <HotelBenefits />
       <HotelPropertyTypes />
-      <HotelReceptionist />
       <HotelWhyChooseUs />
+      <HotelReceptionist />
       <PlanPricing
         headingId="hotel-pricing-heading"
         descriptions={{

@@ -91,8 +91,8 @@ export default function MessageTakingPage() {
       <MessageTakingHowItWorks />
       <MessageSample />
       <MessageTakingIntegrations />
-      <MessageTakingReceptionist />
       <MessageTakingWhyChooseUs />
+      <MessageTakingReceptionist />
       <PlanPricing
         headingId="message-taking-pricing-heading"
         descriptions={{
