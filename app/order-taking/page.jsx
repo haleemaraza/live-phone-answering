@@ -93,8 +93,8 @@ export default function OrderTakingPage() {
       <OrderCatalogueRules />
       <OrderTakingBenefits />
       <OrderBusinessTypes />
-      <OrderTakingIntegrations />
       <OrderTakingReceptionist />
+      <OrderTakingIntegrations />
       <OrderTakingWhyChooseUs />
       <OrderRecord />
       <PlanPricing

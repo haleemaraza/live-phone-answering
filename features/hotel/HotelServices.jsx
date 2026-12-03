@@ -90,12 +90,7 @@ export default function HotelServices() {
               key={service.title}
               className="relative flex h-full flex-col rounded-xl border border-gray-300/50 bg-[#fff] p-5 sm:p-6"
             >
-              <span
-                aria-hidden="true"
-                className="absolute right-5 top-5 text-sm font-bold text-gray-600 sm:right-6 sm:top-6"
-              >
-                {String(index + 1).padStart(2, '0')}
-              </span>
+             
 
               <span
                 className={`icon-mask ${service.icon} [--icon-size:1.7rem] flex h-12 w-12 items-center justify-center rounded-lg bg-[#eef2e6] text-[#1b4332]`}
