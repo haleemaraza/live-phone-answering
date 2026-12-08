@@ -90,6 +90,15 @@ repo root. **Edit both.** It provides:
 - 301s for routes that were renamed after going live:
   `/after-hours-answering-service` → `/after-hours`,
   `/overflow-call-answering` → `/overflow-call-handling`
+- 301s to the homepage for WordPress leftovers (`/feed/`, `/*/feed/`,
+  `/wp-admin/…`, `/wp-json/…`, `/wp-login.php`, `/xmlrpc.php`,
+  `/wp-content/…`, `/wp-includes/…`). The site ran on WordPress before the
+  static rebuild and Search Console still reports Google re-crawling these.
+  None has an equivalent page, so the homepage is the only sensible target.
+  Note that `/about-us.html` is **not** in this group: the generic `.html`
+  rule already sends it to `/about-us`, which is the matching page and keeps
+  its ranking. Sending a page with a real equivalent to the homepage instead
+  reads as a soft 404 to Google and throws that ranking away.
 - `ErrorDocument 404 /404.html`, compression, cache headers
 
 If clean URLs 404 after an upload, `.htaccess` did not get uploaded — FTP clients
