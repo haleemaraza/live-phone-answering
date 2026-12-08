@@ -17,6 +17,18 @@
     RewriteRule ^real-estate-answering-service/?$ /real-estate [R=301,L]
     RewriteRule ^hotel-answering-service/?$ /hotel [R=301,L]
 
+    # WordPress leftovers. The site ran on WordPress before the static rebuild,
+    # so Google still has these in its index and keeps re-crawling them. None of
+    # them has an equivalent page now, so they go to the homepage instead of
+    # 404ing. These run before the .html rules below; no real route matches them.
+    RewriteRule ^feed/?$ / [R=301,L]
+    RewriteRule ^.+/feed/?$ / [R=301,L]
+    RewriteRule ^wp-admin(/.*)?$ / [R=301,L]
+    RewriteRule ^wp-json(/.*)?$ / [R=301,L]
+    RewriteRule ^wp-(login|cron|signup|trackback)\.php$ / [R=301,L]
+    RewriteRule ^xmlrpc\.php$ / [R=301,L]
+    RewriteRule ^wp-(content|includes)/.*$ / [R=301,L]
+
     # /index.html -> /
     RewriteCond %{THE_REQUEST} \s/+index\.html[\s?] [NC]
     RewriteRule ^ / [R=301,L]
