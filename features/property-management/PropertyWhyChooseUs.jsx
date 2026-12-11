@@ -3,33 +3,33 @@ import Link from 'next/link'
 const REASONS = [
   {
     icon: 'icon-sliders',
-    title: 'A Call Plan for Your Portfolio',
-    body: 'Set greetings, intake questions and contacts for each property. Give tenant, owner and rental enquiries a defined route from the first call.',
+    title: 'A Call Plan Designed Around Your Properties',
+    body: 'Set up individual greetings, questions and contact details for each property. Make sure rental enquiries, tenant calls and owner messages reach the right people.',
   },
   {
     icon: 'icon-list-check',
-    title: 'Escalation Rules You Define',
-    body: 'Agree what needs your on-call team, who to contact first and which backup route to follow. Your approved instructions guide each step.',
+    title: 'Escalation Rules Set by Your Team',
+    body: 'Decide which calls need immediate attention, who should receive them and which backup contact to use. Our receptionists follow the instructions you provide.',
   },
   {
     icon: 'icon-report',
-    title: 'Clear, Consistent Call Records',
-    body: 'Receive property and unit details, the reason for calling and the action taken. See which contacts were attempted and the handoff status.',
+    title: 'Clear Records of Every Call',
+    body: 'Get useful information about the caller, property, unit number and reason for calling. You can also see which contacts were reached and what happened next.',
   },
   {
     icon: 'icon-phone-forward',
-    title: 'An Agreed Handoff Process',
-    body: 'Define when to send a message or attempt a transfer. Set the fallback for unavailable contacts so the next step is clear.',
+    title: 'A Clear Process for Passing Calls to Your Team',
+    body: "Decide when we should send a message and when we should attempt a call transfer. If someone isn’t available, we’ll follow your agreed backup process.",
   },
   {
     icon: 'icon-layers',
-    title: 'Setup Around Your Workflow',
-    body: 'Review call forwarding, message destinations and any software tasks before launch. Confirm the supported options and test the agreed routes.',
+    title: 'Setup That Fits Your Existing Workflow',
+    body: "We’ll review your phone forwarding, message delivery and required software tasks before getting started. Available options are confirmed and agreed call routes are tested.",
   },
   {
     icon: 'icon-pencil-circle',
-    title: 'Instructions That Stay Current',
-    body: 'Review property details, approved answers and on-call contacts as your portfolio changes. Keep the call plan aligned with your team.',
+    title: 'Updated Instructions as Your Business Changes',
+    body: 'When you add properties, change contacts or update your procedures, your call instructions can be reviewed too. This helps keep your reception support in line with your current operations.',
   },
 ]
 
@@ -40,22 +40,22 @@ export default function PropertyWhyChooseUs() {
         <div className="grid grid-cols-1 items-start gap-6 lg:grid-cols-[minmax(0,1.1fr)_minmax(0,1fr)] lg:gap-14">
           <div>
             <p className="icon-mask icon-shield-check [--icon-size:1rem] inline-flex items-center gap-2 bg-white/10 text-[#a8c47d] rounded-full text-sm font-semibold px-4 py-1.5">
-              Why choose Live Phone Answering
+              Why choose to work with us
             </p>
             <h2
               id="property-why-heading"
               className="mt-4 text-3xl sm:text-4xl md:text-5xl font-bold leading-[1.12] tracking-tight text-white"
             >
-              Why Choose Us for{' '}
+              Property Management Answering{' '}
               <br />
-              Property Management{' '}
+              Support Built Around{' '}
               <br />
-              Answering?
+              Your Business
             </h2>
           </div>
           <p className="text-lg leading-relaxed text-white/70 lg:pt-14">
-            Your portfolio has its own properties, contacts and priorities. We build the call plan around those details
-            so your team receives a useful handoff.
+            We learn how your team operates and create a call handling process that makes it easier to manage incoming
+            calls and follow up on important requests.
           </p>
         </div>
 
@@ -75,10 +75,10 @@ export default function PropertyWhyChooseUs() {
         <div className="mt-9 flex flex-col items-start gap-5 border-t border-[#8CA365]/60 pt-6 sm:flex-row sm:items-center sm:justify-between">
           <p>
             <span className="block text-[1.4rem] font-extrabold text-white">
-              Your portfolio. Your process. A clearer handoff.
+              Your properties. Your way of working. A more organized way to handle calls.
             </span>
             <span className="mt-1 block text-lg text-white/70">
-              Let&rsquo;s define how tenant, owner and rental calls reach your team.
+              Let&rsquo;s create a call plan that works for your tenants, owners and rental enquiries.
             </span>
           </p>
 

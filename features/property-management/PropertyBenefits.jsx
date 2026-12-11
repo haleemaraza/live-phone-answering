@@ -5,23 +5,23 @@ import Link from 'next/link'
 const BENEFITS = [
   {
     icon: 'icon-home',
-    title: 'Capture more rental enquiries',
-    body: 'Collect property interest, move-in plans and callback details when your leasing team is busy or away.',
+    title: 'Book More Rental Enquiries',
+    body: "Don’t let potential tenants slip away when your leasing team is busy. Our receptionists collect the caller’s name, contact information, property of interest and expected move-in date. Your leasing team receives these details and has the information needed to follow up with interested prospects.",
   },
   {
     icon: 'icon-report',
-    title: 'Easier maintenance follow-up',
-    body: 'Receive consistent details about the property, unit and reported issue so your team can plan the next step.',
+    title: 'Keep Maintenance Requests Organized',
+    body: 'Get clear information about the building, unit and reported problem. Our receptionists ask the questions you approve and record the details of each request. This gives your team a clearer picture of the problem and helps maintenance staff understand what needs attention.',
   },
   {
     icon: 'icon-chat',
-    title: 'A helpful first response',
-    body: 'Give tenants, owners and prospects a real person who listens, records their needs and explains the approved next step.',
+    title: 'Give Every Caller a Helpful Response',
+    body: 'Sending every caller to voicemail can make your business harder to reach and create unnecessary frustration. Our receptionists provide approved information, take messages or direct callers to the right person. This gives people a reliable first point of contact, even when your office is busy.',
   },
   {
     icon: 'icon-sliders',
-    title: 'Consistency across your portfolio',
-    body: 'Use property-specific greetings, approved answers and contact routes to keep call handling consistent across buildings.',
+    title: 'Manage Calls Across Multiple Properties',
+    body: 'Provide separate instructions for each property, including its contact information, common questions and escalation contacts. Our receptionists use these details to identify the property and collect the right information. This helps your team manage incoming calls more consistently across its portfolio.',
   },
 ]
 
@@ -31,19 +31,19 @@ export default function PropertyBenefits() {
       <div className="site-container">
         <div className="mx-auto max-w-3xl text-center">
           <p className="icon-mask icon-smile [--icon-size:1rem] inline-flex items-center gap-2 bg-[#8CA365]/10 text-[#5f7a3a] rounded-full text-sm font-semibold px-4 py-1.5">
-            Benefits for property teams
+            Benefits for property management teams
           </p>
           <h2
             id="property-benefits-heading"
             className="mt-4 text-3xl sm:text-4xl md:text-5xl font-bold leading-[1.14] tracking-tight text-[#1b4332]"
           >
-            More Time for Properties.{' '}
+            Spend More Time Managing Properties.{' '}
             <br />
-            Better Communication for Every Caller.
+            Give Every Caller Better Support.
           </h2>
           <p className="mt-3 text-lg leading-relaxed text-gray-600">
-            Support tenants, capture rental enquiries and keep maintenance messages organized while your team focuses
-            on managing properties.
+            Our team handles tenant questions, rental enquiries, maintenance requests and owner communications, keeps
+            important details organized and gives your team more time to focus on its work.
           </p>
         </div>
 
@@ -63,13 +63,13 @@ export default function PropertyBenefits() {
             </span>
             <figcaption className="bg-[#1d4b37] px-6 py-6">
               <span className="block text-[1.35rem] font-extrabold leading-tight text-white">
-                More time to manage{' '}
+                Spend more time managing{' '}
                 <br />
                 your properties
               </span>
               <span className="mt-2 block text-base leading-relaxed text-white/70">
-                Let receptionists handle routine call intake while your team focuses on inspections, tenant
-                relationships and day-to-day property operations.
+                Let our receptionists handle incoming calls while your team takes care of inspections, tenant
+                relationships and everyday property management tasks.
               </span>
               <span className="mt-5 flex items-center gap-4 border-t border-white/15 pt-4">
                 <span
@@ -77,7 +77,7 @@ export default function PropertyBenefits() {
                   aria-hidden="true"
                 ></span>
                 <span className="text-[0.62rem] font-bold uppercase tracking-[0.16em] text-[#a8c47d]">
-                  Support for your property team
+                  Support that makes your team&rsquo;s work easier
                 </span>
               </span>
             </figcaption>
@@ -102,7 +102,7 @@ export default function PropertyBenefits() {
 
         <div className="mt-5 flex flex-col items-start gap-5 rounded-xl bg-[#eef0e6] px-6 py-5 sm:flex-row sm:items-center sm:justify-between">
           <p className="text-[1.15rem] font-extrabold text-[#1b4332]">
-            Keep your property team focused. Keep callers informed.
+            Give your team more time to manage properties. Keep tenants and prospects informed.
           </p>
           <Link
             prefetch={false}
