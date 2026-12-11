@@ -6,18 +6,21 @@ import PropertyIntegrations from '@/features/property-management/PropertyIntegra
 import PropertyHowItWorks from '@/features/property-management/PropertyHowItWorks'
 import PropertyWhyChooseUs from '@/features/property-management/PropertyWhyChooseUs'
 import PropertyReceptionist from '@/features/property-management/PropertyReceptionist'
+import PropertyGrowth from '@/features/property-management/PropertyGrowth'
 import PlanPricing from '@/components/PlanPricing'
 import Testimonials from '@/components/Testimonials'
 import FaqSection from '@/components/FaqSection'
 import ContactFormSection from '@/components/ContactFormSection'
-import { homeFaq } from '@/components/faq-content'
+import { propertyFaq } from '@/components/faq-content'
 
 const BASE_URL = 'https://livephoneanswering.com'
 
 export const metadata = {
-  title: 'Property Management Answering Service | Live Phone Answering',
+  // Used verbatim: at 49 characters the written title already fills the search
+  // result, so appending the brand would push it past where Google truncates.
+  title: 'Real Estate Property Management Answering Service',
   description:
-    'Live answering for property teams. Our receptionists capture rental enquiries, record tenant maintenance details, and route calls using your instructions across every property you manage.',
+    'A real estate property management answering virtual receptionist helps you stay available even when your office is closed. 24/7 support for your back office.',
   alternates: { canonical: '/real-estate' },
   // Kept out of search for now: noindex tells Google not to list the page,
   // while follow still lets it reach the linked pages. Remove this line (and
@@ -28,9 +31,9 @@ export const metadata = {
     siteName: 'LivePhoneAnswering',
     locale: 'en_US',
     url: '/real-estate',
-    title: 'Property Management Answering Service',
+    title: 'Real Estate Property Management Answering Service',
     description:
-      'A clear first response and a better next step — live receptionists handle tenant, owner and rental calls using your property call plan.',
+      'Your tenants call. We make sure someone answers. Live receptionists handle tenant, owner and rental calls using your property call plan.',
     images: [
       {
         url: '/images/Phone Answering Services.webp',
@@ -42,31 +45,43 @@ export const metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Property Management Answering Service',
+    title: 'Real Estate Property Management Answering Service',
     description:
-      'A clear first response and a better next step — live receptionists handle tenant, owner and rental calls using your property call plan.',
+      'Your tenants call. We make sure someone answers. Live receptionists handle tenant, owner and rental calls using your property call plan.',
     images: ['/images/Phone Answering Services.webp'],
   },
 }
 
 // Describes the offering itself, which is what makes the page eligible for a
-// service result rather than a plain blue link.
-const serviceSchema = {
-  '@context': 'https://schema.org',
-  '@type': 'Service',
-  name: 'Property Management Answering Service',
-  serviceType: 'Property management call answering and message handling',
-  description:
-    'Live receptionists answer calls for property managers and letting teams, capturing rental enquiries, tenant maintenance details and owner messages, then routing calls or delivering summaries using the instructions the business has agreed.',
-  url: `${BASE_URL}/real-estate`,
-  areaServed: { '@type': 'Country', name: 'United States' },
-  provider: {
-    '@type': 'Organization',
-    name: 'LivePhoneAnswering',
-    url: BASE_URL,
-    telephone: '+1-857-453-1055',
+// service result rather than a plain blue link. The FAQ block is generated
+// from the same data the page renders, so the two cannot drift apart.
+const pageSchema = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Service',
+    name: 'Real Estate Property Management Answering Service',
+    serviceType: 'Property management call answering and message handling',
+    description:
+      'Live receptionists answer calls for property managers and letting teams, capturing rental enquiries, tenant maintenance details and owner messages, then routing calls or delivering summaries using the instructions the business has agreed.',
+    url: `${BASE_URL}/real-estate`,
+    areaServed: { '@type': 'Country', name: 'United States' },
+    provider: {
+      '@type': 'Organization',
+      name: 'LivePhoneAnswering',
+      url: BASE_URL,
+      telephone: '+1-857-453-1055',
+    },
   },
-}
+  {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: propertyFaq.items.map((item) => ({
+      '@type': 'Question',
+      name: item.q,
+      acceptedAnswer: { '@type': 'Answer', text: item.a },
+    })),
+  },
+]
 
 export default function PropertyManagementPage() {
   return (
@@ -81,23 +96,32 @@ export default function PropertyManagementPage() {
       <PropertyReceptionist />
       <PlanPricing
         headingId="property-pricing-heading"
+        heading="Virtual Receptionist Plans for Property Management Businesses"
+        intro="Our virtual receptionists help manage incoming calls, collect rental leads, schedule appointments and keep important messages organized."
         descriptions={{
           'Starter Virtual Receptionist':
-            'For smaller portfolios that need live call answering, tenant message taking and basic call screening.',
+            'For smaller property portfolios that need someone to answer calls, take tenant messages and handle basic enquiries.',
           'Growth Virtual Receptionist':
-            'For growing property teams that need caller intake, rental enquiry handling and viewing requests.',
+            'For growing property management teams that need help with incoming calls, rental enquiries and property viewing requests.',
           'Business Virtual Receptionist':
-            'For higher call volumes, multiple buildings and more detailed routing and escalation requirements.',
+            'For larger property portfolios and businesses handling calls across multiple buildings, with more detailed routing and escalation needs.',
         }}
-        customTitle="Need 1,000+ Minutes or Multi-Property Coverage?"
-        customBody="Discuss portfolio size, on-call escalation and property software requirements with our team."
-        footnote="Property details, approved answers and escalation routes are confirmed during setup."
+        customTitle="Need 1,000+ Minutes or Support Across Multiple Properties?"
+        customBody="Let's discuss your portfolio, call volume, emergency contact arrangements and property management software requirements."
+        footnote="Property details, approved responses and escalation procedures are agreed during setup."
       />
+      <PropertyGrowth />
       <Testimonials />
-      <FaqSection {...homeFaq} />
+      <FaqSection {...propertyFaq} />
       <ContactFormSection theme="dark" />
 
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema) }} />
+      {pageSchema.map((schema) => (
+        <script
+          key={schema['@type']}
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
+        />
+      ))}
     </main>
   )
 }

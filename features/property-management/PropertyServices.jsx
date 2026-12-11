@@ -6,47 +6,47 @@ import Link from 'next/link'
 const SERVICES = [
   {
     icon: 'icon-home',
-    title: 'Rental & Leasing Enquiries',
-    body: 'Capture the property of interest, move-in timeframe and callback details for your leasing team.',
+    title: 'Rental and Leasing Enquiries',
+    body: 'Collect details about the property a caller is interested in, their expected move-in date and the best way to contact them. Your leasing team can use these details to contact qualified prospects, share further information and arrange the next step in the rental process.',
   },
   {
     icon: 'icon-calendar',
-    title: 'Viewing & Inspection Requests',
-    body: 'Collect preferred times or book into your approved calendar when scheduling is included.',
+    title: 'Property Viewing and Inspection Requests',
+    body: 'People interested in renting a property often want to see it before making a decision. Our receptionists record preferred dates and times and collect the information needed to arrange a viewing. This helps keep viewing requests organized and reduces unnecessary back-and-forth communication.',
   },
   {
     icon: 'icon-gear',
     title: 'Tenant Maintenance Requests',
-    body: 'Record the property, unit, reported issue and contact details in a consistent format.',
+    body: 'Collect the property name, unit number, contact information and details of the maintenance problem. They can also ask additional questions based on your approved script. Your team receives the details and can decide how to assign and follow up on the maintenance request.',
   },
   {
     icon: 'icon-phone-forward',
-    title: 'Urgent Maintenance Escalation',
-    body: 'Follow your urgency rules and contact the designated team using the agreed escalation route.',
+    title: 'Urgent Maintenance Calls',
+    body: 'Follow your escalation instructions and contact the designated team member when a maintenance issue needs urgent attention. You tell us which situations should be treated as urgent and who should receive those calls. This helps make sure urgent reports are brought to the attention of the right people.',
   },
   {
     icon: 'icon-question',
-    title: 'Routine Tenant Questions',
-    body: 'Answer approved questions and pass requests needing a decision to the right property manager.',
+    title: 'Everyday Tenant Questions',
+    body: "Answer common questions using your approved information and forward requests that need a property manager’s attention. This keeps routine communication moving without requiring your staff to answer every call personally. This also makes sure that your tenants are not frustrated because of delayed response.",
   },
   {
     icon: 'icon-user',
-    title: 'Landlord & Owner Calls',
-    body: 'Capture owner enquiries and route portfolio or account messages to the responsible team.',
+    title: 'Landlord and Property Owner Calls',
+    body: 'Record enquiries from property owners and send account-related or property-specific messages to the right person. They transfer the call or send a message to the appropriate property manager. This helps your team keep owner communication organized and ensures requests are available for follow-up.',
   },
   {
     icon: 'icon-doc-reply',
-    title: 'Contractor & Supplier Messages',
-    body: 'Record job references, appointment updates and access questions for your coordinating team.',
+    title: 'Contractor and Supplier Messages',
+    body: 'Collect job numbers, appointment updates and property access questions so your team can coordinate the next step. They pass the information to your maintenance coordinator or follow your instructions for contacting the relevant team member. This makes it easier to keep contractor communication organized.',
   },
   {
     icon: 'icon-buildings-arrow',
-    title: 'Multi-Property Call Routing',
-    body: 'Match each property or building to its own contacts, call instructions and message recipients.',
+    title: 'Calls for Multiple Properties',
+    body: 'Use separate contact lists and call instructions for different buildings and properties. Each location can have different tenants, maintenance contacts, office procedures and leasing requirements. Make sure each caller reaches the right team to prevent confusion.',
   },
 ]
 
-const AUDIENCES = ['Tenants', 'Rental prospects', 'Owners', 'Contractors']
+const AUDIENCES = ['Tenants', 'Rental prospects', 'Property owners', 'Contractors']
 
 export default function PropertyServices() {
   return (
@@ -60,13 +60,13 @@ export default function PropertyServices() {
             id="property-services-heading"
             className="mt-4 text-3xl sm:text-4xl md:text-5xl font-bold leading-[1.14] tracking-tight text-[#1b4332]"
           >
-            Property Management{' '}
+            Calls Our Property Management{' '}
             <br />
-            Calls We Can Handle
+            Answering Service Can Handle
           </h2>
           <p className="mt-3 text-lg leading-relaxed text-gray-600">
-            From rental enquiries to maintenance requests, give every caller a clear next step with a call plan built
-            around your properties.
+            From someone looking for a rental to a tenant reporting a maintenance issue, every call can be handled
+            according to your team&rsquo;s instructions. We can assist with calls from:
           </p>
 
           <ul className="mt-5 flex list-none flex-wrap items-center justify-center gap-x-3 gap-y-2">
@@ -115,10 +115,10 @@ export default function PropertyServices() {
             ></span>
             <span className="min-w-0">
               <span className="block text-[1.15rem] font-extrabold text-white">
-                Your properties. Your call instructions.
+                Your properties. Your instructions. Your preferred way of handling calls.
               </span>
               <span className="mt-1 block text-base text-white/70">
-                Choose the call types and handling steps your team needs.
+                Choose the call types and handling steps that work best for your business.
               </span>
             </span>
           </p>

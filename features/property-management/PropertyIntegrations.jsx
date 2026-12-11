@@ -4,21 +4,21 @@ import Link from 'next/link'
 const PHONE_SYSTEMS = [
   { name: 'RingCentral', detail: 'Business phone system', logo: 'ringcentral.svg' },
   { name: 'Microsoft Teams Phone', detail: 'Business calling', logo: 'microsoft-teams.webp' },
-  { name: 'Zoom Phone', detail: 'Cloud phone system', logo: 'zoom-phone.webp' },
+  { name: 'Zoom Phone', detail: 'Cloud-based calling', logo: 'zoom-phone.webp' },
 ]
 
 // No logo files for these yet, so the product name is set as text in the same
 // card. Dropping a logo into /public/icons/logo and adding `logo:` is enough.
 const PROPERTY_TOOLS = [
   { name: 'AppFolio', detail: 'Property management platform' },
-  { name: 'Buildium', detail: 'Rental property management' },
+  { name: 'Buildium', detail: 'Rental property management software' },
   { name: 'PropertyMe', detail: 'Property management software' },
 ]
 
 const FLOW = [
-  'Identify the caller and property',
-  'Capture enquiry or maintenance details',
-  'Deliver messages or follow routing rules',
+  'Identify the caller and the property they need',
+  'Record rental enquiries and maintenance details',
+  'Send messages or follow your approved routing',
 ]
 
 const CARD =
@@ -75,7 +75,7 @@ export default function PropertyIntegrations() {
         <div className="grid grid-cols-1 items-start gap-7 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] lg:gap-12">
           <div>
             <p className="icon-mask icon-share [--icon-size:1rem] inline-flex items-center gap-2 bg-[#8CA365]/10 text-[#5f7a3a] rounded-full text-sm font-semibold px-4 py-1.5">
-              Phone systems &amp; property tools
+              Phone system, software and tools
             </p>
             <h2
               id="property-integrations-heading"
@@ -83,19 +83,19 @@ export default function PropertyIntegrations() {
             >
               Your phone system.{' '}
               <br />
-              Your property tools.{' '}
+              Your property management tools.{' '}
               <br />
-              One clear call plan.
+              One connected process.
             </h2>
           </div>
 
           <div className="lg:border-l lg:border-gray-300/60 lg:pl-12 lg:pt-2">
             <p className="text-[0.98rem] leading-relaxed text-gray-600">
-              Bring your existing setup. We&rsquo;ll review call forwarding, staff transfers and how property call
-              details can reach your team.
+              You don&rsquo;t need to start over with a new phone system. We&rsquo;ll review your current setup and
+              discuss how calls, staff transfers and property-related messages can reach the right people.
             </p>
             <p className="mt-5 inline-flex items-center rounded-lg border border-[#8CA365]/60 px-5 py-2.5 text-lg font-bold text-[#1b4332]">
-              Compatibility reviewed before setup
+              Compatibility is reviewed before setup
             </p>
           </div>
         </div>
@@ -143,7 +143,7 @@ export default function PropertyIntegrations() {
           <div className="relative">
             <Bracket side="right" />
             <p className="mb-3 text-[0.62rem] font-bold uppercase tracking-[0.16em] text-gray-600 lg:absolute lg:-top-7 lg:right-0 lg:mb-0 lg:text-right">
-              Property management tools
+              Property management software
             </p>
             <ul className="list-none space-y-4">
               {PROPERTY_TOOLS.map((tool) => (
@@ -161,9 +161,12 @@ export default function PropertyIntegrations() {
 
         <div className="mt-5 flex flex-col items-start gap-5 rounded-xl bg-[#1d4b37] px-6 py-5 sm:flex-row sm:items-center sm:justify-between">
           <p>
-            <span className="block text-[1.2rem] font-extrabold text-white">Tell us which property tools you use.</span>
+            <span className="block text-[1.2rem] font-extrabold text-white">
+              Tell us which property management tools your team uses.
+            </span>
             <span className="mt-1 block text-base text-white/70">
-              We&rsquo;ll review your phone provider, message destinations and required software tasks.
+              We&rsquo;ll review your phone provider, message delivery options and any software-related tasks you
+              need.
             </span>
           </p>
           <Link
@@ -176,7 +179,8 @@ export default function PropertyIntegrations() {
         </div>
 
         <p className="mt-4 text-center text-sm text-gray-600">
-          Available options depend on phone plans, permissions, software access and agreed service scope.
+          Available features depend on your phone plan, account permissions, software access and the agreed service
+          scope.
         </p>
       </div>
     </section>

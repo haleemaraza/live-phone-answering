@@ -3,29 +3,29 @@ import Link from 'next/link'
 const POINTS = [
   {
     icon: 'icon-chat',
-    title: 'Your greeting, naturally delivered',
-    body: 'Answer in your business name with the tone and wording you approve.',
+    title: 'Answer Calls Using Your Business Name',
+    body: 'Our receptionists introduce your business using the greeting and tone you approve of. They follow your preferred tone and call handling instructions, creating a consistent first point of contact.',
   },
   {
     icon: 'icon-building',
-    title: 'Property details that add context',
-    body: 'Identify the building or unit and capture what the caller needs.',
+    title: 'Collect the Right Property Details',
+    body: 'Find out which building or unit the caller is asking about and record the information your team needs, from maintenance problems to rental enquiries and viewing requests.',
   },
   {
     icon: 'icon-doc-check',
-    title: 'Answers from approved information',
-    body: 'Use your current guidance for routine questions and viewing requests.',
+    title: 'Provide Answers to Common Questions',
+    body: 'Use your approved business information to assist with viewing requests, and take a message when a caller needs information that requires a property manager’s attention.',
   },
   {
     icon: 'icon-phone-forward',
-    title: 'A clear route to your team',
-    body: 'Record a useful message or attempt a transfer using your call plan.',
+    title: 'Connect Callers to Your Team',
+    body: 'Take a detailed message or attempt to transfer the call according to your instructions. If the designated person is unavailable, we follow your backup process.',
   },
 ]
 
 const FOOTER_ITEMS = [
-  { icon: 'icon-mail', label: 'Tenant & owner messages' },
-  { icon: 'icon-calendar', label: 'Rental enquiries' },
+  { icon: 'icon-mail', label: 'Tenant and property owner messages' },
+  { icon: 'icon-calendar', label: 'Rental and leasing enquiries' },
   { icon: 'icon-home', label: 'Property-specific call handling' },
 ]
 
@@ -62,7 +62,7 @@ export default function PropertyReceptionist() {
                 </span>
                 <span className="mt-2 block text-base leading-relaxed text-gray-700">
                   <span className="font-bold text-[#1a2e35]">Receptionist:</span> &ldquo;Of course. Which unit are you
-                  calling about, and what&rsquo;s the issue?&rdquo;
+                  calling about, and what seems to be the problem?&rdquo;
                 </span>
                 <span className="mt-2 block text-sm italic text-gray-600">Illustrative conversation</span>
               </span>
@@ -71,21 +71,22 @@ export default function PropertyReceptionist() {
 
           <div>
             <p className="icon-mask icon-headset [--icon-size:1rem] inline-flex items-center gap-2 bg-[#8CA365]/10 text-[#5f7a3a] rounded-full text-sm font-semibold px-4 py-1.5">
-              Virtual receptionist for property teams
+              Virtual receptionist for property management teams
             </p>
 
             <h2
               id="property-receptionist-heading"
               className="mt-4 text-3xl sm:text-4xl md:text-5xl font-bold leading-[1.12] tracking-tight text-[#1b4332]"
             >
-              A Professional Receptionist{' '}
+              Give Your Property Business a{' '}
               <br />
-              for Your Property Business
+              Professional First Point of Contact
             </h2>
 
             <p className="mt-4 text-lg leading-relaxed text-gray-600">
-              Give tenants, owners and prospective renters a helpful first conversation. Your virtual receptionist
-              follows your greeting, asks the right property questions and explains the approved next step.
+              Whether a tenant needs help, a landlord has a question or someone wants to rent a property, our virtual
+              receptionists use your approved greeting, ask the right questions and guide callers towards the next
+              step.
             </p>
 
             <ul className="mt-6 list-none divide-y divide-gray-300/50 border-t border-gray-300/50">
@@ -112,7 +113,7 @@ export default function PropertyReceptionist() {
             </Link>
 
             <p className="mt-3 text-base text-[#5f7a3a]">
-              Your greeting. Your instructions. A consistent first response.
+              Your greeting. Your instructions. A professional experience for every caller.
             </p>
           </div>
         </div>

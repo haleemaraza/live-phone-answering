@@ -692,3 +692,58 @@ export const orderTakingFaq = {
     }
   ]
 }
+
+export const propertyFaq = {
+  "heading": "Frequently Asked Questions About Real Estate Property Management Answering Service",
+  "intro": "Everything you need to know about how we work, how you can get started and pricing.",
+  "sideTitle": "Have a specific question not answered here?",
+  "sideBody": "Contact us and we will be happy to answer your questions.",
+  "linkText": "Contact Support",
+  "linkHref": "/contact-us",
+  "items": [
+    {
+      "q": "What is a property management answering service?",
+      "a": "A property management answering service handles incoming calls on behalf of property managers and rental businesses."
+    },
+    {
+      "q": "How does a property management answering service work?",
+      "a": "A live receptionist answers using your business name, listens to the caller and collects relevant details. They then follow your instructions to answer questions, take messages, transfer calls or schedule appointments."
+    },
+    {
+      "q": "Can a live answering service handle tenant maintenance requests?",
+      "a": "Yes. Receptionists collect details such as the tenant’s name, property address, unit number and maintenance issue."
+    },
+    {
+      "q": "Can receptionists handle emergency maintenance calls?",
+      "a": "Yes. Receptionists follow your emergency call instructions and contact your designated on-call staff."
+    },
+    {
+      "q": "Can an answering service help with rental and leasing enquiries?",
+      "a": "Yes. Receptionists collect information from potential tenants, including their preferred property, contact details and expected move-in date."
+    },
+    {
+      "q": "Can receptionists schedule property viewings and inspections?",
+      "a": "Yes. Where scheduling is included, receptionists can check your approved calendar and book viewing appointments. They can also collect preferred dates and times for your team to confirm."
+    },
+    {
+      "q": "Can an answering service manage calls for multiple properties?",
+      "a": "Yes. You can provide separate greetings, property details and contact instructions for different locations. This helps receptionists direct enquiries to the right team."
+    },
+    {
+      "q": "Can an answering service answer calls outside regular business hours?",
+      "a": "Yes. A 24/7 answering service can handle calls during evenings, weekends and holidays. Tenants and prospective renters can still reach someone when your office is closed."
+    },
+    {
+      "q": "Can receptionists transfer calls to property managers or maintenance staff?",
+      "a": "Yes. Receptionists can transfer calls to designated team members based on your instructions. If someone is unavailable, they can follow your backup process or take a message."
+    },
+    {
+      "q": "Can an answering service take calls from landlords and property owners?",
+      "a": "Yes. Receptionists can record owner enquiries, property-related questions and requests for updates. They then forward the information to the appropriate property manager."
+    },
+    {
+      "q": "Can an answering service handle calls from contractors and maintenance vendors?",
+      "a": "Yes. Receptionists can collect contractor details, job references, property locations and appointment updates. Your maintenance team can then review the message and take the necessary action."
+    }
+  ]
+}

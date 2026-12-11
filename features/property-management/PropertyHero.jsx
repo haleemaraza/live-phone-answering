@@ -20,9 +20,9 @@ const CRUMBS = [
 ]
 
 const CHECKS = [
-  'Capture leasing and viewing enquiries',
-  'Record tenant maintenance details',
-  'Route calls using your instructions',
+  'Answer rental and leasing enquiries',
+  'Record tenant concerns and maintenance requests',
+  'Direct calls to the right person using your instructions',
 ]
 
 // A worked example of the summary a property team receives, labelled as one.
@@ -82,25 +82,33 @@ export default function PropertyHero() {
         <div className="grid grid-cols-1 items-center gap-10 pt-10 pb-16 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] lg:gap-14 lg:pt-14 lg:pb-20">
           <div>
             <p className="icon-mask icon-building inline-flex items-center gap-2 bg-white/70 backdrop-blur-sm text-[#295657] rounded-full text-xs sm:text-sm font-bold uppercase tracking-wider px-5 py-2 mb-6 shadow-sm border border-white/50">
-              Live answering for property teams
+              Live answering service for property management
             </p>
 
             <h1
               id="property-hero-heading"
               className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-extrabold text-[#1a2e35] leading-[1.1] tracking-tight"
             >
-              Property Management{' '}
+              Reliable Property Management{' '}
               <br />
               <span className="text-[#6b8a3e]">Answering Service</span>
             </h1>
 
             <p className="mt-5 text-[1.12rem] font-bold text-[#1a2e35]">
-              A clear first response. A better next step.
+              Your tenants call. We make sure someone answers.
             </p>
 
             <p className="mt-4 max-w-lg text-lg leading-relaxed text-gray-600">
-              Capture rental enquiries, tenant messages and maintenance requests while your team stays focused on
-              managing properties.
+              Managing properties means handling calls from tenants, rental enquiries, maintenance requests and
+              prospective renters. Our property management answering service helps you stay on top of every call
+              without interrupting your daily work. We answer calls in your business name, collect important details
+              and make sure messages reach the right person.
+            </p>
+
+            <p className="mt-4 max-w-lg text-lg leading-relaxed text-gray-600">
+              Whether you manage a few rental units or multiple properties, we help you stay connected with tenants and
+              potential renters. Your team can focus on managing properties, handling urgent issues and keeping tenants
+              happy while we take care of incoming calls.
             </p>
 
             <ul className="mt-6 list-none space-y-3">
@@ -133,7 +141,7 @@ export default function PropertyHero() {
             </div>
 
             <p className="mt-6 text-base text-gray-600">
-              Your greeting. Your properties. Your call instructions.
+              Your business greeting. Your property details. Your call handling instructions.
             </p>
           </div>
 
