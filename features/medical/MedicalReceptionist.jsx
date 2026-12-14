@@ -3,23 +3,23 @@ import Link from 'next/link'
 const POINTS = [
   {
     icon: 'icon-chat',
-    title: 'Your Practice Name & Greeting',
-    body: 'Represent your practice with the tone and wording you approve.',
+    title: 'Your Practice Name and Greeting',
+    body: 'Our receptionists answer calls using your practice name and approved greeting. You can set the tone, wording and information callers should hear to keep every interaction consistent.',
   },
   {
     icon: 'icon-intake-list',
     title: 'Attentive Administrative Intake',
-    body: 'Capture why the person is calling and the details your team needs.',
+    body: 'We follow your approved questions to collect appointment requests, contact details, service enquiries and messages for specific clinicians. Your team receives clear records for easy follow-up.',
   },
   {
     icon: 'icon-doc-check',
     title: 'Answers from Current Guidance',
-    body: 'Use approved opening hours, location details, fees and booking information.',
+    body: 'We use your approved information to answer routine questions about office hours, locations, fees and appointment procedures. Anything outside our scope is passed to your team.',
   },
   {
     icon: 'icon-phone-forward',
-    title: 'Clear Messages & Handoffs',
-    body: "Record a useful message or attempt a transfer using your practice's call plan.",
+    title: 'Clear Messages and Handoffs',
+    body: 'We record important details, deliver messages through your preferred channels and follow your instructions for call transfers and backup contacts.',
   },
 ]
 
@@ -47,23 +47,23 @@ export default function MedicalReceptionist() {
                 className="absolute inset-0 h-full w-full object-cover"
               />
               <span className="absolute left-4 top-4 rounded-full bg-[#c9dfb0] px-4 py-2 text-[0.62rem] font-bold uppercase tracking-[0.14em] text-[#1a2e35] shadow-sm">
-                Your practice name. Your approved greeting.
+                Your clinic&rsquo;s name. Your approved greeting.
               </span>
             </span>
 
             <figcaption className="bg-[#1d4b37] px-6 py-6">
               <span className="block rounded-lg bg-white px-5 py-4">
                 <span className="block text-[0.62rem] font-bold uppercase tracking-[0.16em] text-[#5f7a3a]">
-                  Example appointment enquiry
+                  Illustrative example appointment enquiry
                 </span>
                 <span className="mt-2 block text-base leading-relaxed text-gray-700">
-                  <span className="font-bold text-[#1a2e35]">Caller:</span> &ldquo;I&rsquo;d like to change my
-                  appointment.&rdquo;
+                  <span className="font-bold text-[#1a2e35]">Caller:</span> &ldquo;I&rsquo;d like to move my
+                  appointment from Wednesday to Saturday, will it be okay?&rdquo;
                 </span>
                 <span className="mt-2 block text-base leading-relaxed text-gray-700">
-                  <span className="font-bold text-[#1a2e35]">Receptionist:</span> &ldquo;Of course. Which practice
-                  location are you booked with? I&rsquo;ll follow the practice&rsquo;s verification steps before
-                  checking the options.&rdquo;
+                  <span className="font-bold text-[#1a2e35]">Receptionist:</span> &ldquo;Of course. I&rsquo;ll check
+                  the practice&rsquo;s availability for Saturday. If the slot is available, you will receive
+                  confirmation.&rdquo;
                 </span>
                 <span className="mt-2 block text-sm italic text-gray-600">Illustrative conversation</span>
               </span>
@@ -72,21 +72,21 @@ export default function MedicalReceptionist() {
 
           <div>
             <p className="icon-mask icon-headset [--icon-size:1rem] inline-flex items-center gap-2 bg-[#8CA365]/10 text-[#5f7a3a] rounded-full text-sm font-semibold px-4 py-1.5">
-              Virtual receptionist for healthcare
+              Healthcare virtual receptionist
             </p>
 
             <h2
               id="medical-receptionist-heading"
               className="mt-4 text-3xl sm:text-4xl md:text-5xl font-bold leading-[1.12] tracking-tight text-[#1b4332]"
             >
-              A Professional Receptionist{' '}
+              A Trusted Receptionist{' '}
               <br />
-              for Your Healthcare Practice
+              for Your Medical Practice
             </h2>
 
             <p className="mt-4 text-lg leading-relaxed text-gray-600">
-              Give patients a helpful first conversation with someone who uses your greeting, asks the agreed questions
-              and explains the approved next step.
+              A helpful first conversation can make a real difference to how patients feel about contacting your
+              practice.
             </p>
 
             <ul className="mt-6 list-none divide-y divide-gray-300/50 border-t border-gray-300/50">

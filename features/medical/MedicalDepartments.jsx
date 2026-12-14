@@ -120,19 +120,20 @@ export default function MedicalDepartments() {
       <div className="site-container">
         <div className="mx-auto max-w-3xl text-center">
           <p className="icon-mask icon-org-chart [--icon-size:1rem] inline-flex items-center gap-2 bg-[#8CA365]/10 text-[#5f7a3a] rounded-full text-sm font-semibold px-4 py-1.5">
-            Explore healthcare departments
+            Check available support for healthcare departments
           </p>
           <h2
             id="medical-departments-heading"
             className="mt-4 text-3xl sm:text-4xl md:text-5xl font-bold leading-[1.14] tracking-tight text-[#1b4332]"
           >
-            A Call Plan for{' '}
+            Professional Call Handling Plan{' '}
             <br />
-            Every Part of Your Practice
+            for Your Healthcare Practice
           </h2>
           <p className="mt-3 text-lg leading-relaxed text-gray-600">
-            Explore departments, then define the appointment requests, messages and contact routes your reception team
-            needs.
+            Every healthcare department receives different types of calls. Our medical answering service supports
+            different healthcare settings. We work with you to define the administrative calls, questions and contact
+            routes each department needs.
           </p>
         </div>
 
@@ -233,10 +234,10 @@ export default function MedicalDepartments() {
         <div className="mt-6 flex flex-col items-start gap-5 rounded-xl bg-[#1d4b37] px-6 py-5 sm:flex-row sm:items-center sm:justify-between">
           <p>
             <span className="block text-[1.2rem] font-extrabold text-white">
-              Different departments. One consistent first response.
+              One practice. Clear communication across every department.
             </span>
             <span className="mt-1 block text-base text-white/70">
-              Agree the call types, approved information and contacts for each team.
+              Set clear call handling instructions, approved answers and contact routes for each team.
             </span>
           </p>
           <Link
