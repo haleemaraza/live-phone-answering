@@ -48,9 +48,9 @@ export default function PropertyGrowth() {
             id="property-growth-heading"
             className="mt-4 text-3xl sm:text-4xl md:text-5xl font-bold leading-[1.14] tracking-tight text-[#1b4332]"
           >
-            How Our Real Estate Property Answering{' '}
+            How Our Real Estate Property {' '}
             <br />
-            Service Helps Businesses Grow
+            Answering Service Helps Businesses Grow
           </h2>
           <p className="mt-3 text-lg leading-relaxed text-gray-600">
             Give every caller a professional response, capture more opportunities and keep your business running
