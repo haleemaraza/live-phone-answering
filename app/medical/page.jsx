@@ -8,6 +8,7 @@ import MedicalBenefits from '@/features/medical/MedicalBenefits'
 import MedicalDepartments from '@/features/medical/MedicalDepartments'
 import MedicalReceptionist from '@/features/medical/MedicalReceptionist'
 import MedicalWhyChooseUs from '@/features/medical/MedicalWhyChooseUs'
+import MedicalGrowth from '@/features/medical/MedicalGrowth'
 import PlanPricing from '@/components/PlanPricing'
 import Testimonials from '@/components/Testimonials'
 import FaqSection from '@/components/FaqSection'
@@ -17,9 +18,12 @@ import { medicalFaq } from '@/components/faq-content'
 const BASE_URL = 'https://livephoneanswering.com'
 
 export const metadata = {
-  title: 'Medical Answering Service | Live Phone Answering',
+  // Used verbatim: the written title already carries its own qualifier and at
+  // 59 characters fills the search result, so the brand suffix the other pages
+  // append would push it past where Google truncates.
+  title: 'Medical Answering Service | Reliable Healthcare Call Support',
   description:
-    'Professional HIPAA-compliant medical answering service. Secure, 24/7 call handling for healthcare providers, clinics, and practices.',
+    'Get reliable medical answering support for patient enquiries, appointment requests, messages, and after-hours calls. Keep your practice connected. Call now!',
   alternates: { canonical: '/medical' },
   openGraph: {
     type: 'website',
@@ -28,17 +32,17 @@ export const metadata = {
     images: [
       { url: '/images/Phone Answering Services.webp', width: 1122, height: 1402, alt: 'Live Phone Answering Service' },
     ],
-    title: 'Medical Answering Service | Live Phone Answering',
+    title: 'Medical Answering Service | Reliable Healthcare Call Support',
     description:
-      'Professional HIPAA-compliant medical answering service. Secure, 24/7 call handling for healthcare providers, clinics, and practices.',
+      'Get reliable medical answering support for patient enquiries, appointment requests, messages, and after-hours calls. Keep your practice connected. Call now!',
     url: '/medical',
   },
   twitter: {
     card: 'summary_large_image',
     images: ['/images/Phone Answering Services.webp'],
-    title: 'Medical Answering Service | Live Phone Answering',
+    title: 'Medical Answering Service | Reliable Healthcare Call Support',
     description:
-      'Professional HIPAA-compliant medical answering service. Secure, 24/7 call handling for healthcare providers, clinics, and practices.',
+      'Get reliable medical answering support for patient enquiries, appointment requests, messages, and after-hours calls. Keep your practice connected. Call now!',
   },
 }
 
@@ -88,18 +92,21 @@ export default function MedicalAnsweringServicePage() {
       <MedicalReceptionist />
       <PlanPricing
         headingId="medical-pricing-heading"
+        heading="Medical Virtual Receptionist Plans to Fit Your Practice"
+        intro="Whether you run a small clinic or manage a busy practice with several clinicians, our plans provide live call answering, message taking and additional call-handling features."
         descriptions={{
           'Starter Virtual Receptionist':
-            'For smaller practices that need live call answering, patient message taking and basic call screening.',
+            'For smaller practices that need reliable live call answering and basic patient message support.',
           'Growth Virtual Receptionist':
-            'For practices that need patient intake and appointment request handling alongside daily messages.',
+            'For growing practices that need more support with patient intake, appointment requests and daily call management.',
           'Business Virtual Receptionist':
-            'For higher call volumes, multiple clinicians and more detailed routing and on-call requirements.',
+            'For busy practices with higher call volumes, multiple clinicians and more detailed call routing requirements.',
         }}
         customTitle="Need 1,000+ Minutes or Multi-Location Coverage?"
-        customBody="Discuss clinician schedules, on-call routing and practice software requirements with our team."
-        footnote="Appointment request handling captures booking requests for your team. Direct booking and integrations are confirmed separately."
+        customBody="If your practice receives a high number of calls or operates across several locations, a standard plan may not cover all your needs."
+        footnote="Our appointment request handling service collects booking requests and shares them with your team. Direct bookings and software integrations are handled separately."
       />
+      <MedicalGrowth />
       <Testimonials />
       <FaqSection {...medicalFaq} />
       <ContactFormSection theme="dark" />

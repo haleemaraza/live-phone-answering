@@ -20,9 +20,9 @@ const CRUMBS = [
 ]
 
 const CHECKS = [
-  'Patient enquiries and appointment requests',
-  'Your practice greeting and approved answers',
-  'On-call routing and backup instructions',
+  'Answer new and existing patient enquiries',
+  'Capture appointment requests and important messages',
+  'Route urgent calls according to your approved instructions',
 ]
 
 // A worked example of the summary a practice receives, labelled as one.
@@ -35,7 +35,7 @@ const SUMMARY_ROWS = [
 const STRIP = [
   { icon: 'icon-phone', label: 'Patient call intake' },
   { icon: 'icon-calendar', label: 'Appointment requests' },
-  { icon: 'icon-org-chart', label: 'Practice-specific routing' },
+  { icon: 'icon-org-chart', label: 'Practice-specific call routing' },
 ]
 
 // Tells Google where this page sits in the site, which is what produces the
@@ -88,25 +88,32 @@ export default function MedicalHero() {
         <div className="grid grid-cols-1 items-center gap-10 pt-10 pb-14 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] lg:gap-14 lg:pt-14 lg:pb-16">
           <div>
             <p className="icon-mask icon-medical-cross inline-flex items-center gap-2 bg-white/70 backdrop-blur-sm text-[#295657] rounded-full text-xs sm:text-sm font-bold uppercase tracking-wider px-5 py-2 mb-6 shadow-sm border border-white/50">
-              Live answering for healthcare teams
+              Live medical answering service for healthcare practices
             </p>
 
             <h1
               id="medical-hero-heading"
               className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-extrabold text-[#1a2e35] leading-[1.1] tracking-tight"
             >
-              Medical Answering Service{' '}
+              Reliable and 24/7 Medical Answering Service{' '}
               <br />
               <span className="text-[#6b8a3e]">for Healthcare Practices</span>
             </h1>
 
             <p className="mt-5 text-[1.12rem] font-bold text-[#1a2e35]">
-              A helpful first response. A clear route to your practice.
+              A helpful first response. A clear connection to your practice.
             </p>
 
             <p className="mt-4 max-w-lg text-lg leading-relaxed text-gray-600">
-              Support patient enquiries, appointment requests and practice messages when your reception team is busy or
-              away. We follow your approved questions and contact instructions so your team receives a clear handoff.
+              Patients often call with questions, appointment requests and other important concerns. But when your
+              reception team is busy helping patients in person, answering every call can be difficult. A missed call
+              can mean a missed appointment request or a patient who needs help reaching the right person.
+            </p>
+
+            <p className="mt-4 max-w-lg text-lg leading-relaxed text-gray-600">
+              Our medical answering service gives your practice extra phone support throughout the day, after hours and
+              on weekends. Our live receptionists answer using your practice name, follow your instructions and make
+              sure callers know what to do next.
             </p>
 
             <ul className="mt-6 list-none space-y-3">

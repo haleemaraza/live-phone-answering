@@ -3,23 +3,23 @@ import Link from 'next/link'
 const BENEFITS = [
   {
     icon: 'icon-user-plus',
-    title: 'Capture New Patient Enquiries',
-    body: 'Record service interest, preferred location and callback details when your reception team is occupied.',
+    title: 'Capture More New Patient Enquiries',
+    body: 'We answer incoming calls and collect patient interests, preferred locations and callback details. Your team gets the information needed to review enquiries and follow up with potential patients.',
   },
   {
     icon: 'icon-calendar-check',
-    title: 'Easier Appointment Follow-Up',
-    body: 'Keep appointment requests, changes and confirmed bookings clearly distinguished for your team.',
+    title: 'Make Appointment Follow-Ups Easier',
+    body: 'We handle appointment requests, changes and cancellations according to your instructions. Where authorised and supported, we can also manage direct bookings, keeping requests and confirmed appointments clearly identified.',
   },
   {
     icon: 'icon-doc-reply',
-    title: 'More Useful Patient Messages',
-    body: 'Receive consistent caller details, the reason for calling and a clear next step for practice follow-up.',
+    title: 'Keep Patient Messages Clear and Complete',
+    body: 'We collect caller details, reasons for calling and other important information. Messages are sent through your approved channels, helping your team respond without chasing missing details.',
   },
   {
     icon: 'icon-buildings-arrow',
-    title: 'Consistency Across Locations',
-    body: 'Use approved greetings, information and contact routes for each clinician or practice location.',
+    title: 'Maintain Consistency Across Locations',
+    body: 'We follow location-specific greetings, office hours, contact details and call routing instructions. This helps patients reach the right team and ensures a consistent experience across your practice locations.',
   },
 ]
 
@@ -29,18 +29,24 @@ export default function MedicalBenefits() {
       <div className="site-container">
         <div className="mx-auto max-w-3xl text-center">
           <p className="icon-mask icon-smile [--icon-size:1rem] inline-flex items-center gap-2 bg-[#8CA365]/10 text-[#5f7a3a] rounded-full text-sm font-semibold px-4 py-1.5">
-            Benefits for healthcare teams
+            Key benefits for healthcare practices
           </p>
           <h2
             id="medical-benefits-heading"
             className="mt-4 text-3xl sm:text-4xl md:text-5xl font-bold leading-[1.14] tracking-tight text-[#1b4332]"
           >
-            More Time for Patients.{' '}
+            Better Patient Communication.{' '}
             <br />
-            Clearer Communication for Your Practice.
+            Less Work for Your Staff.
           </h2>
           <p className="mt-3 text-lg leading-relaxed text-gray-600">
-            Support incoming calls while your reception and clinical teams focus on the work that needs them.
+            Your reception team has more to do than answer the phone. They welcome patients, manage appointments,
+            answer questions and support daily practice operations.
+          </p>
+          <p className="mt-3 text-lg leading-relaxed text-gray-600">
+            When calls keep interrupting these tasks, it becomes harder to give every patient the attention they
+            deserve. A medical answering service provides extra support by handling incoming calls and organising
+            messages while your team focuses on its other responsibilities.
           </p>
         </div>
 
@@ -60,13 +66,13 @@ export default function MedicalBenefits() {
             </span>
             <figcaption className="bg-[#1d4b37] px-6 py-6">
               <span className="block text-[1.35rem] font-extrabold leading-tight text-white">
-                More Time for{' '}
+                More room to focus on the{' '}
                 <br />
-                Patient-Facing Work
+                people already in your practice
               </span>
               <span className="mt-2 block text-base leading-relaxed text-white/70">
-                Let receptionists handle routine call intake while your in-practice team focuses on check-ins,
-                administration and patient-facing responsibilities.
+                Our receptionists handle agreed incoming calls, collect patient information and pass messages to the
+                right team member.
               </span>
               <span className="mt-5 flex items-center gap-4 border-t border-white/15 pt-4">
                 <span
@@ -74,7 +80,7 @@ export default function MedicalBenefits() {
                   aria-hidden="true"
                 ></span>
                 <span className="text-[0.62rem] font-bold uppercase tracking-[0.16em] text-[#a8c47d]">
-                  Support for your practice team
+                  Reliable support for your team
                 </span>
               </span>
             </figcaption>
@@ -99,7 +105,7 @@ export default function MedicalBenefits() {
 
         <div className="mt-5 flex flex-col items-start gap-5 rounded-xl bg-[#eef0e6] px-6 py-5 sm:flex-row sm:items-center sm:justify-between">
           <p className="text-[1.15rem] font-extrabold text-[#1b4332]">
-            Keep your practice focused. Keep callers informed.
+            Keep your practice focused. Keep your callers informed.
           </p>
           <Link
             prefetch={false}

@@ -78,9 +78,9 @@ export default function PropertyReceptionist() {
               id="property-receptionist-heading"
               className="mt-4 text-3xl sm:text-4xl md:text-5xl font-bold leading-[1.12] tracking-tight text-[#1b4332]"
             >
-              Give Your Property Business a{' '}
+              Give Your Property Business {' '}
               <br />
-              Professional First Point of Contact
+              a Professional First Point of Contact
             </h2>
 
             <p className="mt-4 text-lg leading-relaxed text-gray-600">

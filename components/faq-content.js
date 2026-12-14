@@ -479,48 +479,59 @@ export const callRoutingFaq = {
 }
 
 export const medicalFaq = {
-  "heading": "Frequently Asked Questions About Medical Answering Services",
-  "intro": "Everything you need to know about getting started, what receptionists handle, and how patient calls reach your practice.",
-  "sideTitle": "Have a specific question?",
-  "sideBody": "Our team is here to help you build the perfect call plan for your practice.",
+  "heading": "Frequently Asked Questions About Medical Answering Service",
+  "intro": "Everything you need to know about how we work, how you can get started and pricing.",
+  "sideTitle": "Have a specific question not answered here?",
+  "sideBody": "Contact us and we will be happy to answer your questions.",
   "linkText": "Contact Support",
   "linkHref": "/contact-us",
   "items": [
     {
       "q": "What is a medical answering service?",
-      "a": "A medical answering service provides live receptionists who answer calls for a healthcare practice. They use your approved greeting, capture patient enquiries and appointment requests, and follow your instructions for messages, transfers and on-call routing."
+      "a": "A medical answering service provides live receptionists who answer calls on behalf of healthcare practices. They handle administrative enquiries, collect patient details, take messages, and follow your approved instructions for appointment requests and call routing."
     },
     {
-      "q": "What can receptionists handle for a medical practice?",
-      "a": "Receptionists handle administrative call work: new patient enquiries, appointment requests and changes, practice messages, referral and document status questions, billing and admin questions, and professional calls from other clinicians. Clinical decisions always remain with your healthcare team."
+      "q": "What calls can a medical answering service handle?",
+      "a": "Receptionists can handle new patient enquiries, appointment requests, scheduling changes, general practice questions, referral enquiries, billing questions, and patient messages. They can also follow approved after-hours and on-call contact instructions."
+    },
+    {
+      "q": "Can you answer calls using our practice name?",
+      "a": "Yes. Our receptionists use your approved practice name and greeting when answering calls. You can also provide instructions about the tone, wording, and general information callers should receive."
     },
     {
       "q": "Can you book appointments directly into our system?",
-      "a": "Appointment request handling is included on the Growth and Business plans. Direct booking into your practice software depends on the access, permissions and supported tasks we confirm with you during setup, so requests and confirmed bookings always stay clearly distinguished."
+      "a": "Appointment request handling is available on the Growth and Business plans. Direct booking depends on your software, permissions, and the tasks supported during setup. We confirm these details before launch."
     },
     {
-      "q": "How are after-hours and on-call calls handled?",
-      "a": "You define which calls need your on-call team, the contact order, retry steps and the final fallback. Our receptionists follow those approved instructions and record which contacts were attempted along with the handoff status."
+      "q": "Do you provide after-hours medical answering?",
+      "a": "Yes. Your practice can define how after-hours calls should be handled, including on-call contacts, retry instructions, and backup routes. Our receptionists follow the agreed process and record the actions taken."
+    },
+    {
+      "q": "How do you handle urgent patient calls?",
+      "a": "We follow your approved call escalation instructions. You define which calls need an on-call contact, who should be contacted first, and what backup steps should be followed. Receptionists do not provide emergency medical advice."
+    },
+    {
+      "q": "Do your receptionists give medical advice?",
+      "a": "No. Our receptionists handle administrative calls and approved general information. They do not diagnose conditions, recommend treatments, approve medication, or interpret test results. Clinical questions are directed to your healthcare team."
     },
     {
       "q": "How is patient information handled?",
-      "a": "Before calls begin we agree the intake fields receptionists collect, caller verification steps, who can receive each message, approved delivery routes, and recording and retention arrangements. The specific safeguards and agreements that apply to your practice are confirmed during setup."
+      "a": "Before the service begins, we agree on the information receptionists can collect, caller verification steps, authorised message recipients, and approved delivery routes. Applicable safeguards and processing arrangements are reviewed during setup."
     },
     {
-      "q": "Do you sign a Business Associate Agreement?",
-      "a": "Any third party that handles protected health information on your behalf needs a Business Associate Agreement in place before the first call is answered. Our team will confirm the applicable agreements, documentation and service scope with your practice before launch."
+      "q": "How much does a medical answering service cost?",
+      "a": "Our medical answering plans start at $199 per month for 100 minutes. The Growth plan includes 250 minutes for $497.50 per month, while the Business plan includes 500 minutes for $995 per month. Additional minutes are $1.99 each."
     },
     {
-      "q": "Will receptionists give medical advice?",
-      "a": "No. Receptionists work within documented reception boundaries. They capture requests such as prescription or results callbacks and route them to your clinical team, and they do not approve medication, interpret results or give clinical advice."
+      "q": "Can I change my answering plan later?",
+      "a": "You can contact our team to discuss changes in your call volume and support requirements. If your practice adds locations, clinicians, or new call-handling tasks, we can review the setup and discuss suitable options."
     },
     {
-      "q": "How long does setup take for a practice?",
-      "a": "Most practices are live quickly once we agree your greeting, approved questions, appointment rules and contact routes. We review call forwarding, software access and message delivery, then test the agreed routes with your team before going live."
+      "q": "Is a medical answering service suitable for a small clinic?",
+      "a": "Yes. Small clinics can use live answering support to manage incoming enquiries without placing every call-handling responsibility on their in-house receptionist. The Starter plan is designed for practices that need basic call answering and message support."
     }
   ]
 }
-
 export const franchiseFaq = {
   "heading": "Frequently Asked Questions About Franchise Answering Services",
   "intro": "Everything you need to know about brand-approved call handling, location routing, and getting your network set up.",

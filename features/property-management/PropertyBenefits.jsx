@@ -37,9 +37,9 @@ export default function PropertyBenefits() {
             id="property-benefits-heading"
             className="mt-4 text-3xl sm:text-4xl md:text-5xl font-bold leading-[1.14] tracking-tight text-[#1b4332]"
           >
-            Spend More Time Managing Properties.{' '}
+            Spend More Time Managing {' '}
             <br />
-            Give Every Caller Better Support.
+            Properties. Give Every Caller Better Support.
           </h2>
           <p className="mt-3 text-lg leading-relaxed text-gray-600">
             Our team handles tenant questions, rental enquiries, maintenance requests and owner communications, keeps

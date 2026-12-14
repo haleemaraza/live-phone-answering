@@ -70,24 +70,22 @@ export default function MedicalIntegrations() {
         <div className="grid grid-cols-1 items-start gap-7 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] lg:gap-12">
           <div>
             <p className="icon-mask icon-share [--icon-size:1rem] inline-flex items-center gap-2 bg-[#8CA365]/10 text-[#5f7a3a] rounded-full text-sm font-semibold px-4 py-1.5">
-              Phone systems &amp; practice tools
+              Phone systems and tech stack
             </p>
             <h2
               id="medical-integrations-heading"
               className="mt-4 text-3xl sm:text-4xl md:text-5xl font-bold leading-[1.1] tracking-tight text-[#1b4332]"
             >
-              Your phone system.{' '}
+              One Call Plan That Works{' '}
               <br />
-              Your practice tools.{' '}
-              <br />
-              One clear call plan.
+              With Your Existing Tools.
             </h2>
           </div>
 
           <div className="lg:border-l lg:border-gray-300/60 lg:pl-12 lg:pt-2">
             <p className="text-[0.98rem] leading-relaxed text-gray-600">
-              Bring your existing setup. We&rsquo;ll review call forwarding, appointment access and message delivery
-              around the tasks your practice needs.
+              We review your existing setup and discuss how incoming calls, appointment requests and patient messages
+              can fit into your current workflow.
             </p>
             <p className="mt-5 inline-flex items-center rounded-lg border border-[#8CA365]/60 px-5 py-2.5 text-lg font-bold text-[#1b4332]">
               Compatibility reviewed before setup
@@ -138,7 +136,7 @@ export default function MedicalIntegrations() {
           <div className="relative">
             <Bracket side="right" />
             <p className="mb-3 text-[0.62rem] font-bold uppercase tracking-[0.16em] text-gray-600 lg:absolute lg:-top-7 lg:right-0 lg:mb-0 lg:text-right">
-              Practice &amp; messaging tools
+              Practice and messaging tools
             </p>
             <ul className="list-none space-y-4">
               {PRACTICE_TOOLS.map((tool) => (
@@ -156,9 +154,11 @@ export default function MedicalIntegrations() {
 
         <div className="mt-5 flex flex-col items-start gap-5 rounded-xl bg-[#1d4b37] px-6 py-5 sm:flex-row sm:items-center sm:justify-between">
           <p>
-            <span className="block text-[1.2rem] font-extrabold text-white">Tell us which practice tools you use.</span>
+            <span className="block text-[1.2rem] font-extrabold text-white">
+              Share the tools your practice uses.
+            </span>
             <span className="mt-1 block text-base text-white/70">
-              We&rsquo;ll review booking permissions, message destinations and supported tasks.
+              We&rsquo;ll check booking access, message delivery options and the tasks we can support.
             </span>
           </p>
           <Link
@@ -171,7 +171,8 @@ export default function MedicalIntegrations() {
         </div>
 
         <p className="mt-4 text-center text-sm text-gray-600">
-          Available options depend on software access, phone plans, permissions and agreed service scope.
+          What we can support depends on your software access, phone plan, permissions and agreed service
+          requirements.
         </p>
       </div>
     </section>

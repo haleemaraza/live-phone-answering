@@ -6,36 +6,36 @@ const ITEMS = [
   {
     icon: 'icon-list-check',
     title: 'Agreed Intake Fields',
-    body: 'Define which caller details receptionists should collect for each type of enquiry.',
+    body: 'Different calls require different information. We agree on the questions receptionists should ask for new patient enquiries, existing patient messages and appointment requests. This helps your team receive relevant details without collecting unnecessary information.',
   },
   {
     icon: 'icon-id-card',
     title: 'Caller Verification',
-    body: 'Set identity and authority checks before patient information is shared.',
+    body: 'Your practice can define the identity checks receptionists should follow before sharing information. Calls requiring additional verification or clinical judgement are passed to your designated staff.',
   },
   {
     icon: 'icon-user-clock',
-    title: 'Access & Permissions',
-    body: 'Confirm who can view messages and which actions each role can take.',
+    title: 'Access and Permissions',
+    body: 'We review the access needed for agreed call-handling tasks, including who can receive messages, view notifications and manage enquiries. This helps keep responsibilities clear and supports your existing procedures.',
   },
   {
     icon: 'icon-doc-reply',
     title: 'Approved Delivery Routes',
-    body: 'Agree where messages go and what information notifications can contain.',
+    body: 'You decide who receives appointment requests, general enquiries and after-hours messages. We agree on approved delivery channels and the information each notification should include.',
   },
   {
     icon: 'icon-calendar-clock',
-    title: 'Recording & Retention',
-    body: 'Confirm recording notices and how long messages and recordings are kept.',
+    title: 'Recording and Retention',
+    body: 'We discuss your practice’s requirements for call recording, caller notices and message retention during setup. Your team can review and confirm the arrangements before the service begins.',
   },
   {
     icon: 'icon-shield-check',
-    title: 'Processing Arrangements',
-    body: 'Review staff, hosting and third-party locations before the service is set up.',
+    title: 'Information Processing Arrangements',
+    body: 'We review the staff, hosting arrangements and third-party services involved in handling information. We also discuss relevant agreements and responsibilities so your practice understands the arrangements before launch.',
   },
 ]
 
-const PANEL_CHECKS = ['Defined intake questions', 'Approved message destinations', 'Clear responsibilities']
+const PANEL_CHECKS = ['Agreed patient intake questions', 'Approved message recipients', 'Clearly defined responsibilities']
 
 export default function MedicalPrivacy() {
   return (
@@ -43,7 +43,7 @@ export default function MedicalPrivacy() {
       <div className="site-container">
         <div className="mx-auto max-w-3xl text-center">
           <p className="icon-mask icon-shield-check [--icon-size:1rem] inline-flex items-center gap-2 bg-[#8CA365]/10 text-[#5f7a3a] rounded-full text-sm font-semibold px-4 py-1.5">
-            Patient information &amp; privacy
+            Secure and HIPAA compliant practice
           </p>
           <h2
             id="medical-privacy-heading"
@@ -54,8 +54,8 @@ export default function MedicalPrivacy() {
             Patient Information
           </h2>
           <p className="mt-3 text-lg leading-relaxed text-gray-600">
-            Agree what receptionists collect, who receives each message and how patient information is handled before
-            calls begin.
+            We review your practice&rsquo;s information-handling requirements and agree on the procedures our
+            receptionists will follow.
           </p>
         </div>
 
@@ -69,13 +69,13 @@ export default function MedicalPrivacy() {
               Built around your practice
             </p>
             <p className="mt-2 text-[1.5rem] font-extrabold leading-tight text-white">
-              Agree what we collect.{' '}
+              Decide what we collect{' '}
               <br />
-              Define who receives it.
+              and who receives it.
             </p>
             <p className="mt-3 text-base leading-relaxed text-white/70">
-              Your call plan should reflect the information needed for each task, the people authorised to receive it
-              and your practice&rsquo;s requirements.
+              Set clear instructions for the information we collect, who receives each message and how different
+              enquiries should be handled.
             </p>
 
             <ul className="mt-5 list-none space-y-2.5">
@@ -90,7 +90,9 @@ export default function MedicalPrivacy() {
               ))}
             </ul>
 
-            <p className="mt-6 border-t border-white/15 pt-4 text-base text-white/60">Review the process before setup.</p>
+            <p className="mt-6 border-t border-white/15 pt-4 text-base text-white/60">
+              Review and approve your call handling process before setup.
+            </p>
           </div>
 
           <ul className="grid list-none grid-cols-1 gap-x-7 gap-y-5 sm:grid-cols-2">
@@ -117,7 +119,7 @@ export default function MedicalPrivacy() {
             ></span>
             <span className="min-w-0">
               <span className="block text-[1.15rem] font-extrabold text-[#1b4332]">
-                Discuss your practice&rsquo;s information-handling requirements.
+                Let&rsquo;s discuss your practice&rsquo;s requirements.
               </span>
               <span className="mt-1 block text-base text-gray-600">
                 Confirm the applicable arrangements, service scope and documentation before launch.
@@ -134,8 +136,7 @@ export default function MedicalPrivacy() {
         </div>
 
         <p className="mt-4 text-center text-sm text-gray-600">
-          This section explains the setup review. Specific safeguards and agreements must be confirmed for your
-          practice.
+          Specific safeguards, agreements and service arrangements must be confirmed for your practice before launch.
         </p>
       </div>
     </section>

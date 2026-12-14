@@ -3,33 +3,33 @@ import Link from 'next/link'
 const REASONS = [
   {
     icon: 'icon-sliders',
-    title: 'A Call Plan for Your Practice',
-    body: 'Set greetings, intake questions and contacts around your clinicians and locations. Give patient enquiries and professional calls a defined route.',
+    title: 'A Call Handling Plan Built Around Your Practice',
+    body: 'Every healthcare practice has its own way of managing calls. We take time to understand your workflow, preferred greeting, intake questions, appointment instructions and contact details. Our receptionists follow these agreed procedures to make sure incoming calls are handled consistently and fit naturally into your daily operations.',
   },
   {
     icon: 'icon-phone-forward',
-    title: 'Defined On-Call & Backup Routes',
-    body: "Agree the contact order, retry steps and final fallback. Follow your practice's approved instructions when a call needs the on-call team.",
+    title: 'Reliable On-Call and Backup Contacts',
+    body: 'Some calls need to reach a specific clinician or staff member, especially when your regular reception team is unavailable. We agree on contact priorities, retry instructions and backup options before the service begins. Our receptionists follow these instructions and record contact attempts so your team knows who was reached and what happened next.',
   },
   {
     icon: 'icon-report',
-    title: 'Clear, Consistent Call Records',
-    body: 'Receive the agreed caller details, reason for calling and action taken. See which contacts were attempted and the handoff status.',
+    title: 'Detailed Call Records and Messages',
+    body: 'Your team needs clear information to understand each enquiry and decide what to do next. We capture caller names, contact details, reasons for calling and any other information you request. Messages are delivered through your approved channels, making it easier for your staff to review enquiries, return calls and manage follow-ups.',
   },
   {
     icon: 'icon-doc-check',
-    title: 'Documented Reception Boundaries',
-    body: 'Define which questions receptionists can answer and which requests need your clinical team. Keep clinical decisions with qualified practitioners.',
+    title: 'Clear Boundaries for Patient Enquiries',
+    body: 'Not every patient question should be answered by a receptionist. We establish clear guidelines on which routine enquiries our team can handle and which must be directed to a qualified healthcare professional. Questions about medical results, prescriptions, diagnosis or treatment decisions are passed to your team without offering clinical advice.',
   },
   {
     icon: 'icon-layers',
-    title: 'Setup Around Your Workflow',
-    body: 'Review forwarding, appointment access and message delivery before launch. Test the agreed booking and contact routes with your team.',
+    title: 'Setup That Fits Your Existing Systems',
+    body: 'Adding an answering service should not make your current processes more complicated. We review your phone forwarding, appointment access, message delivery preferences and software requirements before getting started. We also discuss available integrations, required permissions and supported tasks so your team understands how everything will work before the service goes live.',
   },
   {
     icon: 'icon-pencil-circle',
-    title: 'Instructions That Stay Current',
-    body: 'Review contact schedules, approved answers and location details as your practice changes. Keep the call plan aligned with your team.',
+    title: 'Updated Instructions as Your Practice Grows',
+    body: 'Your practice details and daily procedures may change over time. You might add new clinicians, adjust office hours, open another location or update appointment procedures. You can share these changes with us so we can keep contact lists, approved answers and call handling instructions up to date.',
   },
 ]
 
@@ -52,8 +52,9 @@ export default function MedicalWhyChooseUs() {
             </h2>
           </div>
           <p className="text-lg leading-relaxed text-white/70 lg:pt-14">
-            Your practice has its own clinicians, locations and procedures. We build the call plan around those details
-            so your team receives a useful, consistent handoff.
+            Your healthcare practice has its own way of managing appointments, patient enquiries and daily calls. You
+            need an answering service that understands those differences instead of using the same script for every
+            business.
           </p>
         </div>
 
@@ -73,10 +74,10 @@ export default function MedicalWhyChooseUs() {
         <div className="mt-9 flex flex-col items-start gap-5 border-t border-[#8CA365]/60 pt-6 sm:flex-row sm:items-center sm:justify-between">
           <p>
             <span className="block text-[1.4rem] font-extrabold text-white">
-              Your practice. Your process. A clearer handoff.
+              Your practice. Your standards. Better call handling.
             </span>
             <span className="mt-1 block text-lg text-white/70">
-              Let&rsquo;s define how patient enquiries and practice messages reach your team.
+              Let&rsquo;s create a call handling process that keeps your team informed and patient enquiries organized.
             </span>
           </p>
 

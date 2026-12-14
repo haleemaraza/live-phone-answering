@@ -5,43 +5,43 @@ import Link from 'next/link'
 const SERVICES = [
   {
     icon: 'icon-user-plus',
-    title: 'New Patient Enquiries',
-    body: 'Capture the service requested, preferred location and callback details for your reception team.',
+    title: 'New Patient Calls and Enquiries',
+    body: 'We collect new callers’ names, contact details, preferred locations and service interests. Your team receives the information needed to follow up and help potential patients take the next step.',
   },
   {
     icon: 'icon-calendar-refresh',
-    title: 'Appointments & Changes',
-    body: 'Book, reschedule or cancel under your approved rules where included, or capture an appointment request.',
+    title: 'Appointment Bookings and Changes',
+    body: 'We handle appointment requests, changes and cancellations according to your service plan and system permissions. Our receptionists follow your instructions and clearly identify requests and confirmed bookings.',
   },
   {
     icon: 'icon-doc-reply',
-    title: 'Existing Patient Messages',
-    body: 'Record the reason for calling and pass the message to the appropriate practice contact.',
+    title: 'Messages from Existing Patients',
+    body: 'We record patient details, reasons for calling and callback requests. Messages are sent to the appropriate person so your staff can review the enquiry and respond.',
   },
   {
     icon: 'icon-moon',
-    title: 'After-Hours On-Call Routing',
-    body: "Follow your practice's contact instructions for calls needing the designated on-call team.",
+    title: 'After-Hours and On-Call Calls',
+    body: 'We follow your approved after-hours contact order, retry instructions and backup routes. Calls requiring attention are directed to the right contact, with actions recorded for your team.',
   },
   {
     icon: 'icon-doc-check',
-    title: 'Referral & Document Enquiries',
-    body: 'Capture administrative referral or document-status questions for the responsible staff member.',
+    title: 'Referral and Document Requests',
+    body: 'We collect details about referral enquiries, medical documents and administrative requests. Each enquiry is passed to the responsible staff member without making decisions about clinical documents.',
   },
   {
     icon: 'icon-clipboard-check',
-    title: 'Prescription & Results Callbacks',
-    body: 'Record requests for your clinical team. Receptionists do not approve medication or interpret results.',
+    title: 'Prescription and Test Result Enquiries',
+    body: 'We record calls about prescriptions, test results and other clinical matters. Requests are directed to your designated healthcare professionals. Our receptionists do not provide medical advice or interpret results.',
   },
   {
     icon: 'icon-price-tag',
-    title: 'Billing & Admin Questions',
-    body: 'Answer approved fee and practice FAQs, and route account-specific enquiries to your team.',
+    title: 'Billing and General Practice Questions',
+    body: 'We answer approved questions about fees, payment arrangements, office hours and practice policies using your supplied information. Enquiries requiring account access or staff assistance are passed to the right team.',
   },
   {
     icon: 'icon-phone-chat',
-    title: 'Clinician & Professional Calls',
-    body: "Capture the caller's organisation and purpose, then follow your approved professional-contact route.",
+    title: 'Calls from Clinicians and Healthcare Partners',
+    body: 'We handle calls from healthcare providers, laboratories, referral partners and professional organisations. Our receptionists collect caller details and follow your instructions for transfers or message delivery.',
   },
 ]
 
@@ -53,19 +53,19 @@ export default function MedicalServices() {
       <div className="site-container">
         <div className="mx-auto max-w-3xl text-center">
           <p className="icon-mask icon-medical-cross [--icon-size:1rem] inline-flex items-center gap-2 bg-[#8CA365]/10 text-[#5f7a3a] rounded-full text-sm font-semibold px-4 py-1.5">
-            Medical answering services
+            Medical answering service for clinics
           </p>
           <h2
             id="medical-services-heading"
             className="mt-4 text-3xl sm:text-4xl md:text-5xl font-bold leading-[1.14] tracking-tight text-[#1b4332]"
           >
-            Patient and Practice Calls{' '}
+            Complete Call Support{' '}
             <br />
-            We Can Handle
+            for Your Medical Practice
           </h2>
           <p className="mt-3 text-lg leading-relaxed text-gray-600">
-            Give appointment requests, patient messages and professional enquiries a clear route through your
-            practice&rsquo;s approved call plan.
+            Our medical receptionists handle different types of administrative calls using your approved instructions.
+            We collect the information your team needs and make sure each enquiry reaches the right person.
           </p>
 
           <ul className="mt-5 flex list-none flex-wrap items-center justify-center gap-x-3 gap-y-2">
@@ -114,10 +114,10 @@ export default function MedicalServices() {
             ></span>
             <span className="min-w-0">
               <span className="block text-[1.15rem] font-extrabold text-white">
-                Your practice. Your instructions. A clear next step.
+                Your practice. Your priorities. Better call handling.
               </span>
               <span className="mt-1 block text-base text-white/70">
-                Choose the call types and handling tasks your team needs.
+                Choose the types of calls you need covered and the tasks you want our receptionists to handle.
               </span>
             </span>
           </p>
@@ -132,7 +132,7 @@ export default function MedicalServices() {
 
         {/* Keeps the scope honest: reception support, not clinical care. */}
         <p className="mt-5 text-center text-sm text-gray-600">
-          Reception support follows your agreed plan. Clinical decisions remain with your healthcare team.
+          Our receptionists follow your approved instructions. All clinical decisions stay with your healthcare team.
         </p>
       </div>
     </section>
