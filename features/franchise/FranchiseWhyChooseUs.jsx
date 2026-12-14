@@ -3,33 +3,33 @@ import Link from 'next/link'
 const REASONS = [
   {
     icon: 'icon-sliders',
-    title: 'A Call Plan for Your Franchise',
-    body: 'Set greetings, enquiry questions and contact rules around your brand and locations. Give customer calls a defined route.',
+    title: 'A Custom Call Plan for Your Franchise',
+    body: 'We configure approved greetings, qualifying questions and routing rules around your brand standards and branch locations. Every incoming customer call follows a structured path so enquiries always reach the exact person responsible.',
   },
   {
     icon: 'icon-phone-forward',
-    title: 'Defined Local & Backup Routes',
-    body: 'Agree local contacts, retry steps and final fallback. Follow the approved route when the first contact is unavailable.',
+    title: 'Defined Local and Backup Routes',
+    body: 'We establish primary local contacts, retry intervals and final fallback workflows for every branch. Whenever your first-choice contact is unavailable or busy, receptionists immediately follow your pre-approved backup route without leaving callers waiting.',
   },
   {
     icon: 'icon-doc-check',
     title: 'Clear, Consistent Call Records',
-    body: 'Receive agreed enquiry details, the assigned location and action taken. Keep attempted transfers and message outcomes clear.',
+    body: 'You receive structured summaries containing agreed lead details, the assigned franchise territory and the exact action taken. Every live transfer attempt, booking or message outcome is logged clearly so nothing slips through.',
   },
   {
     icon: 'icon-shield-check',
     title: 'Brand Standards with Local Detail',
-    body: 'Keep the core greeting and approved answers consistent while using the right service areas, hours and booking rules for each location.',
+    body: 'Our team maintains your unified brand greeting and approved FAQ responses across every interaction while seamlessly applying each branch’s specific service boundaries, operating hours and local appointment rules when assisting callers.',
   },
   {
     icon: 'icon-layers',
-    title: 'Setup Around Your Workflow',
-    body: 'Review forwarding, booking access and message delivery before launch. Test the agreed local routes and exception scenarios.',
+    title: 'Setup Built Around Your Workflow',
+    body: 'Before going live, we audit your call forwarding settings, calendar access and message delivery channels. We thoroughly test all local routing paths and exception scenarios so your franchise network launches smoothly.',
   },
   {
     icon: 'icon-pencil-circle',
     title: 'Instructions That Stay Current',
-    body: 'Review contacts, schedules and local details as your network changes. Agree who requests and approves updates.',
+    body: 'As your franchise network grows, we regularly review branch contacts, holiday schedules and local service details. Clear governance rules define who can submit updates and who approves changes across your locations.',
   },
 ]
 
@@ -46,14 +46,14 @@ export default function FranchiseWhyChooseUs() {
               id="franchise-why-heading"
               className="mt-4 text-3xl sm:text-4xl md:text-5xl font-bold leading-[1.12] tracking-tight text-white"
             >
-              Why Choose Us for{' '}
+              What Makes Us the Right{' '}
               <br />
-              Franchise Answering?
+              Partner for Franchise Answering?
             </h2>
           </div>
           <p className="text-lg leading-relaxed text-white/70 lg:pt-14">
-            Your franchise has its own brand standards, territories and local teams. We build the call plan around
-            those details for a clear, consistent handoff.
+            Your franchise network has distinct brand guidelines, service territories and local teams. We structure
+            every call plan around those specifics to ensure clean, reliable handoffs.
           </p>
         </div>
 
@@ -76,7 +76,7 @@ export default function FranchiseWhyChooseUs() {
               Your brand. Your locations. A clear handoff.
             </span>
             <span className="mt-1 block text-lg text-white/70">
-              Let&rsquo;s define how customer enquiries reach the right franchise team.
+              Let&rsquo;s map out exactly how customer enquiries reach the right franchise team.
             </span>
           </p>
 

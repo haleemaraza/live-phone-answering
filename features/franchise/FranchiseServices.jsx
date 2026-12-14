@@ -4,43 +4,43 @@ import Link from 'next/link'
 const SERVICES = [
   {
     icon: 'icon-user-plus',
-    title: 'New Customer Enquiries',
-    body: 'Capture the requested service, service address and callback details for the appropriate franchise team.',
+    title: '1. New Customer Enquiries',
+    body: 'Every new enquiry is an opportunity to connect with a potential customer. Our receptionists answer questions using your approved information and collect important details, such as the service requested, location and contact number. We then pass the enquiry to the right franchise team so they can follow up and help the customer take the next step.',
   },
   {
     icon: 'icon-calendar-refresh',
-    title: 'Appointments & Changes',
-    body: "Book, reschedule or record requests using the correct location's calendar and approved booking rules.",
+    title: '2. Appointments and Changes',
+    body: 'Make it easier for customers to book, change or ask about appointments. Our receptionists follow each location’s calendar and approved booking rules when handling these requests. We collect the necessary details, record booking or rescheduling requests and share them with the right team.',
   },
   {
     icon: 'icon-buildings-arrow',
-    title: 'Location & Territory Routing',
-    body: 'Check the service area or preferred branch, then follow the agreed route to the responsible location.',
+    title: '3. Location and Territory Routing',
+    body: 'Not every customer needs to speak with the same branch. We check the caller’s location, service area or preferred franchise before directing their request. By following your agreed routing instructions, we help customers reach the right team without unnecessary transfers.',
   },
   {
     icon: 'icon-moon',
-    title: 'After-Hours & Overflow Calls',
-    body: 'Follow agreed call instructions when local teams are busy or closed, including approved backup contacts.',
+    title: '4. After-Hours and Overflow Calls',
+    body: 'Customer calls don’t always come in during regular business hours. We can answer calls when your local teams are busy, unavailable or closed. Our receptionists follow your after-hours and overflow instructions, collect messages and contact approved backup contacts when needed.',
   },
   {
     icon: 'icon-filter-check',
-    title: 'Lead Capture & Qualification',
-    body: 'Ask approved questions about customer needs, timing and service eligibility before passing on the enquiry.',
+    title: '5. Lead Capture and Qualification',
+    body: 'A new lead needs the right attention and follow-up. Our receptionists ask approved questions to understand what the customer needs, when they need the service and whether it falls within your service area. We record the answers and pass the information to the appropriate franchise team.',
   },
   {
     icon: 'icon-doc-reply',
-    title: 'Existing Customer Messages',
-    body: 'Record job, booking and account questions, then send them to the team responsible for follow-up.',
+    title: '6. Existing Customer Messages',
+    body: 'Your existing customers may call with questions about bookings, ongoing jobs or their accounts. Our receptionists listen, collect the relevant details and record each message clearly. We then send it to the team responsible for handling the request.',
   },
   {
     icon: 'icon-bell',
-    title: 'Complaints & Escalation',
-    body: 'Capture the concern and follow the approved local or head-office route, including backup instructions.',
+    title: '7. Complaints and Escalations',
+    body: 'When a customer has a problem, they need to know someone is listening. Our receptionists record the concern, collect the necessary details and follow your approved escalation process. Depending on the situation, we direct the call or message to the local manager, head office or designated backup contact.',
   },
   {
     icon: 'icon-briefcase',
-    title: 'Franchise Development Enquiries',
-    body: 'Record prospective franchisee interest and pass the details to your franchise development team.',
+    title: '8. Franchise Development Enquiries',
+    body: 'Interested franchise partners may contact your business to learn about available opportunities. Our receptionists collect their contact details, record their questions and ask any approved initial screening questions. We then forward the information to your franchise development team for follow-up.',
   },
 ]
 
@@ -60,11 +60,12 @@ export default function FranchiseServices() {
           >
             Franchise Calls{' '}
             <br />
-            We Can Handle
+            We Can Help You Manage
           </h2>
           <p className="mt-3 text-lg leading-relaxed text-gray-600">
-            Give customer enquiries, appointment requests and local team messages a clear route through your
-            franchise&rsquo;s approved call plan.
+            Give every customer a clear and helpful response, no matter which franchise location they call. Our
+            receptionists handle new enquiries, appointment requests, customer messages and more, following your
+            approved call-handling instructions.
           </p>
 
           <ul className="mt-5 flex list-none flex-wrap items-center justify-center gap-x-3 gap-y-2">
@@ -111,10 +112,10 @@ export default function FranchiseServices() {
             ></span>
             <span className="min-w-0">
               <span className="block text-[1.15rem] font-extrabold text-white">
-                Your brand. Your locations. A clear next step.
+                Your brand. Every location. One clear call plan.
               </span>
               <span className="mt-1 block text-base text-white/70">
-                Choose the call types and handling tasks your franchise network needs.
+                Choose the call types, locations and support tasks your franchise network needs.
               </span>
             </span>
           </p>
@@ -130,7 +131,7 @@ export default function FranchiseServices() {
         {/* What a given plan supports is agreed at setup, so the cards describe
             tasks rather than promise all of them. */}
         <p className="mt-5 text-center text-sm text-gray-600">
-          Call handling follows your agreed brand and location instructions.
+          All calls are handled according to your approved brand guidelines and location-specific instructions.
         </p>
       </div>
     </section>

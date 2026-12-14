@@ -6,22 +6,22 @@ const ROLES = [
     icon: 'icon-org-chart',
     eyebrow: 'Brand-wide standards',
     title: 'For Franchisors',
-    body: 'Set shared greetings, approved answers and exception routes for participating locations.',
-    checks: ['Brand-approved call instructions', 'Defined head-office escalation'],
+    body: 'Establish unified greetings, approved FAQs and escalation paths across all participating branches.',
+    checks: ['Standardized brand call scripts', 'Clear head-office escalation workflows'],
   },
   {
     icon: 'icon-overlap',
     eyebrow: 'Coordinated local support',
     title: 'For Multi-Unit Operators',
-    body: "Keep each location's contacts, opening hours and booking rules distinct within a coordinated call plan.",
-    checks: ['Location-specific contacts and calendars', 'Clear routing across your locations'],
+    body: 'Manage separate contact lists, operating hours and booking rules for every site under one streamlined call plan.',
+    checks: ['Branch-specific contacts and schedules', 'Accurate call routing across multiple sites'],
   },
   {
     icon: 'icon-building',
     eyebrow: 'Support for your location',
     title: 'For Individual Franchisees',
-    body: "Support local enquiries, messages and appointment requests using your franchise's approved process.",
-    checks: ['Overflow and agreed-hours support', 'Call handling that follows brand guidelines'],
+    body: 'Handle local customer enquiries, messages and booking requests in line with your brand’s approved procedures.',
+    checks: ['Coverage during peak overflow and set hours', 'On-brand call handling on every interaction'],
   },
 ]
 
@@ -38,14 +38,13 @@ export default function FranchiseRoles() {
               id="franchise-roles-heading"
               className="mt-4 text-3xl sm:text-4xl md:text-5xl font-bold leading-[1.14] tracking-tight text-[#1b4332]"
             >
-              Built Around{' '}
+              Tailored to the Way{' '}
               <br />
-              How You Manage{' '}
-              <br />
-              Your Franchise
+              Your Franchise Runs
             </h2>
             <p className="mt-4 text-lg leading-relaxed text-gray-600">
-              From brand-wide standards to local call handling, build support around the way your franchise operates.
+              Whether you oversee network-wide standards or local branch calls, structure your support around your
+              exact operating model.
             </p>
 
             <div className="mt-6 flex items-start gap-4 rounded-xl bg-[#eef0e6] px-5 py-5">
@@ -58,7 +57,7 @@ export default function FranchiseRoles() {
                   One location or a growing network.
                 </span>
                 <span className="mt-1 block text-base leading-relaxed text-gray-600">
-                  A clear call plan for the people responsible.
+                  A structured call workflow designed for the people in charge.
                 </span>
               </span>
             </div>
@@ -102,7 +101,9 @@ export default function FranchiseRoles() {
             <span className="block text-[1.2rem] font-extrabold text-white">
               Your role. Your locations. The right call plan.
             </span>
-            <span className="mt-1 block text-base text-white/70">Tell us how your franchise handles calls today.</span>
+            <span className="mt-1 block text-base text-white/70">
+              Share how your franchise currently manages incoming calls.
+            </span>
           </p>
           <Link
             prefetch={false}

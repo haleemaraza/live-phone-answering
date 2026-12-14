@@ -4,29 +4,29 @@ const STEPS = [
   {
     number: '01',
     icon: 'icon-headset',
-    title: 'Answer in Your Brand Name',
-    body: 'A receptionist uses your approved greeting and establishes why the customer is calling.',
+    title: '01. Greet Callers in Your Brand Name',
+    body: 'A dedicated receptionist answers using your approved brand greeting to create a welcoming, consistent first impression. They listen carefully, build rapport and quickly identify the exact reason the customer is calling your business today.',
     tag: 'Your approved greeting',
   },
   {
     number: '02',
     icon: 'icon-id-card',
-    title: 'Confirm the Location and Details',
-    body: 'Identify the relevant branch or service address and capture the information your team needs.',
+    title: '02. Confirm the Location and Details',
+    body: 'The receptionist identifies the nearest branch or verifies the customer’s service address against your directory. They carefully collect all required contact information, service needs and notes so your local team has full context immediately.',
     tag: 'The right local details',
   },
   {
     number: '03',
     icon: 'icon-list-check',
-    title: 'Follow Your Call Instructions',
-    body: 'Handle the appointment, message or transfer request using the agreed brand and location rules.',
+    title: '03. Follow Your Call Instructions',
+    body: 'Using your agreed brand guidelines and location-specific rules, the receptionist handles the request accurately. Whether scheduling an appointment, taking a detailed message or transferring the caller live, every action aligns with your approved protocols.',
     tag: 'Your permitted tasks',
   },
   {
     number: '04',
     icon: 'icon-doc-check',
-    title: 'Deliver a Clear Next Step',
-    body: 'Send the enquiry to the designated team and record whether a message, transfer or booking was completed.',
+    title: '04. Deliver a Clear Next Step',
+    body: 'Once the call wraps up, the receptionist routes the enquiry straight to the designated team. They log whether a booking, live transfer or message was completed so everyone knows the exact status and follow-up plan.',
     tag: 'A clearly recorded outcome',
   },
 ]
@@ -43,7 +43,7 @@ export default function FranchiseHowItWorks() {
           Service Works
         </>
       }
-      intro="From your approved greeting to a clear handoff, each call follows the plan agreed for your franchise network."
+      intro="From your approved greeting to a seamless handoff, every call follows the exact workflow designed for your franchise network."
       steps={STEPS}
       ctaLabel="Plan My Franchise Call Setup"
     >
@@ -55,7 +55,8 @@ export default function FranchiseHowItWorks() {
               One brand. Local instructions. A clear handoff.
             </span>
             <span className="mt-1 block text-base text-white/70">
-              Build a call plan around your locations, opening hours and follow-up procedures.
+              Design a customized call plan tailored around your franchise locations, operating hours and follow-up
+              workflows.
             </span>
           </p>
         </div>
