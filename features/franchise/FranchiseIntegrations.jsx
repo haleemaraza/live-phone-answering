@@ -13,7 +13,7 @@ const PHONE_SYSTEMS = [
 const TOOL_GROUPS = [
   {
     eyebrow: 'CRM & enquiries',
-    note: 'Review where enquiry records should go.',
+    note: 'Determine exactly where customer records and lead details should be sent.',
     tools: [
       { name: 'HubSpot', logo: '/icons/logo/hubspot.webp' },
       { name: 'Salesforce', logo: '/icons/logo/Salesforce.com_logo.svg.webp' },
@@ -21,37 +21,37 @@ const TOOL_GROUPS = [
   },
   {
     eyebrow: 'Booking & calendars',
-    note: 'Check local calendars and booking permissions.',
+    note: 'Verify branch-level schedules and appointment booking permissions.',
     tools: [{ name: 'Calendly', logo: '/logos/calendly.svg' }, { name: 'Microsoft 365' }],
   },
   {
     eyebrow: 'Field-service workflows',
-    note: 'Review the tasks and access each location needs.',
+    note: 'Outline the specific actions and system access each location requires.',
     tools: [{ name: 'Jobber' }, { name: 'ServiceTitan' }],
   },
 ]
 
 const FLOW = [
-  { icon: 'icon-phone', label: 'Answer the call' },
-  { icon: 'icon-clipboard-check', label: 'Follow the call plan' },
-  { icon: 'icon-doc-check', label: 'Record the next step' },
+  { icon: 'icon-phone', label: 'Answer incoming calls' },
+  { icon: 'icon-clipboard-check', label: 'Follow your custom call plan' },
+  { icon: 'icon-doc-check', label: 'Log the agreed next step' },
 ]
 
 const NOTES = [
   {
     icon: 'icon-phone',
     title: 'Keep Number Handling Clear',
-    body: 'Review your existing numbers, carrier forwarding settings and transfer instructions.',
+    body: 'Audit your active phone numbers, carrier forwarding settings and live transfer rules.',
   },
   {
     icon: 'icon-calendar',
     title: 'Use the Right Local Calendar',
-    body: 'Confirm the location, appointment rules and whether a booking is confirmed or requested.',
+    body: 'Verify the branch location, scheduling rules and whether an appointment is booked outright or logged as a request.',
   },
   {
     icon: 'icon-gear',
     title: 'Define the Connection Method',
-    body: 'Agree whether tasks use a connector, authorized portal access or message delivery.',
+    body: 'Clarify whether workflows rely on a direct integration, authorized portal access or structured message delivery.',
   },
 ]
 
@@ -83,12 +83,13 @@ export default function FranchiseIntegrations() {
             id="franchise-integrations-heading"
             className="mt-4 text-3xl sm:text-4xl md:text-5xl font-bold leading-[1.14] tracking-tight text-[#1b4332]"
           >
-            Your Phone Numbers, Booking Tools{' '}
+            Connect Your Phone Lines, Scheduling{' '}
             <br />
-            and Franchise Workflows
+            Tools and Franchise Systems
           </h2>
           <p className="mt-3 text-lg leading-relaxed text-gray-600">
-            Plan call forwarding, scheduling access and enquiry delivery around the systems your locations use.
+            Coordinate call forwarding, calendar access and enquiry routing around the platforms your branches already
+            use.
           </p>
         </div>
 
@@ -101,7 +102,7 @@ export default function FranchiseIntegrations() {
         <div className="mt-6 grid grid-cols-1 items-stretch gap-5 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)_minmax(0,1fr)] lg:gap-6">
           <div className="rounded-xl border border-gray-300/50 bg-white p-6">
             <h3 className="text-[1.3rem] font-extrabold text-[#1b4332]">Phone Systems</h3>
-            <p className="mt-1 text-base text-gray-600">Review forwarding and transfer options.</p>
+            <p className="mt-1 text-base text-gray-600">Evaluate your call forwarding setups and live transfer rules.</p>
             <ul className="mt-5 list-none space-y-4">
               {PHONE_SYSTEMS.map((tool) => (
                 <li
@@ -183,7 +184,9 @@ export default function FranchiseIntegrations() {
             direct integration exists. */}
         <div className="mt-8 flex flex-col items-start gap-5 rounded-xl bg-[#eef0e6] px-6 py-5 sm:flex-row sm:items-center sm:justify-between">
           <p>
-            <span className="block text-[1.15rem] font-extrabold text-[#1b4332]">Shown platforms are examples.</span>
+            <span className="block text-[1.15rem] font-extrabold text-[#1b4332]">
+              Displayed platforms are illustrative examples.
+            </span>
             <span className="mt-1 block text-base text-gray-600">
               Supported tasks and connection methods are confirmed during setup.
             </span>

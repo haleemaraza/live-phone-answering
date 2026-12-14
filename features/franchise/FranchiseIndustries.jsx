@@ -41,18 +41,18 @@ export default function FranchiseIndustries() {
       <div className="site-container">
         <div className="mx-auto max-w-3xl text-center">
           <p className="icon-mask icon-buildings-arrow [--icon-size:1rem] inline-flex items-center gap-2 bg-[#8CA365]/10 text-[#5f7a3a] rounded-full text-sm font-semibold px-4 py-1.5">
-            Franchise industries
+            Franchise industries we cover
           </p>
           <h2
             id="franchise-industries-heading"
             className="mt-4 text-3xl sm:text-4xl md:text-5xl font-bold leading-[1.14] tracking-tight text-[#1b4332]"
           >
-            Call Support for Different Types{' '}
+            Live Call Support for Different{' '}
             <br />
-            of Franchise Businesses
+            Kinds of Franchise Businesses
           </h2>
           <p className="mt-3 text-lg leading-relaxed text-gray-600">
-            Adapt customer enquiries, appointment requests and local messages to the way your franchise operates.
+            Custom scripts, greetings, call recording and message taking for multiple businesses.
           </p>
         </div>
 
@@ -95,10 +95,10 @@ export default function FranchiseIndustries() {
         <div className="mt-6 flex flex-col items-start gap-5 rounded-xl bg-[#1d4b37] px-6 py-5 sm:flex-row sm:items-center sm:justify-between">
           <p>
             <span className="block text-[1.2rem] font-extrabold text-white">
-              Your industry. Your brand. Your local call plan.
+              Your business. Your industry. Your custom call plan.
             </span>
             <span className="mt-1 block text-base text-white/70">
-              Choose the call types and approved tasks your franchise needs.
+              Choose the types of calls and tasks as per your business.
             </span>
           </p>
           <Link
@@ -110,7 +110,7 @@ export default function FranchiseIndustries() {
           </Link>
         </div>
 
-        <p className="mt-5 text-center text-sm text-gray-600">Call handling scope is agreed for each franchise.</p>
+        <p className="mt-5 text-center text-sm text-gray-600">Scope of call handling is discussed accordingly.</p>
       </div>
     </section>
   )

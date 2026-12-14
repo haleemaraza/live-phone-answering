@@ -6,27 +6,27 @@ const SHARED = [
   {
     icon: 'icon-chat',
     title: 'Greeting & Tone',
-    body: 'Use your approved brand name, welcome and style of conversation.',
+    body: 'Answer using your approved brand name, welcome script and conversational style.',
   },
   {
     icon: 'icon-layers',
     title: 'Service Descriptions',
-    body: 'Give consistent answers about the services your network offers.',
+    body: 'Provide clear, uniform explanations of the core services offered across your network.',
   },
   {
     icon: 'icon-clipboard-check',
     title: 'Required Lead Questions',
-    body: 'Capture the agreed details before passing on an enquiry.',
+    body: 'Gather all essential customer details before routing or handing off an enquiry.',
   },
   {
     icon: 'icon-headset',
     title: 'Complaint Procedures',
-    body: "Follow the brand's approved escalation instructions.",
+    body: 'Handle customer issues by following your brand’s approved escalation workflow.',
   },
   {
     icon: 'icon-doc-check',
     title: 'Approved Answers',
-    body: 'Stay within the information your brand has authorized.',
+    body: 'Respond strictly using facts and messaging authorized by your brand.',
   },
 ]
 
@@ -34,31 +34,36 @@ const LOCAL = [
   {
     icon: 'icon-calendar',
     title: 'Opening Hours & Holidays',
-    body: 'Use the current schedule for the relevant location.',
+    body: 'Reference the active operating schedule and holiday hours for each specific branch.',
   },
   {
     icon: 'icon-overlap',
     title: 'Service Areas & Availability',
-    body: 'Check the approved territory and services offered locally.',
+    body: 'Verify the approved coverage zone and local service availability before confirming details.',
   },
   {
     icon: 'icon-calendar-check',
     title: 'Booking Calendars',
-    body: "Follow each location's permitted appointment rules.",
+    body: 'Schedule appointments strictly according to each location’s permitted booking rules.',
   },
   {
     icon: 'icon-users',
     title: 'Local & Backup Contacts',
-    body: 'Use the right contact order for messages and transfers.',
+    body: 'Follow the designated contact priority list for routing messages and live transfers.',
   },
   {
     icon: 'icon-price-tag',
     title: 'Authorized Prices & Offers',
-    body: 'Share local details only where the brand permits them.',
+    body: 'Share branch-specific pricing or promotions only where your brand permits them.',
   },
 ]
 
-const CHANGE_STEPS = ['Request a change', 'Authorized contact approves', 'Effective date recorded', 'Instructions checked']
+const CHANGE_STEPS = [
+  'Submit a change request',
+  'Designated contact signs off',
+  'Effective date logged',
+  'Instructions verified',
+]
 
 function InstructionList({ items, theme }) {
   return (
@@ -91,12 +96,13 @@ export default function FranchiseBrandStandards() {
             id="franchise-standards-heading"
             className="mt-4 text-3xl sm:text-4xl md:text-5xl font-bold leading-[1.14] tracking-tight text-[#1b4332]"
           >
-            One Brand Standard.{' '}
+            Unified Brand Standards.{' '}
             <br />
-            The Right Details for Each Location.
+            Accurate Details for Every Branch.
           </h2>
           <p className="mt-3 text-lg leading-relaxed text-gray-600">
-            Keep your greeting and service standards consistent while approved local details guide each call.
+            Maintain a consistent greeting and service experience across your network while letting approved local
+            details guide every call.
           </p>
         </div>
 
@@ -116,7 +122,7 @@ export default function FranchiseBrandStandards() {
           </div>
         </div>
 
-        <h3 className="mt-9 text-[1.3rem] font-extrabold text-[#1b4332]">Keep changes clear and approved.</h3>
+        <h3 className="mt-9 text-[1.3rem] font-extrabold text-[#1b4332]">Keep updates structured and approved.</h3>
 
         <ol className="mt-5 grid list-none grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
           {CHANGE_STEPS.map((step, index) => (
@@ -138,12 +144,13 @@ export default function FranchiseBrandStandards() {
         </ol>
 
         <p className="mt-5 text-center text-sm text-gray-600">
-          Agree who can request updates and who approves brand-wide or local changes.
+          Define in advance who can submit updates and who holds approval rights for network-wide versus local branch
+          changes.
         </p>
 
         <div className="mt-6 flex flex-col items-start gap-5 rounded-xl bg-[#eef0e6] px-6 py-5 sm:flex-row sm:items-center sm:justify-between">
           <p className="text-[1.15rem] font-extrabold text-[#1b4332]">
-            Consistent where it matters. Specific where it helps.
+            Consistent where it counts. Tailored where it matters.
           </p>
           <Link
             prefetch={false}

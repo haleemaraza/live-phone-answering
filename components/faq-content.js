@@ -532,49 +532,51 @@ export const medicalFaq = {
     }
   ]
 }
+// The supplied document headed this section "Medical Answering Service", which
+// is a carry-over from the medical page: every question below is about
+// franchises, so the heading names the franchise service.
 export const franchiseFaq = {
-  "heading": "Frequently Asked Questions About Franchise Answering Services",
-  "intro": "Everything you need to know about brand-approved call handling, location routing, and getting your network set up.",
-  "sideTitle": "Have a specific question?",
-  "sideBody": "Our team is here to help you build a call plan for your brand and your locations.",
+  "heading": "Frequently Asked Questions About Franchise Answering Service",
+  "intro": "Everything you need to know about how we work, how you can get started and pricing.",
+  "sideTitle": "Have a specific question not answered here?",
+  "sideBody": "Contact us and we will be happy to answer your questions.",
   "linkText": "Contact Support",
   "linkHref": "/contact-us",
   "items": [
     {
       "q": "What is a franchise answering service?",
-      "a": "A franchise answering service provides live receptionists who answer calls in your brand name across multiple locations. They capture customer enquiries, follow your approved call instructions, and route each request to the franchise location responsible for it."
+      "a": "A franchise answering service handles incoming calls for franchise businesses. Receptionists answer customer enquiries, capture leads, take messages, and direct calls to the right location."
     },
     {
-      "q": "How do you know which location a call belongs to?",
-      "a": "We confirm the service address and what the customer is requesting, then match it against your franchise directory of approved territories and service types. The enquiry then follows the agreed route to the responsible location."
+      "q": "Can you handle calls for multiple franchise locations?",
+      "a": "Yes. We can follow location-specific greetings, contact details, and call routing instructions to help callers reach the correct franchise location."
     },
     {
-      "q": "What happens when territories overlap or a caller is outside your coverage?",
-      "a": "Those exceptions are agreed in advance. Uncertain matches go to your nominated review contact before the enquiry is assigned, callers outside coverage receive your approved response and the request is recorded for the designated team, and when a location is unavailable we follow the agreed backup or callback route."
+      "q": "Can your receptionists answer calls using our brand name?",
+      "a": "Yes. Our receptionists use your approved business name, greeting, and call scripts to provide a consistent experience for your customers."
     },
     {
-      "q": "Can each location have its own hours, contacts and calendar?",
-      "a": "Yes. Your greeting, service descriptions, required questions and approved answers stay consistent brand-wide, while opening hours, service areas, booking calendars, local and backup contacts, and authorized prices are set per location."
+      "q": "Can you capture leads from incoming calls?",
+      "a": "Yes. We collect customer details and enquiry information based on your instructions, helping your franchise team follow up with potential customers."
     },
     {
-      "q": "Can you work with franchisors, multi-unit owners and single franchisees?",
-      "a": "Yes. Franchisors set shared greetings, approved answers and head-office escalation routes; multi-unit operators keep each location's contacts and booking rules distinct within one coordinated plan; individual franchisees get local enquiry, message and overflow support that follows brand guidelines."
+      "q": "Can you transfer calls to individual franchise owners?",
+      "a": "Yes. We can route calls to designated franchise owners, managers, or team members according to your approved contact list and transfer instructions."
     },
     {
-      "q": "How are changes to call instructions handled?",
-      "a": "Changes follow an agreed path: a request is raised, an authorized contact approves it, the effective date is recorded, and the instructions are checked. You decide who can request updates and who approves brand-wide or local changes."
+      "q": "Do you provide after-hours and weekend answering?",
+      "a": "Yes. Our receptionists are available 24/7, including weekends and holidays, so your franchise can continue receiving calls outside regular business hours."
     },
     {
-      "q": "Do you work with our phone system and booking tools?",
-      "a": "We review your existing numbers, carrier forwarding settings and transfer instructions, confirm which local calendars and booking permissions apply, and agree whether tasks use a connector, authorized portal access or message delivery. Supported tasks and connection methods are confirmed during setup."
+      "q": "Can you manage appointment scheduling?",
+      "a": "Yes. We can handle appointment requests and scheduling tasks based on your plan, approved procedures, and compatible booking software."
     },
     {
-      "q": "Can you handle after-hours and overflow calls for local teams?",
-      "a": "Yes. When local teams are busy or closed we follow your agreed call instructions, including approved backup contacts, so customer enquiries are captured and passed to the right team for follow-up."
+      "q": "How much does a franchise answering service cost?",
+      "a": "Plans start at $199 per month for 100 minutes. We also offer 250-minute and 500-minute plans, with custom options for larger franchise networks."
     }
   ]
 }
-
 export const messageTakingFaq = {
   "heading": "Frequently Asked Questions About Message Taking Services",
   "intro": "Everything you need to know about how messages are captured, what they contain, and how they reach your team.",

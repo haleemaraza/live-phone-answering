@@ -19,7 +19,7 @@ const CRUMBS = [
   { label: 'Industries', href: '/industries-served' },
 ]
 
-const CHECKS = ['Brand-approved greetings', 'Location-specific routing', 'Clear follow-up']
+const CHECKS = ['Consistent brand greetings', 'Calls routed to the right location', 'Clear messages and follow-ups']
 
 // Placeholder photography: swap for real franchise location shots when they
 // are available — the labels below each image stay the same.
@@ -96,27 +96,29 @@ export default function FranchiseHero() {
               {/* Explicit line breaks: letting this wrap on its own changes the
                   heading's height when the brand font swaps in, which shifts
                   everything below it (measured 0.083 CLS before this). */}
-              Franchise{' '}
+              Franchise Answering Service{' '}
               <br />
-              Answering Service{' '}
+              for Growing{' '}
               <br />
-              for <span className="text-[#6b8a3e]">Multi-Location</span>{' '}
+              <span className="text-[#6b8a3e]">Multi-Location</span>{' '}
               <br />
               <span className="text-[#6b8a3e]">Brands</span>
             </h1>
 
             <p className="mt-5 text-[1.12rem] font-bold text-[#1a2e35]">
-              One brand voice. Every location connected.
+              One trusted voice for every franchise location.
             </p>
 
             <p className="mt-4 max-w-lg text-lg leading-relaxed text-gray-600">
-              Keep your local teams focused on customers. We answer in your brand name, capture enquiries and route
-              each request to the appropriate franchise location.
+              Keep your customers connected and your local teams focused on running the business. Our receptionists
+              answer calls in your brand&rsquo;s name, listen to customer needs, capture important details and direct
+              each enquiry to the right franchise location.
             </p>
 
             <p className="mt-4 max-w-lg text-lg leading-relaxed text-gray-600">
-              From one franchise to a growing network, build a call plan around your locations, opening hours and
-              approved instructions.
+              Whether you manage a few branches or a growing franchise network, we make sure every caller gets a
+              helpful and consistent response. Your customers receive the same professional service, no matter which
+              location they contact.
             </p>
 
             <div className="mt-7 flex flex-col gap-4 sm:flex-row">
@@ -204,7 +206,7 @@ export default function FranchiseHero() {
             </div>
 
             <p className="mt-4 rounded-xl bg-[#1d4b37] px-6 py-4 text-center text-[1.15rem] font-extrabold text-white">
-              Your calls answered. Your locations connected.
+              Your calls answered. Every location connected.
             </p>
           </div>
         </div>

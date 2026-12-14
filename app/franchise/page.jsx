@@ -8,6 +8,7 @@ import FranchiseBrandStandards from '@/features/franchise/FranchiseBrandStandard
 import FranchiseIntegrations from '@/features/franchise/FranchiseIntegrations'
 import FranchiseIndustries from '@/features/franchise/FranchiseIndustries'
 import FranchiseWhyChooseUs from '@/features/franchise/FranchiseWhyChooseUs'
+import FranchiseChallenges from '@/features/franchise/FranchiseChallenges'
 import PlanPricing from '@/components/PlanPricing'
 import Testimonials from '@/components/Testimonials'
 import FaqSection from '@/components/FaqSection'
@@ -17,9 +18,12 @@ import { franchiseFaq } from '@/components/faq-content'
 const BASE_URL = 'https://livephoneanswering.com'
 
 export const metadata = {
-  title: 'Franchise Answering Service | Live Phone Answering',
+  // Used verbatim: the written title already carries its own qualifier and at
+  // 55 characters fills the search result, so the brand suffix the other pages
+  // append would push it past where Google truncates.
+  title: 'Franchise Answering Service | Local Routing & Brand Care',
   description:
-    'Franchise answering service for multi-location brands. Live receptionists answer in your brand name, capture customer enquiries, and route each request to the right franchise location.',
+    'Route every franchise call to the right location using your approved brand greeting, local rules, and backup workflows. Plan your call setup today. Call now!',
   alternates: { canonical: '/franchise' },
   // Kept out of search for now: noindex tells Google not to list the page,
   // while follow still lets it reach the linked pages. Remove this line (and
@@ -30,9 +34,9 @@ export const metadata = {
     siteName: 'LivePhoneAnswering',
     locale: 'en_US',
     url: '/franchise',
-    title: 'Franchise Answering Service for Multi-Location Brands',
+    title: 'Franchise Answering Service for Growing Multi-Location Brands',
     description:
-      'One brand voice, every location connected — live receptionists follow your approved greeting, territory routing and local call instructions.',
+      'One trusted voice for every franchise location — live receptionists follow your approved greeting, territory routing and local call instructions.',
     images: [
       {
         url: '/images/Phone Answering Services.webp',
@@ -44,9 +48,9 @@ export const metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Franchise Answering Service for Multi-Location Brands',
+    title: 'Franchise Answering Service for Growing Multi-Location Brands',
     description:
-      'One brand voice, every location connected — live receptionists follow your approved greeting, territory routing and local call instructions.',
+      'One trusted voice for every franchise location — live receptionists follow your approved greeting, territory routing and local call instructions.',
     images: ['/images/Phone Answering Services.webp'],
   },
 }
@@ -97,18 +101,21 @@ export default function FranchiseAnsweringServicePage() {
       <FranchiseIndustries />
       <PlanPricing
         headingId="franchise-pricing-heading"
+        heading="Franchise Answering Service Plans That Grow With Your Business"
+        intro="Whether you manage one franchise location or oversee several, every customer call matters. Our franchise answering service helps you manage incoming enquiries, capture new leads and connect callers with the right location."
         descriptions={{
           'Starter Virtual Receptionist':
-            'For a single location that needs live call answering, customer message taking and basic call screening.',
+            'For individual franchise owners who need reliable phone support and professional customer service.',
           'Growth Virtual Receptionist':
-            'For growing networks that need enquiry intake, appointment requests and location routing.',
+            'For growing franchise locations that receive regular customer enquiries and need help managing daily calls.',
           'Business Virtual Receptionist':
-            'For higher call volumes, multiple locations and more detailed territory and escalation requirements.',
+            'For established franchise businesses and multi-location operators that need more organised call handling across their operations.',
         }}
-        customTitle="Need 1,000+ Minutes or Multi-Location Coverage?"
-        customBody="Discuss network size, territory routing and head-office escalation requirements with our team."
-        footnote="Call handling follows your agreed brand and location instructions."
+        customTitle="Managing Multiple Franchise Locations?"
+        customBody="If you oversee several franchise locations or manage a growing franchise network, you may need more than a standard answering plan. We'll review the support your franchise network needs and help you find a suitable arrangement."
+        footnote="All plans are subject to agreed service scope, call volume, software compatibility and setup requirements."
       />
+      <FranchiseChallenges />
       <Testimonials />
       <FaqSection {...franchiseFaq} />
       <ContactFormSection theme="dark" />

@@ -6,51 +6,51 @@ const STEPS = [
   {
     number: '01',
     icon: 'icon-home',
-    title: 'Confirm the Service Address',
-    body: 'Ask where the service is needed and what the customer is requesting.',
+    title: '1. Verify the Service Address',
+    body: 'Find out where the work is needed and what the caller is asking for.',
   },
   {
     number: '02',
     icon: 'icon-check-search',
-    title: 'Check the Approved Territory',
-    body: 'Match the address and service type against your franchise directory.',
+    title: '2. Match Against Approved Territories',
+    body: 'Compare the location and service requested with your franchise directory.',
   },
   {
     number: '03',
     icon: 'icon-phone-forward',
-    title: 'Follow the Local Call Plan',
-    body: 'Attempt the approved transfer or capture a callback request.',
+    title: '3. Execute the Local Call Plan',
+    body: 'Try the approved live transfer or log a callback request, making sure the caller gets a timely response.',
   },
   {
     number: '04',
     icon: 'icon-clipboard-check',
-    title: 'Record the Next Step',
-    body: 'Identify the receiving team and clearly state the outcome.',
+    title: '4. Document the Next Action',
+    body: 'Note the receiving team and clearly explain the outcome to the caller and your team.',
   },
 ]
 
 const EXAMPLE_ROWS = [
-  { label: 'Call type', value: 'New customer enquiry' },
-  { label: 'Service area', value: 'North territory' },
-  { label: 'Assigned to', value: 'Local franchise team' },
-  { label: 'Action taken', value: 'Callback request sent' },
+  { label: 'Enquiry type', value: 'New customer request' },
+  { label: 'Service zone', value: 'North region' },
+  { label: 'Routed to', value: 'Local franchise team' },
+  { label: 'Next step', value: 'Callback request logged' },
 ]
 
 const EXCEPTIONS = [
   {
     icon: 'icon-overlap',
-    title: 'Overlapping Territories',
-    body: 'Send uncertain matches to your nominated review contact before assigning the enquiry.',
+    title: 'Conflicting Boundaries',
+    body: 'When an address sits on overlapping borders or triggers conflicting rules, send the unclear match to your designated reviewer before assigning the lead. This prevents duplicate outreach and ensures the right franchise responds.',
   },
   {
     icon: 'icon-split-arrows',
-    title: 'Outside Coverage',
-    body: 'Use your approved response and record the request for the designated team to review.',
+    title: 'Out-of-Area Requests',
+    body: 'If a caller requests service outside approved zones, share your standard response explaining coverage limits. Log their contact details, location and service needs so your review team can assess future expansion or referrals.',
   },
   {
     icon: 'icon-phone-forward',
-    title: 'Location Unavailable',
-    body: 'Follow the agreed backup or callback route while keeping the enquiry with its assigned territory.',
+    title: 'Branch Unavailable',
+    body: 'When the assigned franchise cannot take live calls, use the agreed fallback or callback workflow immediately. Capture complete enquiry details and keep the lead tied to its home territory for prompt follow-up.',
   },
 ]
 
@@ -66,12 +66,12 @@ export default function FranchiseRouting() {
             id="franchise-routing-heading"
             className="mt-4 text-3xl sm:text-4xl md:text-5xl font-bold leading-[1.14] tracking-tight text-[#1b4332]"
           >
-            Help Every Enquiry Reach{' '}
+            Route Every Enquiry to{' '}
             <br />
             the Right Franchise Location
           </h2>
           <p className="mt-3 text-lg leading-relaxed text-gray-600">
-            Use your approved service areas and local instructions to give each enquiry a clear destination.
+            Rely on your approved service areas and local playbooks so every customer request lands where it belongs.
           </p>
         </div>
 
@@ -105,10 +105,10 @@ export default function FranchiseRouting() {
               ></span>
               <span className="min-w-0">
                 <span className="block text-[0.62rem] font-bold uppercase tracking-[0.16em] text-[#a8c47d]">
-                  Illustrative call example
+                  Sample call walkthrough
                 </span>
                 <span className="mt-1 block text-[1.2rem] font-extrabold leading-snug text-white">
-                  An enquiry with a clear destination.
+                  A request with a clear path forward.
                 </span>
               </span>
             </p>
@@ -123,12 +123,12 @@ export default function FranchiseRouting() {
             </dl>
 
             <p className="mt-5 rounded-lg bg-[#c9dfb0] px-5 py-3.5 text-center text-[1.05rem] font-bold text-[#1a2e35]">
-              Awaiting local follow-up
+              Pending local follow-up
             </p>
           </div>
         </div>
 
-        <h3 className="mt-9 text-[1.3rem] font-extrabold text-[#1b4332]">Clear instructions for the exceptions, too.</h3>
+        <h3 className="mt-9 text-[1.3rem] font-extrabold text-[#1b4332]">How to handle edge cases.</h3>
 
         <ul className="mt-4 grid list-none grid-cols-1 gap-6 border-t border-gray-300/50 pt-6 sm:grid-cols-3 sm:divide-x sm:divide-gray-300/50">
           {EXCEPTIONS.map((exception, index) => (
@@ -145,14 +145,14 @@ export default function FranchiseRouting() {
 
         <div className="mt-8 flex flex-col items-start gap-5 border-t border-gray-300/50 pt-6 sm:flex-row sm:items-center sm:justify-between">
           <p className="text-[1.15rem] font-extrabold text-[#1b4332]">
-            Your territories. Your routing rules. A clear handoff.
+            Your territories. Your rules. Seamless handoffs.
           </p>
           <Link
             prefetch={false}
             href="/contact-us"
             className="icon-mask icon-arrow-right [--icon-size:0.9rem] inline-flex flex-shrink-0 flex-row-reverse items-center gap-3 rounded-lg bg-[#1d4b37] px-6 py-3.5 text-base font-bold text-white transition-all hover:-translate-y-0.5 hover:bg-[#164032]"
           >
-            Plan My Franchise Call Routing
+            Set Up Franchise Call Routing
           </Link>
         </div>
       </div>
