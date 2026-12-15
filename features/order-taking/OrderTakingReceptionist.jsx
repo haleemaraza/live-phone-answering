@@ -4,18 +4,18 @@ import Link from 'next/link'
 const POINTS = [
   {
     icon: 'icon-chat',
-    title: 'Answer Approved Product Questions',
-    body: 'Use your catalogue and agreed answers to help callers understand product choices.',
+    title: 'Answer Product Questions With Confidence',
+    body: 'Whether customers ask about sizes, colours, features or available options, they receive helpful information within the limits you set.',
   },
   {
     icon: 'icon-clipboard-check',
-    title: 'Capture Order-Specific Details',
-    body: 'Record product codes, variants, quantities and delivery preferences using your required fields.',
+    title: 'Collect the Details Needed for Each Order',
+    body: 'We capture product names, item codes, quantities, customer contact details and delivery preferences using the fields and questions agreed during setup.',
   },
   {
     icon: 'icon-phone-forward',
-    title: 'Route Requests to the Right Person',
-    body: 'Follow your contact plan when a caller needs advice, an exception or a decision from your team.',
+    title: 'Send Orders and Requests to the Right Person',
+    body: 'Some requests need a decision from your sales, inventory or customer service team. Our receptionists follow your contact instructions and pass those requests to the right person for review.',
   },
 ]
 
@@ -26,21 +26,21 @@ export default function OrderTakingReceptionist() {
         <div className="grid grid-cols-1 items-start gap-9 lg:grid-cols-2 lg:gap-12">
           <div>
             <p className="text-[0.62rem] font-bold uppercase tracking-[0.16em] text-[#a8c47d]">
-              Virtual receptionist support
+              Virtual receptionist support for order taking
             </p>
 
             <h2
               id="order-receptionist-heading"
               className="mt-3 text-3xl sm:text-4xl md:text-5xl font-bold leading-[1.12] tracking-tight text-white"
             >
-              A Virtual Receptionist{' '}
+              A Virtual Receptionist Who{' '}
               <br />
-              for Your Order Calls
+              Can Help With Customer Orders
             </h2>
 
             <p className="mt-4 text-lg leading-relaxed text-white/70">
-              Give callers a helpful response, capture the details that matter and follow the route your business
-              approves.
+              Our virtual receptionists provide a friendly first point of contact, collect order information and
+              follow the instructions you provide.
             </p>
 
             <ul className="mt-6 list-none divide-y divide-white/15 border-t border-white/15">
@@ -64,7 +64,7 @@ export default function OrderTakingReceptionist() {
                 href="/contact-us"
                 className="icon-mask icon-arrow-right [--icon-size:0.9rem] inline-flex flex-row-reverse items-center gap-3 rounded-lg bg-[#8CA365] px-6 py-3.5 text-base font-bold text-white transition-all hover:-translate-y-0.5 hover:bg-[#9cb374]"
               >
-                Build My Order Taking Plan
+                Get My Order Taking Plan
               </Link>
 
               <Link
@@ -72,7 +72,7 @@ export default function OrderTakingReceptionist() {
                 href="/virtual-receptionist"
                 className="icon-mask icon-arrow-right [--icon-size:0.85rem] inline-flex flex-row-reverse items-center gap-2 text-base font-bold text-[#a8c47d] underline-offset-4 transition-colors hover:text-white hover:underline"
               >
-                Explore Virtual Receptionist Support
+                Explore Virtual Receptionist Services
               </Link>
             </div>
           </div>
@@ -97,10 +97,11 @@ export default function OrderTakingReceptionist() {
               ></span>
               <span className="min-w-0">
                 <span className="block text-[1.15rem] font-extrabold text-[#1a2e35]">
-                  Your Team Keeps the Decisions
+                  Your Team Stays in Control
                 </span>
                 <span className="mt-1 block text-base leading-relaxed text-[#1a2e35]/80">
-                  Prices, exceptions and order acceptance follow your approved instructions.
+                  Your team remains responsible for order acceptance, special approvals, payment and fulfilment unless
+                  additional tasks are specifically agreed.
                 </span>
               </span>
             </div>

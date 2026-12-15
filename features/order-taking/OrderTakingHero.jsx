@@ -19,7 +19,11 @@ const CRUMBS = [
   { label: 'Services', href: '/services' },
 ]
 
-const CHECKS = ['Your approved greeting', 'Product details captured', 'An agreed next step']
+const CHECKS = [
+  'Friendly answers in your business name',
+  'Accurate product and order details',
+  'Clear order information sent to your team',
+]
 
 // Tells Google where this page sits in the site, which is what produces the
 // Home > Services > Order Taking trail in search results.
@@ -71,7 +75,7 @@ export default function OrderTakingHero() {
         <div className="grid grid-cols-1 items-center gap-10 pt-10 pb-16 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] lg:gap-14 lg:pt-14 lg:pb-20">
           <div>
             <p className="icon-mask icon-clipboard-check inline-flex items-center gap-2 bg-white/70 backdrop-blur-sm text-[#295657] rounded-full text-xs sm:text-sm font-bold uppercase tracking-wider px-5 py-2 mb-6 shadow-sm border border-white/50">
-              Order taking answering service
+              24/7 order taking answering service
             </p>
 
             <h1
@@ -80,11 +84,11 @@ export default function OrderTakingHero() {
             >
               {/* Explicit line breaks keep the heading's height stable when the
                   brand font swaps in, so nothing below it shifts. */}
-              Order Taking{' '}
+              Professional Order{' '}
               <br />
-              Answering Service{' '}
+              Taking Service for{' '}
               <br />
-              for Phone Orders
+              Your Business
             </h1>
 
             <p className="mt-5 text-[1.12rem] font-bold text-[#1a2e35]">
@@ -94,8 +98,14 @@ export default function OrderTakingHero() {
             </p>
 
             <p className="mt-4 max-w-lg text-lg leading-relaxed text-gray-600">
-              Help customers place orders when your team is busy or away from the phone. Capture product choices,
-              quantities and delivery details, with handling built around your catalogue and approved process.
+              Don&rsquo;t let missed calls turn into missed sales. Our order taking service helps customers place
+              orders over the phone when your team is busy, serving other customers or away from the office.
+            </p>
+
+            <p className="mt-4 max-w-lg text-lg leading-relaxed text-gray-600">
+              Our professional virtual receptionists answer in your business name, help callers with product questions
+              and collect important order details. From product choices and quantities to delivery preferences, we
+              follow your instructions to make order handling easier for your team.
             </p>
 
             <div className="mt-7 flex flex-col items-start gap-4">
@@ -104,15 +114,15 @@ export default function OrderTakingHero() {
                 href="/contact-us"
                 className="icon-mask icon-arrow-right [--icon-size:0.95rem] inline-flex flex-row-reverse items-center justify-center gap-3 rounded-lg bg-[#1d4b37] hover:bg-[#164032] px-7 py-3.5 text-lg font-bold text-white transition-all hover:-translate-y-0.5"
               >
-                Build My Order Taking Plan
+                Get My Order Taking Plan
               </Link>
 
-              {/* Jumps to the sample order record further down the page. */}
+              {/* Jumps to the process band further down the page. */}
               <a
-                href="#sample-order"
+                href="#order-taking-how-heading"
                 className="icon-mask icon-arrow-right [--icon-size:0.85rem] inline-flex flex-row-reverse items-center gap-2 text-base font-bold text-[#1a2e35] transition-colors hover:text-[#6b8a3e]"
               >
-                See a Sample Order
+                See How Phone Order Taking Works
               </a>
             </div>
 

@@ -5,20 +5,20 @@ const SCOPE = [
   {
     number: '01',
     icon: 'icon-doc-check',
-    title: 'Capture the Request',
-    body: 'Record product choices, quantities and customer details, then pass them to your team.',
+    title: "Capture the Customer's Order",
+    body: 'We collect the product name, variant, item code, quantity and relevant customer information. Our receptionists follow your approved questions and check important details with the caller before completing the call.',
   },
   {
     number: '02',
     icon: 'icon-desktop',
-    title: 'Use Your Approved System',
-    body: 'Where included, enter the details through your agreed process and record the actual submission status.',
+    title: 'Record the Details Through Your Agreed Process',
+    body: 'Depending on your setup, order details may be entered into an approved platform or sent to your team for processing. We make sure the actual submission status is clear.',
   },
   {
     number: '03',
     icon: 'icon-arrow-right',
-    title: 'Make the Next Action Clear',
-    body: 'Identify what needs review, who should act and how the customer will be updated.',
+    title: 'Identify What Happens Next',
+    body: 'Your team can see whether an order needs stock confirmation, payment, approval or another action. This makes it easier to assign responsibility and keep customers informed about their requests.',
   },
 ]
 
@@ -42,23 +42,26 @@ export default function OrderRecord() {
       <div className="site-container">
         <div className="mx-auto max-w-3xl text-center">
           <p className="icon-mask icon-doc-arrow [--icon-size:1rem] inline-flex items-center gap-2 bg-[#8CA365]/10 text-[#5f7a3a] rounded-full text-sm font-semibold px-4 py-1.5">
-            Order details &amp; next steps
+            Order process and next steps
           </p>
           <h2
             id="order-record-heading"
             className="mt-4 text-3xl sm:text-4xl md:text-5xl font-bold leading-[1.14] tracking-tight text-[#1b4332]"
           >
-            See What Your Team Receives
+            See How We Capture and{' '}
+            <br />
+            Organize Customer Orders
           </h2>
           <p className="mt-3 text-lg leading-relaxed text-gray-600">
-            A clear order record shows what the customer requested, what has happened and what still needs action.
+            We capture the agreed product and customer details, then follow your process for recording and sharing
+            the request.
           </p>
         </div>
 
         <div className="mt-8 grid grid-cols-1 items-start gap-8 lg:grid-cols-2 lg:gap-12">
           <div>
             <p className="text-[0.62rem] font-bold uppercase tracking-[0.16em] text-[#5f7a3a]">
-              Agree your handling scope
+              Agree on your handling scope
             </p>
 
             <ol className="mt-5 list-none divide-y divide-gray-300/50 border-t border-gray-300/50">
@@ -93,7 +96,9 @@ export default function OrderRecord() {
                 aria-hidden="true"
               ></span>
               <span className="min-w-0">
-                <span className="block text-[1.3rem] font-extrabold leading-snug text-white">Sample Order Record</span>
+                <span className="block text-[1.3rem] font-extrabold leading-snug text-white">
+                  Sample customer order
+                </span>
                 <span className="mt-0.5 block text-base text-white/60">Illustrative example</span>
               </span>
             </p>
@@ -129,10 +134,16 @@ export default function OrderRecord() {
           </div>
         </div>
 
+        {/* The record is an example, so it is labelled as one rather than
+            read as a real customer's order. */}
+        <p className="mt-2.5 text-[0.76rem] text-gray-500">
+          This is an example only. Actual order fields and status labels depend on your agreed workflow.
+        </p>
+
         <div className="mt-8 flex flex-col items-start gap-5 rounded-xl bg-[#eef0e6] px-6 py-5 sm:flex-row sm:items-center sm:justify-between">
           <p>
             <span className="block text-[1.15rem] font-extrabold text-[#1b4332]">
-              Give every order request a clear next step.
+              Every Order Should Have a Clear Next Step.
             </span>
             <span className="mt-1 block text-base text-gray-600">
               Define the details, status and handoff your team needs.
@@ -143,7 +154,7 @@ export default function OrderRecord() {
             href="/contact-us"
             className="icon-mask icon-arrow-right [--icon-size:0.9rem] inline-flex flex-shrink-0 flex-row-reverse items-center gap-3 rounded-lg bg-[#1d4b37] px-6 py-3.5 text-base font-bold text-white transition-all hover:-translate-y-0.5 hover:bg-[#164032]"
           >
-            Build My Order Taking Plan
+            Set Up My Order Taking Process
           </Link>
         </div>
       </div>

@@ -663,48 +663,43 @@ export const hotelFaq = {
 }
 
 export const orderTakingFaq = {
-  "heading": "Frequently Asked Questions About Order Taking Services",
-  "intro": "Everything you need to know about how phone orders are captured, what your team receives, and where your approval is required.",
-  "sideTitle": "Have a specific question?",
-  "sideBody": "Our team is here to help you build a call plan around your catalogue and order rules.",
+  "heading": "Frequently Asked Questions About Our Order Taking Service",
+  "intro": "Everything you need to know about how we work, how you can get started and pricing.",
+  "sideTitle": "Have a specific question not answered here?",
+  "sideBody": "Contact us and we will be happy to answer your questions.",
   "linkText": "Contact Support",
   "linkHref": "/contact-us",
   "items": [
     {
-      "q": "What is an order taking answering service?",
-      "a": "An order taking answering service helps customers place orders when your team is busy or away from the phone. Receptionists answer in your business name, capture product choices, quantities and delivery details, and follow the handling route your business has approved."
+      "q": "What is a phone order taking service?",
+      "a": "A phone order taking service allows customers to place orders by speaking with a receptionist. We collect product details, quantities and contact information, then send the order through your agreed process."
     },
     {
-      "q": "Do you place the order in our system, or just record it?",
-      "a": "Both are possible, and the boundary is agreed with you. By default we capture the request and pass it to your team. Where system entry is included, we enter the details through your agreed process and record the actual submission status, so it is always clear what was captured versus submitted."
+      "q": "Can your receptionists take orders for multiple products?",
+      "a": "Yes. We can collect orders containing multiple products, sizes, colours and quantities. Our receptionists follow your approved product information and record each item separately."
     },
     {
-      "q": "What does the order record contain?",
-      "a": "A typical record shows the product, variant or SKU, quantity, customer contact details, delivery preference and payment status, along with a request reference, the current status and the next action. The exact fields are agreed during setup."
+      "q": "Can you handle repeat and wholesale orders?",
+      "a": "Yes. We can capture repeat orders, bulk quantities, business details and purchase order references according to your instructions."
     },
     {
-      "q": "Can you take payment over the phone?",
-      "a": "Payment support is agreed during setup and depends on your approved payment process and what is supported. Where payment is not included, the record shows payment as not taken and your team arranges it as part of the next action."
+      "q": "Can you enter customer orders into Shopify or WooCommerce?",
+      "a": "Order entry may be available depending on your plan, platform access and setup. We review your requirements to determine whether orders can be entered directly or sent to your team."
     },
     {
-      "q": "What product questions can receptionists answer?",
-      "a": "Only what your catalogue and approved information cover, such as sizes, colours, product options, pack sizes and current price or campaign details from the source you nominate. Quotes and anything outside the agreed rules are recorded and routed to your team."
+      "q": "Can your receptionists process customer payments?",
+      "a": "Payment handling depends on your requirements and supported setup. We can follow your approved payment instructions, but payment collection and processing must be agreed upon before the service begins."
     },
     {
-      "q": "What happens if an item is unavailable or a price is unclear?",
-      "a": "Those exceptions have a defined route. We record the issue and follow your agreed handoff for unavailable items, substitutions, unclear prices and changes needing approval, so the customer gets a clear next step rather than an answer we are not authorised to give."
+      "q": "Can you answer questions about products and pricing?",
+      "a": "Yes. Our receptionists can answer basic questions using your approved product catalogue, pricing information and FAQs. Questions requiring special quotes or confirmation are forwarded to your team."
     },
     {
-      "q": "Can you handle repeat orders and existing-order enquiries?",
-      "a": "Yes. For repeat orders we record the previous order or account reference and confirm the items requested again. For existing orders we record the order reference and share approved status information where it is accessible to us."
-    },
-    {
-      "q": "Which order platforms do you work with?",
-      "a": "We review your existing tools before launch, including order platforms, customer records and payment routes, and agree the product source, required fields and permissions. The connection method, whether approved portal access, a connector or message delivery, is confirmed during setup."
+      "q": "Is your order taking service available after business hours?",
+      "a": "Yes. We offer 24/7/365 answering coverage, including weekends and holidays. Customers can place order requests outside regular office hours, and your team can review them according to your agreed process."
     }
   ]
 }
-
 export const propertyFaq = {
   "heading": "Frequently Asked Questions About Real Estate Property Management Answering Service",
   "intro": "Everything you need to know about how we work, how you can get started and pricing.",

@@ -5,26 +5,26 @@ const STEPS = [
   {
     number: '01',
     icon: 'icon-sliders',
-    title: 'Agree the Order Process',
-    body: 'Review your catalogue, required details, coverage and handling rules before calls begin.',
+    title: 'Set Up Your Order Taking Process',
+    body: 'We learn about your products, catalogue, prices, delivery options and the information you need from customers. Together, we agree on the questions receptionists should ask and how different order requests should be handled.',
   },
   {
     number: '02',
     icon: 'icon-phone-ring',
-    title: 'Answer in Your Business Name',
-    body: 'Welcome the caller, identify their order or enquiry and follow your approved call flow.',
+    title: 'Answer Calls in Your Business Name',
+    body: 'When a customer calls, our receptionists greet them using your approved business name. They listen to what the customer needs, answer permitted questions and guide them through the information required to place an order.',
   },
   {
     number: '03',
     icon: 'icon-list-check',
-    title: 'Capture and Check Details',
-    body: 'Record products, variants and quantities, then confirm the key details with the caller.',
+    title: 'Collect and Confirm Order Details',
+    body: 'We record the product name, item code, size, colour, quantity and other required information. Before ending the call, our receptionists can read back the important details to help catch mistakes or missing information.',
   },
   {
     number: '04',
     icon: 'icon-doc-arrow',
-    title: 'Follow the Agreed Route',
-    body: 'Send the order record or use your approved system where included. Flag anything needing review.',
+    title: 'Send the Order Through the Agreed Process',
+    body: 'Once the information is collected, we follow your approved process for sending or entering the order. Your team can see what was requested, what has been submitted and what still needs approval.',
   },
 ]
 
@@ -32,15 +32,15 @@ export default function OrderTakingHowItWorks() {
   return (
     <ProcessBand
       headingId="order-taking-how-heading"
-      badge="How order taking works"
+      badge="How the order taking process works"
       heading={
         <>
-          From Incoming Call to a{' '}
+          From the First Call to a{' '}
           <br />
-          Clear Order Handoff
+          Clearly Recorded Order
         </>
       }
-      intro="An agreed process helps callers understand the next step and gives your team the details it needs."
+      intro="A good order taking process starts with clear instructions. Our receptionists then follow your approved process and make sure your team knows what happens next."
       steps={STEPS}
     >
       {/* The status note, then the closing bar with its own CTA. */}
@@ -50,9 +50,11 @@ export default function OrderTakingHowItWorks() {
           aria-hidden="true"
         ></span>
         <div className="min-w-0">
-          <p className="text-[1.2rem] font-extrabold text-[#1b4332]">Keep the Order Status Clear</p>
+          <p className="text-[1.2rem] font-extrabold text-[#1b4332]">Keep Every Order Status Clear</p>
           <p className="mt-1 text-base leading-relaxed text-gray-600">
-            Show whether the request is captured, submitted or awaiting your team&rsquo;s action.
+            Your team should know whether an order is simply recorded, entered into your system or waiting for
+            approval. We follow agreed status labels so customers and employees are not given incorrect information
+            about an order.
           </p>
         </div>
       </div>
@@ -64,7 +66,7 @@ export default function OrderTakingHowItWorks() {
           href="/contact-us"
           className="icon-mask icon-arrow-right [--icon-size:0.9rem] inline-flex flex-shrink-0 flex-row-reverse items-center gap-3 rounded-lg bg-[#8CA365] px-6 py-3.5 text-base font-bold text-white transition-all hover:-translate-y-0.5 hover:bg-[#9cb374]"
         >
-          Build My Order Taking Plan
+          Set Up My Order Taking Service
         </Link>
       </div>
     </ProcessBand>

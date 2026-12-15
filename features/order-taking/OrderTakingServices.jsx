@@ -5,42 +5,42 @@ const SERVICES = [
   {
     icon: 'icon-price-tag',
     title: 'New Product Orders',
-    body: 'Capture the product, variant and quantity your customer wants, along with contact details.',
+    body: 'Make it easier for customers to order the products they want. Our receptionists collect product names, codes, sizes, colours and quantities, along with the customer\u2019s contact details, so your team has the information needed to review the request.',
   },
   {
     icon: 'icon-refresh',
-    title: 'Repeat Orders',
-    body: 'Record the previous order or account reference and confirm the items requested again.',
+    title: 'Repeat Customer Orders',
+    body: 'Returning customers shouldn\u2019t have to explain everything again. We collect their previous order or account reference, confirm the products and quantities they want to order again, and pass the details through your preferred order process.',
   },
   {
     icon: 'icon-doc-check',
-    title: 'Catalogue & Campaign Orders',
-    body: 'Note product codes, campaign references and approved promotional details.',
+    title: 'Catalogue and Promotional Orders',
+    body: 'Customers may call after seeing a product in your catalogue, advertisement or special offer. We capture product codes, campaign references and requested quantities while following the promotional information and terms your business has approved.',
   },
   {
     icon: 'icon-question',
-    title: 'Product & Variant Questions',
-    body: 'Use your approved information to answer questions about sizes, colours and product options.',
+    title: 'Product Information and Questions',
+    body: 'Help callers understand their options before placing an order. Our receptionists can use your approved product information to answer basic questions about sizes, colours, features, pack sizes and available options.',
   },
   {
     icon: 'icon-briefcase',
-    title: 'Wholesale Order Requests',
-    body: 'Capture business details, pack quantities and purchase-order references where required.',
+    title: 'Wholesale and Bulk Orders',
+    body: 'Wholesale customers often have different ordering requirements from individual buyers. We collect business names, account references, product quantities, pack sizes and purchase order details so your sales team can review larger requests.',
   },
   {
     icon: 'icon-home',
-    title: 'Delivery & Collection Preferences',
-    body: 'Record the requested delivery or collection option within your available choices.',
+    title: 'Delivery and Collection Requests',
+    body: 'Customers may have specific delivery or collection preferences when placing an order. We record their preferred option, relevant delivery details and any special instructions within the choices your business has made available.',
   },
   {
     icon: 'icon-check-search',
     title: 'Existing Order Enquiries',
-    body: 'Record the order reference and share approved status information where accessible.',
+    body: 'Customers sometimes call to check on an order they have already placed. We collect their order reference, understand what information they need and share approved updates where access to the relevant information is available.',
   },
   {
     icon: 'icon-doc-reply',
-    title: 'Changes, Cancellations & Returns',
-    body: 'Capture the request and follow the approval or handoff route your business defines.',
+    title: 'Order Changes, Cancellations and Returns',
+    body: 'Customers may need to change an item, cancel an order or ask about a return. We capture the request and follow your instructions for sending it to the right person for review or approval.',
   },
 ]
 
@@ -52,16 +52,19 @@ export default function OrderTakingServices() {
       <div className="site-container">
         <div className="mx-auto max-w-3xl text-center">
           <p className="icon-mask icon-clipboard-check [--icon-size:1rem] inline-flex items-center gap-2 bg-[#8CA365]/10 text-[#5f7a3a] rounded-full text-sm font-semibold px-4 py-1.5">
-            Order taking services
+            Professional order taking answering service
           </p>
           <h2
             id="order-taking-services-heading"
             className="mt-4 text-3xl sm:text-4xl md:text-5xl font-bold leading-[1.14] tracking-tight text-[#1b4332]"
           >
-            Order Calls We Can Help You Handle
+            Take More Customer Orders{' '}
+            <br />
+            Without Keeping Your Team on the Phone
           </h2>
           <p className="mt-3 text-lg leading-relaxed text-gray-600">
-            Give new purchases, repeat orders and existing-order questions a clear route through your approved process.
+            Our telephone order taking service helps manage these calls, collect the right information and direct each
+            request through your approved process.
           </p>
 
           <ul className="mt-5 flex list-none flex-wrap items-center justify-center gap-x-3 gap-y-2">
@@ -103,10 +106,11 @@ export default function OrderTakingServices() {
         <div className="mt-6 flex flex-col items-start gap-5 rounded-xl bg-[#1d4b37] px-6 py-5 sm:flex-row sm:items-center sm:justify-between">
           <p>
             <span className="block text-[1.15rem] font-extrabold text-white">
-              Your products. Your instructions. A clear next step.
+              Every Order Deserves the Right Attention.
             </span>
             <span className="mt-1 block text-base text-white/70">
-              Choose the order calls and handling tasks your team needs.
+              Tell us how your business handles orders. We&rsquo;ll help create a call process that captures the
+              details your team needs.
             </span>
           </p>
           <Link
@@ -121,7 +125,7 @@ export default function OrderTakingServices() {
         {/* Keeps the scope honest: a captured request is not an accepted or
             paid order. */}
         <p className="mt-5 text-center text-sm text-gray-600">
-          Order acceptance, payment and fulfilment follow your agreed process.
+          Order acceptance, payment, cancellations, returns and fulfilment follow your approved business process.
         </p>
       </div>
     </section>
