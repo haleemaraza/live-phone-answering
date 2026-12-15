@@ -5,17 +5,17 @@ const POINTS = [
   {
     icon: 'icon-chat',
     title: 'Who Called and Why',
-    body: "See the caller's name and the reason for their call.",
+    body: 'Know the caller\u2019s name and understand the reason behind their enquiry. This helps your team identify the request quickly and prepare before making a return call.',
   },
   {
     icon: 'icon-phone-chat',
-    title: 'Details for the Callback',
-    body: 'Review the callback number and any agreed reference details.',
+    title: 'Contact Details for Easy Follow-Up',
+    body: 'Receive the caller\u2019s phone number and any additional contact information agreed during setup. Your team can use these details to get back in touch without searching through missed calls.',
   },
   {
     icon: 'icon-doc-arrow',
-    title: 'A Clear Next Step',
-    body: 'Know who the message is for and what follow-up was requested.',
+    title: 'A Clear Next Step for Your Team',
+    body: 'See which person or department should receive the message and what the caller needs. Your employees can review the request, decide on the next action and respond accordingly.',
   },
 ]
 
@@ -39,20 +39,21 @@ export default function MessageSample() {
         <div className="grid grid-cols-1 items-start gap-8 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] lg:gap-12">
           <div>
             <p className="icon-mask icon-mail [--icon-size:1rem] inline-flex items-center gap-2 bg-[#8CA365]/10 text-[#5f7a3a] rounded-full text-sm font-semibold px-4 py-1.5">
-              What your message contains
+              Your messaging details we note
             </p>
             <h2
               id="message-sample-heading"
               className="mt-4 text-3xl sm:text-4xl md:text-5xl font-bold leading-[1.12] tracking-tight text-[#1b4332]"
             >
-              See the Details{' '}
+              Know Exactly{' '}
               <br />
-              Your Team{' '}
+              What Happened{' '}
               <br />
-              Receives
+              During Every Call
             </h2>
             <p className="mt-4 text-lg leading-relaxed text-gray-600">
-              A structured message gives your team the context they need before returning the call.
+              A useful message should tell your team more than just who called. It should explain why the person
+              called, how to contact them and what they would like your business to do next.
             </p>
 
             <ul className="mt-6 list-none space-y-5">
@@ -75,7 +76,7 @@ export default function MessageSample() {
               href="/contact-us"
               className="icon-mask icon-arrow-right [--icon-size:0.9rem] mt-7 inline-flex flex-row-reverse items-center gap-3 rounded-lg bg-[#8CA365] px-6 py-3.5 text-base font-bold text-white transition-all hover:-translate-y-0.5 hover:bg-[#9cb374]"
             >
-              Build My Message Taking Plan
+              Choose My Message Details
             </Link>
           </div>
 
@@ -111,14 +112,14 @@ export default function MessageSample() {
 
               <div className="m-4 rounded-lg bg-[#eef2e6] px-5 py-4">
                 <p className="text-[0.62rem] font-bold uppercase tracking-[0.16em] text-[#5f7a3a]">Next step</p>
-                <p className="mt-1 text-base text-gray-700">Your team reviews the request and returns the call.</p>
+                <p className="mt-1 text-base text-gray-700">Sales team reviews the enquiry and returns the call.</p>
               </div>
             </div>
 
             {/* The message is an example, so it is labelled as one rather than
                 read as a record of a real caller. */}
             <p className="mt-2.5 text-[0.76rem] text-gray-500">
-              Fictional example. Message fields are agreed during setup.
+              This is a fictional example. Message fields and delivery preferences are agreed during setup.
             </p>
           </div>
         </div>

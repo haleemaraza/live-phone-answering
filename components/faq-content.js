@@ -578,48 +578,47 @@ export const franchiseFaq = {
   ]
 }
 export const messageTakingFaq = {
-  "heading": "Frequently Asked Questions About Message Taking Services",
-  "intro": "Everything you need to know about how messages are captured, what they contain, and how they reach your team.",
-  "sideTitle": "Have a specific question?",
-  "sideBody": "Our team is here to help you build a message plan around the details your team needs.",
+  "heading": "Frequently Asked Questions About Business Message Taking Services",
+  "intro": "Everything you need to know about how we work, how you can get started and pricing.",
+  "sideTitle": "Have a specific question not answered here?",
+  "sideBody": "Contact us and we will be happy to answer your questions.",
   "linkText": "Contact Support",
   "linkHref": "/contact-us",
   "items": [
     {
-      "q": "What is a message taking service?",
-      "a": "A message taking service answers calls your team cannot take and records who called, why they called and the callback details you have agreed. The message is then sent to your chosen recipient through your preferred delivery method."
+      "q": "What information do you collect from callers?",
+      "a": "We can collect the caller's name, phone number, reason for calling, preferred callback time and other details agreed during setup. You decide which questions our receptionists should ask."
     },
     {
-      "q": "What information is included in a message?",
-      "a": "A typical message includes the caller's name, callback number, the reason for calling, any preferred callback time the caller requested, and the agreed message recipient. The exact fields are set during setup so every message gives your team the context it needs."
+      "q": "How will I receive my messages?",
+      "a": "Messages can be delivered through agreed methods such as email, SMS or supported connections. We confirm your preferred delivery method and message recipient before the service goes live."
     },
     {
-      "q": "How do messages reach my team?",
-      "a": "You choose the destination and supported delivery method during setup, such as email, SMS or a supported connector. We confirm who receives each message so there is no ambiguity about who follows up."
+      "q": "Can your receptionists answer customer questions?",
+      "a": "Yes, within the instructions you provide. You can approve basic business information and responses that receptionists can share. Questions outside that scope are recorded and passed to your team."
     },
     {
-      "q": "Can receptionists answer questions as well as take messages?",
-      "a": "Receptionists work within the scope you define. You decide what they can answer using your approved information, what they should capture as a message, and which requests need to go to your team."
+      "q": "Can you take appointment and booking requests?",
+      "a": "Yes. Our receptionists can record requests for new appointments, rescheduling or cancellations. Your scheduling team reviews the requests and confirms any changes or bookings."
     },
     {
-      "q": "Can you take appointment or booking requests?",
-      "a": "Yes, as requests. Booking, rescheduling and cancellation requests are recorded for your scheduling team to review. A recorded request is not a confirmed booking unless direct scheduling has been agreed separately."
+      "q": "Can you take messages after business hours?",
+      "a": "Yes. We offer 24/7/365 call answering coverage. You can discuss your preferred coverage hours and after-hours message instructions during setup."
     },
     {
-      "q": "What happens outside my coverage hours?",
-      "a": "Coverage hours are agreed before your first call, along with your greeting, questions and message recipient. Calls that reach us within those hours follow your message plan; anything outside them follows the arrangement you set up."
+      "q": "Can I keep my existing business phone number?",
+      "a": "Yes. We review your existing phone number and carrier forwarding settings to help route calls to our receptionists. Your forwarding setup is tested before the service begins."
     },
     {
-      "q": "Do you work with my existing phone number?",
-      "a": "Yes. We review your existing number, carrier forwarding settings and coverage preferences, then set up and test call forwarding before your first live call."
+      "q": "Can messages be sent to different departments?",
+      "a": "Yes. You can define message recipients for different types of enquiries during setup. For example, sales enquiries can go to sales while billing questions are directed to your accounts contact."
     },
     {
-      "q": "Will receptionists promise a callback time?",
-      "a": "No. They explain the approved next step using your wording and record the caller's preferred callback time as a request. Your team confirms any time or booking."
+      "q": "Is message taking suitable for small businesses?",
+      "a": "Absolutely. Small businesses can use message taking to manage incoming calls without hiring another receptionist. It helps owners stay focused while customers still have someone available to answer their calls."
     }
   ]
 }
-
 export const hotelFaq = {
   "heading": "Frequently Asked Questions About Hotel Answering Services",
   "intro": "Everything you need to know about reservation enquiries, approved property answers, and how guest requests reach your team.",

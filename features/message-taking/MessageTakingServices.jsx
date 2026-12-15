@@ -5,46 +5,46 @@ const SERVICES = [
   {
     icon: 'icon-user-plus',
     title: 'New Customer Enquiries',
-    body: "Capture the service requested and the caller's contact details for your team to follow up.",
+    body: 'First impressions matter when someone contacts your business for the first time. We collect their name, contact details and the service they are interested in so your sales team can review the enquiry and follow up.',
   },
   {
     icon: 'icon-user',
     title: 'Existing Customer Messages',
-    body: 'Record why the customer called and any agreed reference details for the relevant contact.',
+    body: 'Give your existing customers an easy way to reach your team. Our receptionists record their questions, concerns and relevant account details, then pass the message to the right contact for a helpful response.',
   },
   {
     icon: 'icon-price-tag',
-    title: 'Quote & Estimate Requests',
-    body: 'Note the requested work and callback preference so your team can review the enquiry.',
+    title: 'Quote and Estimate Requests',
+    body: 'When customers want a price or estimate, we capture the type of work they need and their preferred callback details. Your team receives the information needed to review the request and prepare a response.',
   },
   {
     icon: 'icon-calendar-chat',
-    title: 'Appointment Requests',
-    body: 'Take booking, rescheduling or cancellation requests for your scheduling team to review.',
+    title: 'Appointment and Booking Requests',
+    body: 'Customers may call to request a new appointment, change an existing booking or cancel a visit. We record their preferences and pass the request to your scheduling team for review and confirmation.',
   },
   {
     icon: 'icon-briefcase',
-    title: 'Supplier & Partner Calls',
-    body: "Capture the caller's company, reason for calling and the person they wish to reach.",
+    title: 'Supplier and Partner Calls',
+    body: 'Keep important business conversations from getting lost. We collect the caller\u2019s company name, contact information and reason for calling, along with the person or department they want to reach.',
   },
   {
     icon: 'icon-report',
-    title: 'Billing & Account Enquiries',
-    body: 'Record account-related questions and pass the message to your designated business contact.',
+    title: 'Billing and Account Enquiries',
+    body: 'Billing questions and account requests need to reach the right person. We record the caller\u2019s details and the reason for their enquiry, then forward the message to your designated billing or support contact.',
   },
   {
     icon: 'icon-phone-forward',
-    title: 'Service Follow-Up Requests',
-    body: 'Capture requests for an update and the details your team needs to return the call.',
+    title: 'Service and Follow-Up Requests',
+    body: 'When customers call for an update, we capture what they are waiting for and how they can be reached. Your team can review the message and respond without having to collect the details again.',
   },
   {
     icon: 'icon-users',
-    title: 'Staff & Department Messages',
-    body: 'Note who the caller wants to reach and send their message to the agreed recipient.',
+    title: 'Employee and Department Messages',
+    body: 'Make internal communication easier by directing messages to the right department. Whether someone needs HR, sales, accounts or management, we record their request and send it to the agreed recipient.',
   },
 ]
 
-const AUDIENCES = ['New customers', 'Existing customers', 'Partners', 'Your team']
+const AUDIENCES = ['New customers', 'Existing customers', 'Business partners', 'Employees and departments']
 
 export default function MessageTakingServices() {
   return (
@@ -52,18 +52,18 @@ export default function MessageTakingServices() {
       <div className="site-container">
         <div className="mx-auto max-w-3xl text-center">
           <p className="icon-mask icon-doc-reply [--icon-size:1rem] inline-flex items-center gap-2 bg-[#8CA365]/10 text-[#5f7a3a] rounded-full text-sm font-semibold px-4 py-1.5">
-            Message taking services
+            Message taking services for multiple businesses
           </p>
           <h2
             id="message-taking-services-heading"
             className="mt-4 text-3xl sm:text-4xl md:text-5xl font-bold leading-[1.14] tracking-tight text-[#1b4332]"
           >
-            Business Calls We Can{' '}
+            What Types of Business{' '}
             <br />
-            Take a Message For
+            Calls Can We Handle?
           </h2>
           <p className="mt-3 text-lg leading-relaxed text-gray-600">
-            Capture enquiries, callback requests and business messages with the details your team needs to follow up.
+            We capture quotes, call back, business and service requests and pass the details to the right person.
           </p>
 
           <ul className="mt-5 flex list-none flex-wrap items-center justify-center gap-x-3 gap-y-2">
@@ -104,10 +104,11 @@ export default function MessageTakingServices() {
         <div className="mt-6 flex flex-col items-start gap-5 rounded-xl bg-[#1d4b37] px-6 py-5 sm:flex-row sm:items-center sm:justify-between">
           <p>
             <span className="block text-[1.15rem] font-extrabold text-white">
-              Your callers. Your questions. A clear message.
+              Every Call Has a Reason. Make Sure Nothing Gets Missed.
             </span>
             <span className="mt-1 block text-base text-white/70">
-              Choose the details your team needs for follow-up.
+              Tell us what information your team needs, and we&rsquo;ll build a message-taking process around your
+              business.
             </span>
           </p>
           <Link
@@ -122,7 +123,7 @@ export default function MessageTakingServices() {
         {/* Keeps the scope honest: a request recorded is not a confirmed
             booking or an answered account question. */}
         <p className="mt-5 text-center text-sm text-gray-600">
-          Appointment requests and account enquiries are recorded for your team to review.
+          Appointment and account requests are recorded for your team to review.
         </p>
       </div>
     </section>

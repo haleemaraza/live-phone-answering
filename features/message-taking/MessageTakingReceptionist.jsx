@@ -3,18 +3,18 @@ import Link from 'next/link'
 const POINTS = [
   {
     icon: 'icon-phone-chat',
-    title: 'Your Business Greeting',
-    body: 'Give callers a consistent introduction using the greeting you approve.',
+    title: 'A Friendly Business Greeting',
+    body: 'Every call starts with the greeting you approve. Our receptionists introduce your business professionally, helping customers feel welcome and confident that they have reached the right place.',
   },
   {
     icon: 'icon-doc-check',
-    title: 'Your Agreed Questions',
-    body: "Capture the caller's reason, callback details and any other agreed information.",
+    title: 'Questions That Collect the Right Details',
+    body: 'We follow your agreed call instructions to understand what each caller needs. This may include their contact information, reason for calling, service request and preferred callback time.',
   },
   {
     icon: 'icon-doc-arrow',
-    title: 'Your Approved Next Step',
-    body: 'Explain what happens next without promising a callback time you have not agreed.',
+    title: 'Clear and Helpful Next Steps',
+    body: 'Our receptionists explain the next step using your approved wording. They can record requests and tell callers how your business handles follow-up without promising appointments or callbacks that have not been confirmed.',
   },
 ]
 
@@ -25,23 +25,24 @@ export default function MessageTakingReceptionist() {
         <div className="grid grid-cols-1 items-stretch gap-9 lg:grid-cols-2 lg:gap-12">
           <div>
             <p className="icon-mask icon-headset [--icon-size:1rem] inline-flex items-center gap-2 bg-[#8CA365]/10 text-[#5f7a3a] rounded-full text-sm font-semibold px-4 py-1.5">
-              Virtual receptionists for message taking
+              Friendly receptionists for your message taking
             </p>
 
             <h2
               id="message-taking-receptionist-heading"
               className="mt-4 text-3xl sm:text-4xl md:text-5xl font-bold leading-[1.12] tracking-tight text-[#1b4332]"
             >
-              A Helpful Voice,{' '}
+              Real People Answering{' '}
               <br />
-              Following Your{' '}
+              Your Business Calls{' '}
               <br />
-              Instructions
+              and Taking Messages
             </h2>
 
             <p className="mt-4 text-lg leading-relaxed text-gray-600">
-              Our virtual receptionists answer in your business name, capture the agreed message details and explain
-              the next step using your approved wording.
+              When customers call, they want to speak with someone who listens and understands why they are calling.
+              Our virtual receptionists provide a friendly first response, follow your instructions and make sure
+              important messages reach your team.
             </p>
 
             <ul className="mt-6 list-none space-y-5">
@@ -64,7 +65,7 @@ export default function MessageTakingReceptionist() {
               href="/contact-us"
               className="icon-mask icon-arrow-right [--icon-size:0.9rem] mt-7 inline-flex flex-row-reverse items-center gap-3 rounded-lg bg-[#8CA365] px-6 py-3.5 text-base font-bold text-white transition-all hover:-translate-y-0.5 hover:bg-[#9cb374]"
             >
-              Build My Message Taking Plan
+              Get Professional Message Taking Support
             </Link>
           </div>
 
@@ -85,9 +86,12 @@ export default function MessageTakingReceptionist() {
         {/* Internal link out to the broader service, as in the design. */}
         <div className="mt-8 flex flex-col items-start gap-5 rounded-xl bg-[#1d4b37] px-6 py-5 sm:flex-row sm:items-center sm:justify-between">
           <p className="border-l-4 border-[#a8c47d] pl-5">
-            <span className="block text-[1.2rem] font-extrabold text-white">Need More Than Message Taking?</span>
+            <span className="block text-[1.2rem] font-extrabold text-white">
+              Need More Than a Message Taking Service?
+            </span>
             <span className="mt-1 block text-base text-white/70">
-              Explore broader reception support for your business.
+              Explore our virtual receptionist services for additional call handling, customer enquiries, appointment
+              scheduling and lead capture.
             </span>
           </p>
           <Link
@@ -95,7 +99,7 @@ export default function MessageTakingReceptionist() {
             href="/virtual-receptionist"
             className="icon-mask icon-arrow-right [--icon-size:0.9rem] inline-flex flex-shrink-0 flex-row-reverse items-center gap-3 text-base font-bold text-[#a8c47d] underline-offset-4 transition-colors hover:text-white hover:underline"
           >
-            View Virtual Receptionist Services
+            Explore Our Virtual Receptionist Services
           </Link>
         </div>
       </div>

@@ -19,7 +19,7 @@ const CRUMBS = [
   { label: 'Services', href: '/services' },
 ]
 
-const CHECKS = ['Your greeting', 'Your questions', 'Your chosen recipient']
+const CHECKS = ['Your business greeting', 'Your preferred questions', 'Messages sent to the right person']
 
 // Tells Google where this page sits in the site, which is what produces the
 // Home > Services > Message Taking trail in search results.
@@ -80,20 +80,26 @@ export default function MessageTakingHero() {
             >
               {/* Explicit line breaks keep the heading's height stable when the
                   brand font swaps in, so nothing below it shifts. */}
-              Message Taking{' '}
+              24/7 &amp; Professional{' '}
               <br />
-              Service for{' '}
+              Message Taking Service{' '}
               <br />
-              Business Calls
+              for Businesses
             </h1>
 
             <p className="mt-5 text-[1.12rem] font-bold text-[#1a2e35]">
-              A helpful answer. A clear message. Your team&rsquo;s next step.
+              Never miss an important call. Get every message right.
             </p>
 
             <p className="mt-4 max-w-lg text-lg leading-relaxed text-gray-600">
-              Give callers someone to speak to when your team is busy or away. We capture who called, why they called
-              and the callback details your team needs.
+              Your customers should never have to call twice just to reach someone. Our message taking service gives
+              callers a friendly person to speak to when your team is busy, unavailable or away from the office.
+            </p>
+
+            <p className="mt-4 max-w-lg text-lg leading-relaxed text-gray-600">
+              Our professional virtual receptionists answer in your business name, collect important caller details and
+              send clear messages to the right person. You stay informed, your customers feel heard, and your team
+              knows what needs attention.
             </p>
 
             <div className="mt-7 flex flex-col items-start gap-5">
@@ -102,7 +108,7 @@ export default function MessageTakingHero() {
                 href="/contact-us"
                 className="icon-mask icon-arrow-right [--icon-size:0.95rem] inline-flex flex-row-reverse items-center justify-center gap-3 rounded-lg bg-[#8CA365] hover:bg-[#9cb374] px-7 py-3.5 text-lg font-bold text-white transition-all hover:-translate-y-0.5"
               >
-                Build My Message Taking Plan
+                Create My Message Taking Plan
               </Link>
 
               {/* Jumps to the sample message further down the page. */}
@@ -110,7 +116,7 @@ export default function MessageTakingHero() {
                 href="#sample-message"
                 className="text-base font-semibold text-[#1a2e35] underline underline-offset-4 transition-colors hover:text-[#6b8a3e]"
               >
-                See a Sample Message
+                View a Sample Call Message
               </a>
             </div>
 
