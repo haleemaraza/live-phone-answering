@@ -12,21 +12,21 @@ const PHONE_SYSTEMS = [
 // card. Dropping a file in and adding `logo:` is enough to switch them.
 const TOOL_GROUPS = [
   {
-    eyebrow: 'Order platforms',
-    note: 'Review product access and permitted order tasks.',
+    eyebrow: 'Order management platforms',
+    note: 'We review your platform access and permitted tasks to establish whether order details can be entered directly or shared with your team.',
     tools: [{ name: 'Shopify', logo: '/logos/shopify.svg' }, { name: 'WooCommerce' }],
   },
   {
-    eyebrow: 'Customer records',
-    note: 'Agree where order details and enquiries should go.',
+    eyebrow: 'Customer relationship management tools',
+    note: 'We review where customer details, order enquiries and follow-up notes should be recorded so your team can find the information when needed.',
     tools: [
       { name: 'HubSpot', logo: '/icons/logo/hubspot.webp' },
       { name: 'Salesforce', logo: '/icons/logo/Salesforce.com_logo.svg.webp' },
     ],
   },
   {
-    eyebrow: 'Payment routes',
-    note: 'Review your approved payment process, if supported.',
+    eyebrow: 'Payment platforms',
+    note: 'We review your approved payment process and available options to establish whether payment support can be included in your setup.',
     tools: [{ name: 'Stripe', logo: '/logos/stripe.svg' }, { name: 'PayPal' }],
   },
 ]
@@ -40,18 +40,18 @@ const FLOW = [
 const NOTES = [
   {
     icon: 'icon-phone',
-    title: 'Keep Number Handling Clear',
-    body: 'Review your existing numbers, forwarding settings and transfer instructions.',
+    title: 'Keep Your Existing Business Number',
+    body: 'You can continue using your current business number if your phone provider supports the required forwarding setup. We review the settings and transfer instructions to help customers reach the right team without changing how they contact you.',
   },
   {
     icon: 'icon-clipboard-check',
-    title: 'Confirm Order-System Access',
-    body: 'Agree the product source, required fields and permissions for your workflow.',
+    title: 'Set Clear Order System Permissions',
+    body: 'Not every receptionist needs access to every part of your order system. We agree on the product information, customer details and permitted tasks needed to handle incoming order calls.',
   },
   {
     icon: 'icon-gear',
-    title: 'Define the Connection Method',
-    body: 'Confirm whether tasks use approved portal access, a connector or message delivery.',
+    title: 'Choose How Order Details Are Shared',
+    body: 'Your business can agree on how order information reaches your team. Depending on the available setup, this may involve approved system access, a supported connection or message delivery.',
   },
 ]
 
@@ -77,18 +77,19 @@ export default function OrderTakingIntegrations() {
       <div className="site-container">
         <div className="mx-auto max-w-3xl text-center">
           <p className="icon-mask icon-share [--icon-size:1rem] inline-flex items-center gap-2 bg-[#8CA365]/10 text-[#5f7a3a] rounded-full text-sm font-semibold px-4 py-1.5">
-            Phone systems, order tools &amp; workflows
+            Phone systems and business tools
           </p>
           <h2
             id="order-integrations-heading"
             className="mt-4 text-3xl sm:text-4xl md:text-5xl font-bold leading-[1.14] tracking-tight text-[#1b4332]"
           >
-            Your Phone Numbers, Order Tools{' '}
+            Connect Your Order Taking Service{' '}
             <br />
-            and Customer Records
+            With the Tools You Already Use
           </h2>
           <p className="mt-3 text-lg leading-relaxed text-gray-600">
-            Plan call forwarding, order-system access and record delivery around the tools your business uses.
+            We review your existing phone system, product catalogue, order platform and customer records to agree on
+            a practical way to capture and share order information.
           </p>
         </div>
 
@@ -101,7 +102,9 @@ export default function OrderTakingIntegrations() {
         <div className="mt-6 grid grid-cols-1 items-stretch gap-5 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)_minmax(0,1fr)] lg:gap-6">
           <div className="rounded-xl border border-gray-300/50 bg-white p-6">
             <h3 className="text-[1.3rem] font-extrabold text-[#1b4332]">Phone Systems</h3>
-            <p className="mt-1 text-base text-gray-600">Review forwarding and transfer options.</p>
+            <p className="mt-1 text-base text-gray-600">
+              We review your forwarding and transfer options so incoming order calls reach our receptionists.
+            </p>
             <ul className="mt-5 list-none space-y-4">
               {PHONE_SYSTEMS.map((tool) => (
                 <li
@@ -181,9 +184,11 @@ export default function OrderTakingIntegrations() {
             direct integration exists. */}
         <div className="mt-8 flex flex-col items-start gap-5 rounded-xl bg-[#eef0e6] px-6 py-5 sm:flex-row sm:items-center sm:justify-between">
           <p>
-            <span className="block text-[1.15rem] font-extrabold text-[#1b4332]">Shown platforms are examples.</span>
+            <span className="block text-[1.15rem] font-extrabold text-[#1b4332]">
+              Mentioned platforms are examples.
+            </span>
             <span className="mt-1 block text-base text-gray-600">
-              Supported tasks and connection methods are confirmed during setup.
+              Available integrations, system access, payment support and permitted tasks are confirmed during setup.
             </span>
           </p>
           <Link

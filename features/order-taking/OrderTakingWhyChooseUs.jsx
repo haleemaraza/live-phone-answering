@@ -3,33 +3,33 @@ import Link from 'next/link'
 const REASONS = [
   {
     icon: 'icon-sliders',
-    title: 'A Plan for Your Catalogue',
-    body: 'Agree the product source, required fields and approved answers so order calls follow your business instructions.',
+    title: 'Order Handling Built Around Your Products',
+    body: 'Every business has different products and ordering requirements. We review your catalogue, product details, prices and common customer questions to help receptionists follow the same process your team uses.',
   },
   {
     icon: 'icon-list-check',
-    title: 'Key Details Read Back',
-    body: 'Confirm product choices, variants and quantities with the caller before following the agreed next step.',
+    title: 'Important Order Details Checked With Customers',
+    body: 'Small mistakes can lead to incorrect orders and unnecessary follow-up. Our receptionists can read back product choices, sizes, variants and quantities so customers have an opportunity to confirm the details before the call ends.',
   },
   {
     icon: 'icon-doc-check',
-    title: 'Clear Order Status',
-    body: 'Show what has been captured or submitted, and what still needs acceptance, payment or review.',
+    title: 'Clear Information About Order Status',
+    body: 'Your team should know whether an order has been recorded, submitted or is still waiting for approval. We follow your agreed status process so everyone understands what has happened and what needs attention.',
   },
   {
     icon: 'icon-phone-forward',
-    title: 'Defined Exceptions & Handoffs',
-    body: "Set the contact route for unavailable items, unclear prices and requests that need your team's approval.",
+    title: 'Clear Steps for Special Requests',
+    body: 'Unavailable products, unclear prices and unusual customer requests need the right attention. We follow your instructions for passing these situations to the appropriate person instead of making decisions without approval.',
   },
   {
     icon: 'icon-layers',
-    title: 'Setup Around Your Workflow',
-    body: 'Review call forwarding, system access and order-record delivery. Test the agreed handling process before launch.',
+    title: 'Setup That Fits Your Daily Workflow',
+    body: 'We review your phone forwarding, order records, system access and message delivery requirements before launch. This helps create a practical order taking process that fits your existing tools and responsibilities.',
   },
   {
     icon: 'icon-pencil-circle',
-    title: 'Instructions Kept Current',
-    body: 'Agree how product, price and campaign changes reach the answering team so the call plan stays aligned.',
+    title: 'Instructions That Can Change With Your Business',
+    body: 'Products, prices and promotions may change over time. You can provide updated information and instructions so our receptionists have the correct details when handling future customer orders.',
   },
 ]
 
@@ -46,14 +46,14 @@ export default function OrderTakingWhyChooseUs() {
               id="order-why-heading"
               className="mt-4 text-3xl sm:text-4xl md:text-5xl font-bold leading-[1.12] tracking-tight text-white"
             >
-              Why Choose Us for{' '}
+              Why Choose Live Phone Answering{' '}
               <br />
-              Order Taking Answering?
+              for Your Order Taking Needs?
             </h2>
           </div>
           <p className="text-lg leading-relaxed text-white/70 lg:pt-14">
-            Your products, order rules and team workflows shape the call plan. We agree the details your callers and
-            receiving team need.
+            Your receptionists need to understand your products, follow your instructions and collect accurate
+            information.
           </p>
         </div>
 
@@ -73,10 +73,10 @@ export default function OrderTakingWhyChooseUs() {
         <div className="mt-9 flex flex-col items-start gap-5 border-t border-[#8CA365]/60 pt-6 sm:flex-row sm:items-center sm:justify-between">
           <p>
             <span className="block text-[1.4rem] font-extrabold text-white">
-              Your products. Your process. A clearer order handoff.
+              Let Us Handle the Calls While You Handle the Business.
             </span>
             <span className="mt-1 block text-lg text-[#a8c47d]">
-              Let&rsquo;s define how order requests reach your team.
+              Get a reliable order taking service built around your products, customer needs and team workflows.
             </span>
           </p>
 

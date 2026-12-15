@@ -5,27 +5,27 @@ import Link from 'next/link'
 const RULES = [
   {
     icon: 'icon-layers',
-    title: 'Products & Quantities',
-    body: 'Capture the item and the amount your customer actually needs.',
-    checks: ['Product codes and variants', 'Units and pack sizes', 'Minimum order quantities'],
+    title: 'Products and Quantities',
+    body: 'We capture product names, codes, sizes, variants, units and pack quantities according to your catalogue and ordering requirements.',
+    checks: ['Product names and codes', 'Sizes, colours and variants', 'Pack sizes and minimum quantities'],
   },
   {
     icon: 'icon-price-tag',
-    title: 'Prices & Promotions',
-    body: "Use approved pricing and offer details for the customer's request.",
-    checks: ['Your current price source', 'Campaign and discount terms', 'Quotes needing review'],
+    title: 'Prices and Special Offers',
+    body: 'We use the price information and promotional details you approve, while sending special quotes, unclear prices and exceptions to your team for review.',
+    checks: ['Approved product prices', 'Promotional offers and discounts', 'Special pricing and quotes requiring approval'],
   },
   {
     icon: 'icon-calendar-clock',
-    title: 'Availability & Delivery',
-    body: 'Follow the stock and delivery information your team authorizes.',
-    checks: ['Approved availability updates', 'Delivery or collection options', 'Cutoffs and relevant time zones'],
+    title: 'Product Availability and Delivery',
+    body: 'Our receptionists follow your approved stock information and delivery rules, recording preferences and directing questions that need an updated check to your team.',
+    checks: ['Approved stock information', 'Delivery and collection choices', 'Order cutoffs and delivery time zones'],
   },
   {
     icon: 'icon-split-arrows',
-    title: 'Exceptions & Approvals',
-    body: 'Give requests outside the agreed rules a defined next step.',
-    checks: ['Missing or unclear information', 'Unavailable items or substitutions', 'Changes needing your approval'],
+    title: 'Special Requests and Order Approvals',
+    body: 'We agree on how to handle unavailable items, product substitutions, unusual quantities and requests that need special approval, so customers receive a clear next step.',
+    checks: ['Missing or unclear order details', 'Unavailable products and substitutions', 'Changes requiring approval'],
   },
 ]
 
@@ -36,29 +36,31 @@ export default function OrderCatalogueRules() {
         <div className="grid grid-cols-1 items-start gap-7 lg:grid-cols-[minmax(0,0.85fr)_minmax(0,1.6fr)] lg:gap-10">
           <div>
             <p className="text-[0.62rem] font-bold uppercase tracking-[0.16em] text-[#5f7a3a]">
-              Your catalogue. Your call plan.
+              Your business. Your custom call plan.
             </p>
             <h2
               id="order-rules-heading"
               className="mt-3 text-3xl sm:text-4xl md:text-5xl font-bold leading-[1.14] tracking-tight text-[#1b4332]"
             >
-              Built Around{' '}
+              Give Our Receptionists{' '}
               <br />
-              Your Catalogue{' '}
+              the Information They Need{' '}
               <br />
-              and Order Rules
+              to Take Orders Correctly
             </h2>
             <p className="mt-4 text-lg leading-relaxed text-gray-600">
-              Give callers consistent information from the sources your business approves, with a clear route for
-              questions that need your team.
+              We work with the product information, prices and instructions you approve so our receptionists can
+              handle customer enquiries consistently and collect the correct order details.
             </p>
 
             <div className="mt-6 rounded-xl bg-[#1d4b37] px-6 py-5">
               <p className="icon-mask icon-clipboard-check [--icon-size:1.4rem] flex items-center gap-3 text-[1.1rem] font-extrabold text-white before:flex-shrink-0 before:text-[#a8c47d]">
-                Start With the Right Information
+                Start With Your Product Information
               </p>
               <p className="mt-2 text-base leading-relaxed text-white/70">
-                Agree the product source, required fields and approval contacts before calls begin.
+                Share the product catalogue, ordering instructions and approved information your receptionists need.
+                We&rsquo;ll review the required details, identify questions that may come up and agree on how requests
+                should be handled.
               </p>
             </div>
 
@@ -103,10 +105,10 @@ export default function OrderCatalogueRules() {
             aria-hidden="true"
           ></span>
           <div className="min-w-0">
-            <h3 className="text-[1.15rem] font-extrabold text-[#1b4332]">When an Answer or Approval Is Needed</h3>
+            <h3 className="text-[1.15rem] font-extrabold text-[#1b4332]">When a Customer Needs More Information</h3>
             <p className="mt-1 text-base leading-relaxed text-gray-600">
-              Record the issue and follow your agreed handoff. If system submission is uncertain, check its status
-              before any retry.
+              Our receptionists record the question and follow your agreed handoff process rather than guessing or
+              giving an unapproved answer.
             </p>
           </div>
         </div>

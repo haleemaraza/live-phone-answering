@@ -9,6 +9,7 @@ import OrderTakingBenefits from '@/features/order-taking/OrderTakingBenefits'
 import OrderBusinessTypes from '@/features/order-taking/OrderBusinessTypes'
 import OrderTakingReceptionist from '@/features/order-taking/OrderTakingReceptionist'
 import OrderTakingWhyChooseUs from '@/features/order-taking/OrderTakingWhyChooseUs'
+import OrderInformationNeeded from '@/features/order-taking/OrderInformationNeeded'
 import PlanPricing from '@/components/PlanPricing'
 import Testimonials from '@/components/Testimonials'
 import FaqSection from '@/components/FaqSection'
@@ -18,9 +19,9 @@ import { orderTakingFaq } from '@/components/faq-content'
 const BASE_URL = 'https://livephoneanswering.com'
 
 export const metadata = {
-  title: 'Order Taking Answering Service for Phone Orders | Live Phone Answering',
+  title: 'Order Taking Answering Service - Custom, 24/7, & 365 Days',
   description:
-    'Order taking answering service for phone orders. Live receptionists capture product choices, variants, quantities and delivery details using your catalogue and approved process.',
+    'Make ordering easy with our professional order taking service. We capture customer details, product choices and orders while your team focuses on business.',
   alternates: { canonical: '/order-taking' },
   // Kept out of search for now: noindex tells Google not to list the page,
   // while follow still lets it reach the linked pages. Remove this line (and
@@ -99,18 +100,21 @@ export default function OrderTakingPage() {
       <OrderRecord />
       <PlanPricing
         headingId="order-taking-pricing-heading"
+        heading="Choose an Order Taking Plan That Fits Your Business"
+        intro="Whether you receive a few phone orders each day or handle regular customer enquiries, we have plans to suit different business needs. Choose a monthly minute allowance based on your expected call volume and the level of receptionist support you need."
         descriptions={{
           'Starter Virtual Receptionist':
-            'For businesses that need live call answering, order request capture and basic product questions.',
+            'A practical choice for small businesses that need help answering calls, recording order requests and handling basic product questions. Get professional phone support without hiring an additional receptionist.',
           'Growth Virtual Receptionist':
-            'For growing teams that need catalogue-based answers, order details and delivery preferences captured.',
+            'Ideal for growing businesses that receive more customer calls and need additional support. This plan offers custom call instructions, lead qualification, appointment scheduling and better coordination of customer enquiries.',
           'Business Virtual Receptionist':
-            'For higher call volumes, wholesale requests and more detailed order routing and approval requirements.',
+            'Designed for businesses with higher call volumes, wholesale enquiries and more detailed order handling needs. Get additional support for managing customer calls, capturing order information and coordinating requests across your team.',
         }}
-        customTitle="Need 1,000+ Minutes or Custom Order Handling?"
-        customBody="Discuss catalogue access, order-system permissions and approval routes with our team."
-        footnote="Order acceptance, payment and fulfilment follow your agreed process."
+        customTitle="Need More Than 1,000 Minutes or a Custom Order Setup?"
+        customBody="Talk to our team about your requirements and we'll help you explore a suitable arrangement."
+        footnote="Order entry, payment handling, order acceptance and fulfilment are subject to the agreed plan, supported systems and setup requirements."
       />
+      <OrderInformationNeeded />
       <Testimonials />
       <FaqSection {...orderTakingFaq} />
       <ContactFormSection theme="dark" />
