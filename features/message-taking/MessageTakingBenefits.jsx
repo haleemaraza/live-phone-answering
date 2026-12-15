@@ -4,23 +4,23 @@ import Link from 'next/link'
 const BENEFITS = [
   {
     icon: 'icon-filter-check',
-    title: 'Fewer Interruptions',
-    body: 'Keep focused work moving while calls needing a callback are handled through your agreed message-taking process.',
+    title: 'Fewer Interruptions During the Day',
+    body: 'Your team doesn\u2019t have to stop working every time the phone rings. Our receptionists handle incoming calls, collect the information and send messages so employees can stay focused on their work.',
   },
   {
     icon: 'icon-check-search',
-    title: 'Clearer Callback Preparation',
-    body: 'Review who called and what they need before your team returns the call.',
+    title: 'Better Prepared Callbacks',
+    body: 'Returning a call is easier when you already know who contacted you and what they need. Each message includes the agreed caller details, reason for calling and callback information.',
   },
   {
     icon: 'icon-chat',
-    title: 'A Consistent First Response',
-    body: 'Give callers your approved greeting and message questions when your team is unavailable.',
+    title: 'A Professional First Impression',
+    body: 'Every caller deserves a polite and helpful response, even when your office is busy. Our receptionists follow your approved greeting and represent your business in a friendly, professional way.',
   },
   {
     icon: 'icon-users',
-    title: 'Easier Internal Follow-Up',
-    body: 'Use a consistent message format and agreed recipient so your team knows where to begin.',
+    title: 'Better Communication Across Your Team',
+    body: 'Messages can be directed to the right person or department instead of sitting in one inbox. This makes it easier for your employees to see what needs attention and handle customer requests.',
   },
 ]
 
@@ -29,18 +29,20 @@ export default function MessageTakingBenefits() {
     <section className="w-full bg-[#f8f7f2] py-14 md:py-16" aria-labelledby="message-taking-benefits-heading">
       <div className="site-container">
         <p className="icon-mask icon-smile [--icon-size:1rem] inline-flex items-center gap-2 bg-[#8CA365]/10 text-[#5f7a3a] rounded-full text-sm font-semibold px-4 py-1.5">
-          Benefits of message taking
+          Benefits of our message taking service
         </p>
         <h2
           id="message-taking-benefits-heading"
           className="mt-4 text-3xl sm:text-4xl md:text-5xl font-bold leading-[1.14] tracking-tight text-[#1b4332]"
         >
-          Less Time Taking Messages.{' '}
+          Spend Less Time Answering Calls{' '}
           <br />
-          More Context for Follow-Up.
+          and More Time Running Your Business
         </h2>
         <p className="mt-3 text-lg leading-relaxed text-gray-600">
-          Give your team space to focus while keeping caller requests clear and ready to review.
+          Constant phone calls can interrupt important work, delay projects and make it harder to serve customers.
+          Our business message taking service gives your callers a helpful response while your team stays focused on
+          its priorities.
         </p>
 
         <div className="mt-8 grid grid-cols-1 items-stretch gap-7 lg:grid-cols-[minmax(0,0.85fr)_minmax(0,1.4fr)] lg:gap-10">
@@ -72,14 +74,14 @@ export default function MessageTakingBenefits() {
 
         <div className="mt-8 flex flex-col items-start gap-5 border-t border-gray-300/50 pt-6 sm:flex-row sm:items-center sm:justify-between">
           <p className="text-[1.15rem] font-extrabold text-[#1b4332]">
-            More focus for your team. A clear next step for your callers.
+            Let Your Team Focus. We&rsquo;ll Take Care of the Messages.
           </p>
           <Link
             prefetch={false}
             href="/contact-us"
             className="icon-mask icon-arrow-right [--icon-size:0.9rem] inline-flex flex-shrink-0 flex-row-reverse items-center gap-3 rounded-lg bg-[#8CA365] px-6 py-3.5 text-base font-bold text-white transition-all hover:-translate-y-0.5 hover:bg-[#9cb374]"
           >
-            Build My Message Taking Plan
+            Get Started With Message Taking
           </Link>
         </div>
       </div>

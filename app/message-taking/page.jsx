@@ -7,6 +7,7 @@ import MessageSample from '@/features/message-taking/MessageSample'
 import MessageTakingIntegrations from '@/features/message-taking/MessageTakingIntegrations'
 import MessageTakingReceptionist from '@/features/message-taking/MessageTakingReceptionist'
 import MessageTakingWhyChooseUs from '@/features/message-taking/MessageTakingWhyChooseUs'
+import MessageVsVoicemail from '@/features/message-taking/MessageVsVoicemail'
 import PlanPricing from '@/components/PlanPricing'
 import Testimonials from '@/components/Testimonials'
 import FaqSection from '@/components/FaqSection'
@@ -95,18 +96,21 @@ export default function MessageTakingPage() {
       <MessageTakingReceptionist />
       <PlanPricing
         headingId="message-taking-pricing-heading"
+        heading="Find a Message Taking Plan That Works for Your Business"
+        intro="Whether you need help with occasional calls or regular customer enquiries, we have different plans to support your business. Choose the monthly minute allowance that suits your call volume and the level of receptionist support you need."
         descriptions={{
           'Starter Virtual Receptionist':
-            'For businesses that need live call answering, message taking and basic call screening.',
+            'A good starting point for small businesses that need someone to answer incoming calls, take messages and handle basic customer questions.',
           'Growth Virtual Receptionist':
-            'For growing teams that need caller intake, agreed message questions and callback requests.',
+            'The plan includes custom call instructions, lead qualification, appointment scheduling and better coordination of incoming customer requests.',
           'Business Virtual Receptionist':
-            'For higher call volumes, multiple recipients and more detailed message and routing requirements.',
+            'Get additional support for managing enquiries, routing calls, recording customer details and keeping your team informed.',
         }}
-        customTitle="Need 1,000+ Minutes or Custom Message Handling?"
-        customBody="Discuss coverage hours, message recipients and delivery requirements with our team."
-        footnote="Message fields, recipients and delivery methods are agreed during setup."
+        customTitle="Need More Than 1,000 Minutes or a Custom Setup?"
+        customBody="Contact our team to discuss your coverage hours, message instructions, recipients and additional support needs."
+        footnote="Message fields, recipients, delivery methods and supported services are agreed during setup."
       />
+      <MessageVsVoicemail />
       <Testimonials />
       <FaqSection {...messageTakingFaq} />
       <ContactFormSection theme="dark" />

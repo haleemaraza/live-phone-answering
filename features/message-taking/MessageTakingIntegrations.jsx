@@ -12,21 +12,21 @@ const PHONE_SYSTEMS = [
 // card. Dropping a file in and adding `logo:` is enough to switch them.
 const TOOL_GROUPS = [
   {
-    eyebrow: 'CRM & message records',
-    note: 'Review where captured message details should go.',
+    eyebrow: 'CRM and message records',
+    note: 'Keep customer communication organized by identifying where messages should be recorded.',
     tools: [
       { name: 'HubSpot', logo: '/icons/logo/hubspot.webp' },
       { name: 'Salesforce', logo: '/icons/logo/Salesforce.com_logo.svg.webp' },
     ],
   },
   {
-    eyebrow: 'Callbacks & calendars',
-    note: 'Capture callback preferences and calendar-related requests.',
+    eyebrow: 'Callbacks and calendars',
+    note: 'When a caller requests a callback or discusses an appointment, we capture the relevant details.',
     tools: [{ name: 'Calendly', logo: '/logos/calendly.svg' }, { name: 'Microsoft 365' }],
   },
   {
-    eyebrow: 'Service request workflows',
-    note: 'Review where service callback requests should go.',
+    eyebrow: 'Service request management',
+    note: 'For businesses that manage jobs, repairs and customer service requests, clear messages make follow-up easier.',
     tools: [{ name: 'Jobber' }, { name: 'ServiceTitan' }],
   },
 ]
@@ -40,18 +40,18 @@ const FLOW = [
 const NOTES = [
   {
     icon: 'icon-phone',
-    title: 'Keep Number Handling Clear',
-    body: 'Review your existing number, carrier forwarding settings and coverage preferences.',
+    title: 'Keep Your Business Number',
+    body: 'You don\u2019t necessarily need a new phone number to use a message taking service. We review your existing number and carrier forwarding options to help route calls without disrupting how customers contact you.',
   },
   {
     icon: 'icon-calendar',
-    title: 'Capture Callback Preferences',
-    body: "Record the caller's preferred time. Your team confirms any booking.",
+    title: 'Record Callback Preferences',
+    body: 'Customers may have a preferred time or reason for requesting a return call. We capture these details in the message so your employees can review the request before contacting the caller.',
   },
   {
     icon: 'icon-gear',
-    title: 'Define the Connection Method',
-    body: 'Agree whether delivery uses email, SMS or a supported connector.',
+    title: 'Choose How Messages Are Delivered',
+    body: 'Your team can agree on an appropriate message delivery method during setup. We review email, SMS and supported connection options to make sure messages reach the intended contact.',
   },
 ]
 
@@ -77,18 +77,19 @@ export default function MessageTakingIntegrations() {
       <div className="site-container">
         <div className="mx-auto max-w-3xl text-center">
           <p className="icon-mask icon-share [--icon-size:1rem] inline-flex items-center gap-2 bg-[#8CA365]/10 text-[#5f7a3a] rounded-full text-sm font-semibold px-4 py-1.5">
-            Phone systems, tools &amp; workflows
+            Our tech stack. Your messaging system
           </p>
           <h2
             id="message-taking-integrations-heading"
             className="mt-4 text-3xl sm:text-4xl md:text-5xl font-bold leading-[1.14] tracking-tight text-[#1b4332]"
           >
-            Your Phone Numbers, Business Tools{' '}
+            Connect Your Message Taking Service{' '}
             <br />
-            and Message Workflows
+            With Your Existing Workflow
           </h2>
           <p className="mt-3 text-lg leading-relaxed text-gray-600">
-            Plan call forwarding, message capture and delivery around the systems your team uses.
+            We review your existing phone system, message requirements and business tools to establish a practical
+            process for capturing and delivering caller information.
           </p>
         </div>
 
@@ -101,7 +102,10 @@ export default function MessageTakingIntegrations() {
         <div className="mt-6 grid grid-cols-1 items-stretch gap-5 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)_minmax(0,1fr)] lg:gap-6">
           <div className="rounded-xl border border-gray-300/50 bg-white p-6">
             <h3 className="text-[1.3rem] font-extrabold text-[#1b4332]">Phone Systems</h3>
-            <p className="mt-1 text-base text-gray-600">Review your call forwarding options.</p>
+            <p className="mt-1 text-base text-gray-600">
+              We review your existing phone setup and call forwarding options to help incoming calls reach our
+              receptionists.
+            </p>
             <ul className="mt-5 list-none space-y-4">
               {PHONE_SYSTEMS.map((tool) => (
                 <li
@@ -181,9 +185,11 @@ export default function MessageTakingIntegrations() {
             direct integration exists. */}
         <div className="mt-8 flex flex-col items-start gap-5 rounded-xl bg-[#eef0e6] px-6 py-5 sm:flex-row sm:items-center sm:justify-between">
           <p>
-            <span className="block text-[1.15rem] font-extrabold text-[#1b4332]">Shown platforms are examples.</span>
+            <span className="block text-[1.15rem] font-extrabold text-[#1b4332]">
+              Mentioned are example platforms.
+            </span>
             <span className="mt-1 block text-base text-gray-600">
-              Supported tasks and connection methods are confirmed during setup.
+              Supported integrations and connection methods are confirmed during setup.
             </span>
           </p>
           <Link
@@ -191,7 +197,7 @@ export default function MessageTakingIntegrations() {
             href="/contact-us"
             className="icon-mask icon-arrow-right [--icon-size:0.9rem] inline-flex flex-shrink-0 flex-row-reverse items-center gap-3 rounded-lg bg-[#1d4b37] px-6 py-3.5 text-base font-bold text-white transition-all hover:-translate-y-0.5 hover:bg-[#164032]"
           >
-            Review My Message Taking Setup
+            Review My Phone and Message Setup
           </Link>
         </div>
       </div>

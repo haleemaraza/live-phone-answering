@@ -5,44 +5,49 @@ const STEPS = [
   {
     number: '01',
     icon: 'icon-sliders',
-    title: 'Set Your Instructions',
-    body: 'Agree your greeting, questions, coverage hours and message recipient. Set up and test call forwarding.',
+    title: 'Tell Us How to Handle Your Calls',
+    body: 'We\u2019ll discuss your business greeting, the questions receptionists should ask, your coverage hours and who should receive each message. We also review your phone forwarding settings before going live.',
   },
   {
     number: '02',
     icon: 'icon-phone-ring',
-    title: 'We Answer for You',
-    body: 'When a call reaches our team, we answer in your business name using your approved greeting.',
+    title: 'We Answer in Your Business Name',
+    body: 'When customers call, our virtual receptionists answer using your approved greeting. Callers speak with a real person instead of reaching voicemail or waiting for someone from your team to become available.',
   },
   {
     number: '03',
     icon: 'icon-doc-check',
-    title: 'We Capture the Details',
-    body: 'We record the reason for calling and the agreed callback information, checking key details with the caller.',
+    title: 'We Collect the Important Details',
+    body: 'We ask the questions you have approved and record the caller\u2019s name, phone number, reason for calling and any additional information your team needs. Important contact details are checked with the caller.',
   },
   {
     number: '04',
     icon: 'icon-mail',
-    title: 'Your Team Receives the Message',
-    body: 'We send the message through your chosen delivery method so the designated contact can follow up.',
+    title: 'We Send the Message to Your Team',
+    body: 'Once the call ends, we send the captured information through your agreed delivery method. Your chosen contact can review the request and decide what action to take next.',
   },
 ]
 
-const CONFIRMATIONS = ['Approved greeting', 'Coverage hours', 'Agreed questions', 'Recipient and delivery method']
+const CONFIRMATIONS = [
+  'Your approved business greeting',
+  'Your preferred call coverage hours',
+  'Questions receptionists should ask',
+  'Message recipients and delivery methods',
+]
 
 export default function MessageTakingHowItWorks() {
   return (
     <ProcessBand
       headingId="message-taking-how-heading"
-      badge="How message taking works"
+      badge="How our business message taking service works"
       heading={
         <>
-          From Incoming Call{' '}
+          Clear Messages for All{' '}
           <br />
-          to a Clear Message
+          of Your Incoming Calls
         </>
       }
-      intro="Agree the instructions once. Give each forwarded call a clear process for answering, capturing details and passing the message on."
+      intro="We first learn how you want your calls handled, then our receptionists follow your instructions whenever a forwarded call reaches us."
       steps={STEPS}
     >
       {/* The pre-launch checklist, then the closing bar with its own CTA. */}
@@ -50,7 +55,7 @@ export default function MessageTakingHowItWorks() {
         <div className="grid grid-cols-1 items-center gap-5 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.3fr)] lg:gap-8">
           <div>
             <p className="text-[1.2rem] font-extrabold text-[#1b4332]">Before Your First Call</p>
-            <p className="mt-1 text-base text-gray-600">Confirm the details that guide every message.</p>
+            <p className="mt-1 text-base text-gray-600">Let&rsquo;s make sure everything is ready:</p>
           </div>
 
           <ul className="grid list-none grid-cols-1 gap-3 sm:grid-cols-2">
@@ -69,14 +74,14 @@ export default function MessageTakingHowItWorks() {
 
       <div className="mt-6 flex flex-col items-start gap-5 border-t border-white/15 pt-6 sm:flex-row sm:items-center sm:justify-between">
         <p className="text-[1.15rem] font-extrabold text-white">
-          A clear message. An agreed destination. Your team&rsquo;s next step.
+          A Simple Setup for More Organized Business Calls.
         </p>
         <Link
           prefetch={false}
           href="/contact-us"
           className="icon-mask icon-arrow-right [--icon-size:0.9rem] inline-flex flex-shrink-0 flex-row-reverse items-center gap-3 rounded-lg bg-[#8CA365] px-6 py-3.5 text-base font-bold text-white transition-all hover:-translate-y-0.5 hover:bg-[#9cb374]"
         >
-          Build My Message Taking Plan
+          Set Up My Message Taking Service
         </Link>
       </div>
     </ProcessBand>
