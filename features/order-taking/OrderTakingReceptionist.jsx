@@ -25,13 +25,13 @@ export default function OrderTakingReceptionist() {
       <div className="site-container">
         <div className="grid grid-cols-1 items-start gap-9 lg:grid-cols-2 lg:gap-12">
           <div>
-            <p className="text-[0.62rem] font-bold uppercase tracking-[0.16em] text-[#a8c47d]">
+            <p className="icon-mask icon-headset [--icon-size:1rem] inline-flex items-center gap-2 bg-white/10 text-[#a8c47d] rounded-full text-sm font-semibold px-4 py-1.5">
               Virtual receptionist support for order taking
             </p>
 
             <h2
               id="order-receptionist-heading"
-              className="mt-3 text-3xl sm:text-4xl md:text-5xl font-bold leading-[1.12] tracking-tight text-white"
+              className="mt-4 text-3xl sm:text-4xl md:text-5xl font-bold leading-[1.12] tracking-tight text-white"
             >
               A Virtual Receptionist Who{' '}
               <br />

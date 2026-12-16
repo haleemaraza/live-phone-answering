@@ -83,9 +83,9 @@ export default function MessageTakingIntegrations() {
             id="message-taking-integrations-heading"
             className="mt-4 text-3xl sm:text-4xl md:text-5xl font-bold leading-[1.14] tracking-tight text-[#1b4332]"
           >
-            Connect Your Message Taking Service{' '}
+            Connect Your Message Taking {' '}
             <br />
-            With Your Existing Workflow
+             Service With Your Existing Workflow
           </h2>
           <p className="mt-3 text-lg leading-relaxed text-gray-600">
             We review your existing phone system, message requirements and business tools to establish a practical

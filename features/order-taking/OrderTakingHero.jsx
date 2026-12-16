@@ -88,7 +88,7 @@ export default function OrderTakingHero() {
               <br />
               Taking Service for{' '}
               <br />
-              Your Business
+              <span className="text-[#6b8a3e]">Your Business</span>
             </h1>
 
             <p className="mt-5 text-[1.12rem] font-bold text-[#1a2e35]">
@@ -108,7 +108,19 @@ export default function OrderTakingHero() {
               follow your instructions to make order handling easier for your team.
             </p>
 
-            <div className="mt-7 flex flex-col items-start gap-4">
+            <ul className="mt-6 list-none space-y-3">
+              {CHECKS.map((check) => (
+                <li key={check} className="flex items-center gap-2.5">
+                  <span
+                    className="icon-mask icon-check [--icon-size:0.7rem] flex h-5 w-5 flex-shrink-0 items-center justify-center rounded-full bg-[#8CA365] text-white"
+                    aria-hidden="true"
+                  ></span>
+                  <span className="text-base text-[#1a2e35]">{check}</span>
+                </li>
+              ))}
+            </ul>
+
+            <div className="mt-7 flex flex-col gap-4 sm:flex-row">
               <Link
                 prefetch={false}
                 href="/contact-us"
@@ -120,23 +132,11 @@ export default function OrderTakingHero() {
               {/* Jumps to the process band further down the page. */}
               <a
                 href="#order-taking-how-heading"
-                className="icon-mask icon-arrow-right [--icon-size:0.85rem] inline-flex flex-row-reverse items-center gap-2 text-base font-bold text-[#1a2e35] transition-colors hover:text-[#6b8a3e]"
+                className="icon-mask icon-play [--icon-size:0.8rem] inline-flex items-center justify-center gap-3 rounded-lg border-2 border-[#1a2e35] bg-white px-7 py-3.5 text-lg font-bold text-[#1a2e35] transition-all hover:-translate-y-0.5 hover:bg-[#f3f4f1]"
               >
                 See How Phone Order Taking Works
               </a>
             </div>
-
-            <ul className="mt-6 list-none space-y-3 border-t border-[#8CA365]/50 pt-6">
-              {CHECKS.map((check) => (
-                <li key={check} className="flex items-center gap-2.5">
-                  <span
-                    className="icon-mask icon-check-circle [--icon-size:1.2rem] flex-shrink-0 text-[#4f6630]"
-                    aria-hidden="true"
-                  ></span>
-                  <span className="text-base text-[#1a2e35]">{check}</span>
-                </li>
-              ))}
-            </ul>
           </div>
 
           {/* Photo grows to match the copy beside it so the two stay level. */}
