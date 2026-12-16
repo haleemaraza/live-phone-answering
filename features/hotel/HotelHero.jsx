@@ -84,7 +84,7 @@ export default function HotelHero() {
               <br />
               Service for Reservations{' '}
               <br />
-              and Guest Calls
+              <span className="text-[#6b8a3e]">and Guest Calls</span>
             </h1>
 
             <p className="mt-5 text-[1.12rem] font-bold text-[#1a2e35]">
@@ -96,11 +96,23 @@ export default function HotelHero() {
               Handle reservation enquiries, property questions and guest messages using your hotel&rsquo;s instructions.
             </p>
 
-            <div className="mt-7 flex flex-col items-start gap-5">
+            <ul className="mt-6 list-none space-y-3">
+              {CHECKS.map((check) => (
+                <li key={check} className="flex items-center gap-2.5">
+                  <span
+                    className="icon-mask icon-check [--icon-size:0.7rem] flex h-5 w-5 flex-shrink-0 items-center justify-center rounded-full bg-[#8CA365] text-white"
+                    aria-hidden="true"
+                  ></span>
+                  <span className="text-base text-[#1a2e35]">{check}</span>
+                </li>
+              ))}
+            </ul>
+
+            <div className="mt-7 flex flex-col gap-4 sm:flex-row">
               <Link
                 prefetch={false}
                 href="/contact-us"
-                className="icon-mask icon-arrow-right [--icon-size:0.95rem] inline-flex flex-row-reverse items-center justify-center gap-3 rounded-lg bg-[#8CA365] hover:bg-[#9cb374] px-7 py-3.5 text-lg font-bold text-white transition-all hover:-translate-y-0.5"
+                className="icon-mask icon-arrow-right [--icon-size:0.95rem] inline-flex flex-row-reverse items-center justify-center gap-3 rounded-lg bg-[#1d4b37] hover:bg-[#164032] px-7 py-3.5 text-lg font-bold text-white transition-all hover:-translate-y-0.5"
               >
                 Build My Hotel Call Plan
               </Link>
@@ -108,23 +120,11 @@ export default function HotelHero() {
               {/* Jumps to the how-it-works band further down the page. */}
               <a
                 href="#hotel-how-heading"
-                className="text-base font-semibold text-[#1a2e35] underline underline-offset-4 transition-colors hover:text-[#6b8a3e]"
+                className="icon-mask icon-play [--icon-size:0.8rem] inline-flex items-center justify-center gap-3 rounded-lg border-2 border-[#1a2e35] bg-white px-7 py-3.5 text-lg font-bold text-[#1a2e35] transition-all hover:-translate-y-0.5 hover:bg-[#f3f4f1]"
               >
                 See How Hotel Calls Are Handled
               </a>
             </div>
-
-            <ul className="mt-6 flex list-none flex-wrap items-center gap-x-7 gap-y-3">
-              {CHECKS.map((check) => (
-                <li key={check} className="flex items-center gap-2.5">
-                  <span
-                    className="icon-mask icon-check-circle [--icon-size:1.2rem] flex-shrink-0 text-[#4f6630]"
-                    aria-hidden="true"
-                  ></span>
-                  <span className="text-base text-[#1a2e35]">{check}</span>
-                </li>
-              ))}
-            </ul>
           </div>
 
           {/* Photo grows to match the copy beside it so the two stay level.

@@ -121,6 +121,18 @@ export default function FranchiseHero() {
               location they contact.
             </p>
 
+            <ul className="mt-6 list-none space-y-3">
+              {CHECKS.map((check) => (
+                <li key={check} className="flex items-center gap-2.5">
+                  <span
+                    className="icon-mask icon-check [--icon-size:0.7rem] flex h-5 w-5 flex-shrink-0 items-center justify-center rounded-full bg-[#8CA365] text-white"
+                    aria-hidden="true"
+                  ></span>
+                  <span className="text-base text-[#1a2e35]">{check}</span>
+                </li>
+              ))}
+            </ul>
+
             <div className="mt-7 flex flex-col gap-4 sm:flex-row">
               <Link
                 prefetch={false}
@@ -132,23 +144,12 @@ export default function FranchiseHero() {
               <Link
                 prefetch={false}
                 href="/how-it-works"
-                className="inline-flex items-center justify-center rounded-lg border-2 border-[#1a2e35] bg-white px-7 py-3.5 text-lg font-bold text-[#1a2e35] transition-all hover:-translate-y-0.5 hover:bg-[#f3f4f1]"
+                className="icon-mask icon-play [--icon-size:0.8rem] inline-flex items-center justify-center gap-3 rounded-lg border-2 border-[#1a2e35] bg-white px-7 py-3.5 text-lg font-bold text-[#1a2e35] transition-all hover:-translate-y-0.5 hover:bg-[#f3f4f1]"
               >
                 See How It Works
               </Link>
             </div>
 
-            <ul className="mt-6 flex list-none flex-wrap items-center gap-x-7 gap-y-3">
-              {CHECKS.map((check) => (
-                <li key={check} className="flex items-center gap-2.5">
-                  <span
-                    className="icon-mask icon-check [--icon-size:0.7rem] flex h-5 w-5 flex-shrink-0 items-center justify-center rounded-full bg-[#8CA365] text-white"
-                    aria-hidden="true"
-                  ></span>
-                  <span className="text-base text-[#1a2e35]">{check}</span>
-                </li>
-              ))}
-            </ul>
           </div>
 
           {/* The answering team on the left, two locations stacked beside it,
