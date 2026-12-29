@@ -50,19 +50,10 @@ export default function OrderCatalogueRules() {
             </h2>
             <p className="mt-4 text-lg leading-relaxed text-gray-600">
               We work with the product information, prices and instructions you approve so our receptionists can
-              handle customer enquiries consistently and collect the correct order details.
+              handle customer inquiries consistently and collect the correct order details.
             </p>
 
-            <div className="mt-6 rounded-xl bg-[#1d4b37] px-6 py-5">
-              <p className="icon-mask icon-clipboard-check [--icon-size:1.4rem] flex items-center gap-3 text-[1.1rem] font-extrabold text-white before:flex-shrink-0 before:text-[#a8c47d]">
-                Start With Your Product Information
-              </p>
-              <p className="mt-2 text-base leading-relaxed text-white/70">
-                Share the product catalogue, ordering instructions and approved information your receptionists need.
-                We&rsquo;ll review the required details, identify questions that may come up and agree on how requests
-                should be handled.
-              </p>
-            </div>
+            
 
             <Link
               prefetch={false}

@@ -67,10 +67,6 @@ export async function generateMetadata({ params }) {
     title: post.metaTitle ?? `${post.title} | Live Phone Answering`,
     description: post.description,
     alternates: { canonical: url },
-    // Blog posts are kept out of search for now. follow stays on so the links
-    // in a post still lead to the public pages. Remove this line (and restore
-    // the posts in app/sitemap.js) to let them be indexed again.
-    robots: { index: false, follow: true },
     openGraph: {
       type: 'article',
       siteName: 'LivePhoneAnswering',
@@ -92,6 +88,33 @@ export async function generateMetadata({ params }) {
 
 // One list box, numbered when the copy counts things off and ticked otherwise.
 // Shared by sections and by the H3 blocks inside them.
+// Body copy stays plain data. The one exception is an inline link written as
+// [label](/path): only this exact shape is recognised and only a path starting
+// with "/" is accepted, so the data still cannot introduce markup or send a
+// reader off-site. Everything else in the string renders as plain text.
+const INLINE_LINK = /\[([^\]]+)\]\((\/[^)\s]*)\)/g
+
+function RichText({ text }) {
+  const parts = []
+  let last = 0
+  for (const match of text.matchAll(INLINE_LINK)) {
+    if (match.index > last) parts.push(text.slice(last, match.index))
+    parts.push(
+      <Link
+        key={`${match[2]}-${match.index}`}
+        prefetch={false}
+        href={match[2]}
+        className="font-semibold text-[#295657] underline decoration-[#8CA365]/50 underline-offset-2 transition-colors hover:text-[#8CA365]"
+      >
+        {match[1]}
+      </Link>
+    )
+    last = match.index + match[0].length
+  }
+  if (last < text.length) parts.push(text.slice(last))
+  return <>{parts}</>
+}
+
 function ArticleList({ list }) {
   return (
     <div className="mt-6 rounded-2xl border border-gray-200/70 bg-[#f7fbf5] p-6 sm:p-7">
@@ -260,7 +283,7 @@ export default async function BlogPostPage({ params }) {
                 key={paragraph.slice(0, 40)}
                 className="mb-4 text-base leading-relaxed text-gray-600 sm:text-lg"
               >
-                {paragraph}
+                <RichText text={paragraph} />
               </p>
             ))}
 
@@ -271,7 +294,7 @@ export default async function BlogPostPage({ params }) {
                 </h2>
                 {section.paragraphs.map((paragraph) => (
                   <p key={paragraph.slice(0, 40)} className="mt-4 text-base leading-relaxed text-gray-600 sm:text-lg">
-                    {paragraph}
+                    <RichText text={paragraph} />
                   </p>
                 ))}
                 {/* Optional H3 under the section's H2. */}
@@ -297,7 +320,7 @@ export default async function BlogPostPage({ params }) {
                         key={paragraph.slice(0, 40)}
                         className="mt-3 text-base leading-relaxed text-gray-600 sm:text-lg"
                       >
-                        {paragraph}
+                        <RichText text={paragraph} />
                       </p>
                     ))}
                     {sub.list && <ArticleList list={sub.list} />}
@@ -307,7 +330,7 @@ export default async function BlogPostPage({ params }) {
                         key={paragraph.slice(0, 40)}
                         className="mt-4 text-base leading-relaxed text-gray-600 sm:text-lg"
                       >
-                        {paragraph}
+                        <RichText text={paragraph} />
                       </p>
                     ))}
                   </div>
@@ -348,7 +371,7 @@ export default async function BlogPostPage({ params }) {
                 {/* Paragraphs that close a section after its list or H3 blocks. */}
                 {section.outro?.map((paragraph) => (
                   <p key={paragraph.slice(0, 40)} className="mt-4 text-base leading-relaxed text-gray-600 sm:text-lg">
-                    {paragraph}
+                    <RichText text={paragraph} />
                   </p>
                 ))}
               </section>

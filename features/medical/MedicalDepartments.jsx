@@ -35,7 +35,7 @@ const GROUPS = [
     label: 'Therapy & Rehabilitation',
     summary: 'Physiotherapy, OT, speech therapy',
     title: 'Therapy and rehabilitation services',
-    intro: 'Agree how session enquiries, rescheduling and progress messages are handled.',
+    intro: 'Agree how session inquiries, rescheduling and progress messages are handled.',
     departments: [
       'Physiotherapy',
       'Occupational Therapy',
@@ -69,7 +69,7 @@ const GROUPS = [
     label: 'Dental & Vision',
     summary: 'Dentistry, orthodontics, optometry',
     title: 'Dental and vision practices',
-    intro: 'Set how appointment requests, recalls and treatment enquiries reach your team.',
+    intro: 'Set how appointment requests, recalls and treatment inquiries reach your team.',
     departments: [
       'General Dentistry',
       'Orthodontics',
@@ -85,7 +85,7 @@ const GROUPS = [
     label: 'Diagnostics & Imaging',
     summary: 'Radiology, pathology, audiology',
     title: 'Diagnostic and imaging services',
-    intro: 'Capture referral details and route result-status enquiries to the right staff.',
+    intro: 'Capture referral details and route result-status inquiries to the right staff.',
     departments: ['Radiology', 'Pathology', 'Audiology', 'Sleep Studies', 'Cardiac Testing', 'Screening Clinics'],
   },
   {
@@ -94,7 +94,7 @@ const GROUPS = [
     label: 'Community & Support Care',
     summary: 'Home care, care coordination, pharmacy',
     title: 'Community and support care providers',
-    intro: 'Agree visit enquiries, coordination messages and on-call contact routes.',
+    intro: 'Agree visit inquiries, coordination messages and on-call contact routes.',
     departments: [
       'Home Care',
       'Care Coordination',
@@ -108,7 +108,7 @@ const GROUPS = [
 
 const DEFINE_POINTS = [
   'Appointment and consultation requests',
-  'Administrative enquiries and callback messages',
+  'Administrative inquiries and callback messages',
   'Department-specific contacts and handoffs',
 ]
 

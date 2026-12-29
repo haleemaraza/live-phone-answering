@@ -7,11 +7,14 @@ const PHONE_SYSTEMS = [
 ]
 
 // No logo files for these yet, so the product name is set as text in the same
-// card. Dropping a logo into /public/icons/logo and adding `logo:` is enough.
+// card. Dropping a logo into /public/icons/logo and adding `logo:` is enough:
+// either a bare file name or a full path from /public.
 const PRACTICE_TOOLS = [
-  { name: 'Cliniko', detail: 'Practice management' },
-  { name: 'Jane', detail: 'Clinic scheduling' },
-  { name: 'TigerConnect', detail: 'Healthcare messaging' },
+  // `mark: true` means the file is a square icon rather than a wordmark, so
+  // it is sized by its square box instead of by height alone.
+  { name: 'Cliniko', detail: 'Practice management', logo: '/icons/logo/csd.png', mark: true },
+  { name: 'Jane', detail: 'Clinic scheduling', logo: '/icons/logo/jn.png', mark: true },
+  { name: 'TigerConnect', detail: 'Healthcare messaging', logo: '/icons/logo/ghh.png', mark: true },
 ]
 
 const FLOW = ['Capture agreed caller details', 'Follow appointment instructions', 'Route calls or deliver messages']
@@ -22,9 +25,19 @@ const CARD =
 function ToolCard({ tool }) {
   return (
     <li className={CARD}>
-      {tool.logo ? (
+      {tool.logo && tool.mark ? (
         <img
-          src={`/icons/logo/${tool.logo}`}
+          src={tool.logo.startsWith('/') ? tool.logo : `/icons/logo/${tool.logo}`}
+          alt={`${tool.name} logo`}
+          width={44}
+          height={44}
+          loading="lazy"
+          decoding="async"
+          className="h-11 w-11 object-contain"
+        />
+      ) : tool.logo ? (
+        <img
+          src={tool.logo.startsWith('/') ? tool.logo : `/icons/logo/${tool.logo}`}
           alt={`${tool.name} logo`}
           width={120}
           height={28}
@@ -40,7 +53,7 @@ function ToolCard({ tool }) {
   )
 }
 
-// Three cards of equal height with two gaps put the outer card centres at
+// Three cards of equal height with two gaps put the outer card centers at
 // ~15% and ~85% of the column, which is where the spine has to start and stop.
 function Bracket({ side }) {
   const left = side === 'left'

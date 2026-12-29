@@ -4,7 +4,7 @@ const POINTS = [
   {
     icon: 'icon-chat',
     title: 'Understand the Caller Before Taking Action',
-    body: "Every call starts with listening. Our receptionists ask for the caller's name, understand the reason for their call, and identify who they need to speak with, so each enquiry is directed appropriately.",
+    body: "Every call starts with listening. Our receptionists ask for the caller's name, understand the reason for their call, and identify who they need to speak with, so each inquiry is directed appropriately.",
   },
   {
     icon: 'icon-phone-forward',

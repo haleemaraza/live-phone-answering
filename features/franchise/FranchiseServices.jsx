@@ -4,42 +4,42 @@ import Link from 'next/link'
 const SERVICES = [
   {
     icon: 'icon-user-plus',
-    title: '1. New Customer Enquiries',
-    body: 'Every new enquiry is an opportunity to connect with a potential customer. Our receptionists answer questions using your approved information and collect important details, such as the service requested, location and contact number. We then pass the enquiry to the right franchise team so they can follow up and help the customer take the next step.',
+    title: 'New Customer Inquiries',
+    body: 'Every new inquiry is an opportunity to connect with a potential customer. Our receptionists answer questions using your approved information and collect important details, such as the service requested, location and contact number. We then pass the inquiry to the right franchise team so they can follow up and help the customer take the next step.',
   },
   {
     icon: 'icon-calendar-refresh',
-    title: '2. Appointments and Changes',
+    title: 'Appointments and Changes',
     body: 'Make it easier for customers to book, change or ask about appointments. Our receptionists follow each location’s calendar and approved booking rules when handling these requests. We collect the necessary details, record booking or rescheduling requests and share them with the right team.',
   },
   {
     icon: 'icon-buildings-arrow',
-    title: '3. Location and Territory Routing',
+    title: 'Location and Territory Routing',
     body: 'Not every customer needs to speak with the same branch. We check the caller’s location, service area or preferred franchise before directing their request. By following your agreed routing instructions, we help customers reach the right team without unnecessary transfers.',
   },
   {
     icon: 'icon-moon',
-    title: '4. After-Hours and Overflow Calls',
+    title: 'After-Hours and Overflow Calls',
     body: 'Customer calls don’t always come in during regular business hours. We can answer calls when your local teams are busy, unavailable or closed. Our receptionists follow your after-hours and overflow instructions, collect messages and contact approved backup contacts when needed.',
   },
   {
     icon: 'icon-filter-check',
-    title: '5. Lead Capture and Qualification',
+    title: 'Lead Capture and Qualification',
     body: 'A new lead needs the right attention and follow-up. Our receptionists ask approved questions to understand what the customer needs, when they need the service and whether it falls within your service area. We record the answers and pass the information to the appropriate franchise team.',
   },
   {
     icon: 'icon-doc-reply',
-    title: '6. Existing Customer Messages',
+    title: 'Existing Customer Messages',
     body: 'Your existing customers may call with questions about bookings, ongoing jobs or their accounts. Our receptionists listen, collect the relevant details and record each message clearly. We then send it to the team responsible for handling the request.',
   },
   {
     icon: 'icon-bell',
-    title: '7. Complaints and Escalations',
+    title: 'Complaints and Escalations',
     body: 'When a customer has a problem, they need to know someone is listening. Our receptionists record the concern, collect the necessary details and follow your approved escalation process. Depending on the situation, we direct the call or message to the local manager, head office or designated backup contact.',
   },
   {
     icon: 'icon-briefcase',
-    title: '8. Franchise Development Enquiries',
+    title: 'Franchise Development Inquiries',
     body: 'Interested franchise partners may contact your business to learn about available opportunities. Our receptionists collect their contact details, record their questions and ask any approved initial screening questions. We then forward the information to your franchise development team for follow-up.',
   },
 ]
@@ -64,7 +64,7 @@ export default function FranchiseServices() {
           </h2>
           <p className="mt-3 text-lg leading-relaxed text-gray-600">
             Give every customer a clear and helpful response, no matter which franchise location they call. Our
-            receptionists handle new enquiries, appointment requests, customer messages and more, following your
+            receptionists handle new inquiries, appointment requests, customer messages and more, following your
             approved call-handling instructions.
           </p>
 

@@ -9,7 +9,7 @@ const POINTS = [
   {
     icon: 'icon-building',
     title: 'Collect the Right Property Details',
-    body: 'Find out which building or unit the caller is asking about and record the information your team needs, from maintenance problems to rental enquiries and viewing requests.',
+    body: 'Find out which building or unit the caller is asking about and record the information your team needs, from maintenance problems to rental inquiries and viewing requests.',
   },
   {
     icon: 'icon-doc-check',
@@ -25,7 +25,7 @@ const POINTS = [
 
 const FOOTER_ITEMS = [
   { icon: 'icon-mail', label: 'Tenant and property owner messages' },
-  { icon: 'icon-calendar', label: 'Rental and leasing enquiries' },
+  { icon: 'icon-calendar', label: 'Rental and leasing inquiries' },
   { icon: 'icon-home', label: 'Property-specific call handling' },
 ]
 
@@ -38,7 +38,7 @@ export default function PropertyReceptionist() {
           <figure className="relative flex flex-col overflow-hidden rounded-xl">
             <span className="relative block min-h-[20rem] flex-grow">
               <img
-                src="/images/zero-bot-frustration-live-answering-service.webp"
+                src="/images/call.jpeg"
                 alt="A virtual receptionist wearing a headset answering a call for a property business"
                 width={1200}
                 height={1200}
@@ -46,27 +46,10 @@ export default function PropertyReceptionist() {
                 decoding="async"
                 className="absolute inset-0 h-full w-full object-cover"
               />
-              <span className="absolute left-4 top-4 rounded-full bg-[#c9dfb0] px-4 py-2 text-[0.62rem] font-bold uppercase tracking-[0.14em] text-[#1a2e35] shadow-sm">
-                Your business name. Your approved greeting.
-              </span>
+             
             </span>
 
-            <figcaption className="bg-[#1d4b37] px-6 py-6">
-              <span className="block rounded-lg bg-white px-5 py-4">
-                <span className="block text-[0.62rem] font-bold uppercase tracking-[0.16em] text-[#5f7a3a]">
-                  Example call
-                </span>
-                <span className="mt-2 block text-base leading-relaxed text-gray-700">
-                  <span className="font-bold text-[#1a2e35]">Tenant:</span> &ldquo;I need to report a repair at Oak
-                  Court.&rdquo;
-                </span>
-                <span className="mt-2 block text-base leading-relaxed text-gray-700">
-                  <span className="font-bold text-[#1a2e35]">Receptionist:</span> &ldquo;Of course. Which unit are you
-                  calling about, and what seems to be the problem?&rdquo;
-                </span>
-                <span className="mt-2 block text-sm italic text-gray-600">Illustrative conversation</span>
-              </span>
-            </figcaption>
+            
           </figure>
 
           <div>

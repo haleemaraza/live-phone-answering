@@ -14,7 +14,7 @@ const REASONS = [
   {
     icon: 'icon-mail',
     title: 'Messages Sent to the Right Person',
-    body: 'Not every enquiry belongs with the same employee. We agree on message recipients during setup so sales enquiries, customer requests and internal messages can reach the appropriate person or department.',
+    body: 'Not every inquiry belongs with the same employee. We agree on message recipients during setup so sales inquiries, customer requests and internal messages can reach the appropriate person or department.',
   },
   {
     icon: 'icon-clipboard-check',

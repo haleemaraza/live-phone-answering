@@ -9,17 +9,17 @@ const SERVICES = [
   {
     icon: 'icon-intake-list',
     title: 'Custom Qualification Questions',
-    body: 'Not every enquiry is the right fit, and that is okay. We ask the questions you have approved to understand what the caller needs, where they are located, and when they are looking to get started.',
+    body: 'Not every inquiry is the right fit, and that is okay. We ask the questions you have approved to understand what the caller needs, where they are located, and when they are looking to get started.',
   },
   {
     icon: 'icon-call-screen',
-    title: 'Sales Enquiry Screening',
-    body: 'We help your team separate new sales opportunities from existing customer calls and general enquiries. Each caller is guided to the right next step, so your sales team can spend more time talking to potential customers.',
+    title: 'Sales Inquiry Screening',
+    body: 'We help your team separate new sales opportunities from existing customer calls and general inquiries. Each caller is guided to the right next step, so your sales team can spend more time talking to potential customers.',
   },
   {
     icon: 'icon-share',
     title: 'Priority Lead Routing',
-    body: 'When someone is ready to move forward, we help make sure their enquiry reaches the right person. If your team is not available, we take their details and follow your instructions for a callback.',
+    body: 'When someone is ready to move forward, we help make sure their inquiry reaches the right person. If your team is not available, we take their details and follow your instructions for a callback.',
   },
   {
     icon: 'icon-report',
@@ -55,7 +55,7 @@ export default function LeadCaptureServices() {
           </h2>
           <p className="mt-3 text-lg leading-relaxed text-gray-600">
             Give every potential customer a helpful first response. From collecting their details to identifying
-            promising leads, we make sure each enquiry gets the attention and follow-up it needs.
+            promising leads, we make sure each inquiry gets the attention and follow-up it needs.
           </p>
         </div>
 
@@ -106,7 +106,7 @@ export default function LeadCaptureServices() {
         {/* What a given plan covers is agreed at setup, so the cards describe
             tasks rather than promise all of them. */}
         <p className="mt-5 text-center text-sm text-gray-600">
-          We&rsquo;ll agree on the questions to ask, how to prioritize enquiries, and where your team&rsquo;s lead
+          We&rsquo;ll agree on the questions to ask, how to prioritize inquiries, and where your team&rsquo;s lead
           details should be sent during setup.
         </p>
       </div>

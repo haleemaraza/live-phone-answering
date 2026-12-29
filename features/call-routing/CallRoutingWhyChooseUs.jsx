@@ -11,7 +11,7 @@ const REASONS = [
   {
     icon: 'icon-org-chart',
     title: 'Calls Reach the Right People',
-    body: 'We screen incoming calls, understand why someone is calling, and follow your contact list to direct enquiries to the appropriate team member or department. This helps reduce unnecessary transfers and makes it easier for callers to get the assistance they need.',
+    body: 'We screen incoming calls, understand why someone is calling, and follow your contact list to direct inquiries to the appropriate team member or department. This helps reduce unnecessary transfers and makes it easier for callers to get the assistance they need.',
   },
   {
     icon: 'icon-check-circle',
@@ -20,8 +20,8 @@ const REASONS = [
   },
   {
     icon: 'icon-report',
-    title: 'Fewer Missed Calls and Lost Enquiries',
-    body: "When a contact is unavailable, we follow your backup instructions and capture the caller's details. Your team receives the information needed to return calls and follow up on enquiries.",
+    title: 'Fewer Missed Calls and Lost Inquiries',
+    body: "When a contact is unavailable, we follow your backup instructions and capture the caller's details. Your team receives the information needed to return calls and follow up on inquiries.",
   },
   {
     icon: 'icon-sliders',
@@ -31,7 +31,7 @@ const REASONS = [
   {
     icon: 'icon-shield-check',
     title: 'A Consistent Experience for Every Caller',
-    body: 'Whether someone is calling for the first time or following up on an earlier enquiry, our receptionists use your approved greetings and call-handling guidelines. This gives callers a familiar, professional experience whenever they contact your business.',
+    body: 'Whether someone is calling for the first time or following up on an earlier inquiry, our receptionists use your approved greetings and call-handling guidelines. This gives callers a familiar, professional experience whenever they contact your business.',
   },
 ]
 

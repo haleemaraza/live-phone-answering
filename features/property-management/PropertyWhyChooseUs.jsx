@@ -4,7 +4,7 @@ const REASONS = [
   {
     icon: 'icon-sliders',
     title: 'A Call Plan Designed Around Your Properties',
-    body: 'Set up individual greetings, questions and contact details for each property. Make sure rental enquiries, tenant calls and owner messages reach the right people.',
+    body: 'Set up individual greetings, questions and contact details for each property. Make sure rental inquiries, tenant calls and owner messages reach the right people.',
   },
   {
     icon: 'icon-list-check',
@@ -78,7 +78,7 @@ export default function PropertyWhyChooseUs() {
               Your properties. Your way of working. A more organized way to handle calls.
             </span>
             <span className="mt-1 block text-lg text-white/70">
-              Let&rsquo;s create a call plan that works for your tenants, owners and rental enquiries.
+              Let&rsquo;s create a call plan that works for your tenants, owners and rental inquiries.
             </span>
           </p>
 

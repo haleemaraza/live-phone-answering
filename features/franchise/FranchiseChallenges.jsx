@@ -4,7 +4,7 @@ const CHALLENGES = [
   {
     icon: 'icon-buildings-arrow',
     title: 'A Caller Dials the Wrong Local Branch',
-    body: 'When someone calls the wrong branch by mistake, we don’t just bounce them around. We check the customer’s service address against your territory list, grab the right details and point the enquiry to the branch that actually covers that spot.',
+    body: 'When someone calls the wrong branch by mistake, we don’t just bounce them around. We check the customer’s service address against your territory list, grab the right details and point the inquiry to the branch that actually covers that spot.',
   },
   {
     icon: 'icon-moon',

@@ -6,32 +6,32 @@
 const DETAILS = [
   {
     icon: 'icon-id-card',
-    title: '1. Customer Contact Information',
+    title: 'Customer Contact Information',
     body: 'We collect the customer’s name, phone number, email address and any required account details. This gives your team a way to contact the customer if something needs clarification or further confirmation.',
   },
   {
     icon: 'icon-doc-check',
-    title: '2. Product Names and Item Numbers',
+    title: 'Product Names and Item Numbers',
     body: 'We record the exact product name, SKU or item number wherever available. This helps your team identify the correct product and reduces confusion when your catalogue includes similar items or different versions.',
   },
   {
     icon: 'icon-layers',
-    title: '3. Product Options and Quantities',
+    title: 'Product Options and Quantities',
     body: 'Customers may want specific sizes, colours, styles or pack quantities. We capture each selection carefully and repeat important details when needed so your team receives a clearer picture of the requested order.',
   },
   {
     icon: 'icon-home',
-    title: '4. Delivery or Collection Details',
+    title: 'Delivery or Collection Details',
     body: 'We record the customer’s preferred delivery or collection option, along with the relevant address and special instructions. Your team can review these details before confirming availability, delivery costs and fulfilment arrangements.',
   },
   {
     icon: 'icon-dollar',
-    title: '5. Payment Preferences',
+    title: 'Payment Preferences',
     body: 'If your business offers different payment methods, we can record the customer’s preferred option. Any payment collection or processing must follow your approved payment procedure and supported system setup.',
   },
   {
     icon: 'icon-pencil-circle',
-    title: '6. Special Instructions and Requests',
+    title: 'Special Instructions and Requests',
     body: 'Some customers have additional requirements, such as delivery notes, gift messages or product substitutions. We record these requests and pass anything requiring approval to the appropriate person.',
   },
 ]

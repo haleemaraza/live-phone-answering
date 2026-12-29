@@ -22,10 +22,6 @@ export const metadata = {
   description:
     'A real estate property management answering virtual receptionist helps you stay available even when your office is closed. 24/7 support for your back office.',
   alternates: { canonical: '/real-estate' },
-  // Kept out of search for now: noindex tells Google not to list the page,
-  // while follow still lets it reach the linked pages. Remove this line (and
-  // restore the route in app/sitemap.js) when the page should go public.
-  robots: { index: false, follow: true },
   openGraph: {
     type: 'website',
     siteName: 'LivePhoneAnswering',
@@ -62,7 +58,7 @@ const pageSchema = [
     name: 'Real Estate Property Management Answering Service',
     serviceType: 'Property management call answering and message handling',
     description:
-      'Live receptionists answer calls for property managers and letting teams, capturing rental enquiries, tenant maintenance details and owner messages, then routing calls or delivering summaries using the instructions the business has agreed.',
+      'Live receptionists answer calls for property managers and letting teams, capturing rental inquiries, tenant maintenance details and owner messages, then routing calls or delivering summaries using the instructions the business has agreed.',
     url: `${BASE_URL}/real-estate`,
     areaServed: { '@type': 'Country', name: 'United States' },
     provider: {
@@ -100,9 +96,9 @@ export default function PropertyManagementPage() {
         intro="Our virtual receptionists help manage incoming calls, collect rental leads, schedule appointments and keep important messages organized."
         descriptions={{
           'Starter Virtual Receptionist':
-            'For smaller property portfolios that need someone to answer calls, take tenant messages and handle basic enquiries.',
+            'For smaller property portfolios that need someone to answer calls, take tenant messages and handle basic inquiries.',
           'Growth Virtual Receptionist':
-            'For growing property management teams that need help with incoming calls, rental enquiries and property viewing requests.',
+            'For growing property management teams that need help with incoming calls, rental inquiries and property viewing requests.',
           'Business Virtual Receptionist':
             'For larger property portfolios and businesses handling calls across multiple buildings, with more detailed routing and escalation needs.',
         }}

@@ -1,21 +1,6 @@
 import Link from 'next/link'
 
-// Section 6: the brief on the left, the approved answer areas on the right.
-const BRIEF = [
-  {
-    title: 'Approved by Your Hotel',
-    body: 'Confirm the property facts and answers your callers should receive.',
-  },
-  {
-    title: 'Updated as Things Change',
-    body: 'Share changes to opening times, facilities, policies and contacts.',
-  },
-  {
-    title: 'Referred When Needed',
-    body: 'Pass unanswered questions and individual requests to your hotel team.',
-  },
-]
-
+// Section 6: the property photo on the left, the approved answer areas on the right.
 const TOPICS = [
   {
     icon: 'icon-calendar-clock',
@@ -49,7 +34,7 @@ const TOPICS = [
   },
   {
     icon: 'icon-user-plus',
-    title: 'Accessibility Enquiries',
+    title: 'Accessibility Inquiries',
     body: 'Share approved facility details and refer individual requirements to your hotel team.',
   },
   {
@@ -81,26 +66,19 @@ export default function HotelPropertyDetails() {
         </div>
 
         <div className="mt-8 grid grid-cols-1 items-stretch gap-5 lg:grid-cols-[minmax(0,0.85fr)_minmax(0,1.7fr)] lg:gap-7">
-          <div className="rounded-xl bg-[#1d4b37] p-7">
-            <span className="icon-mask icon-building [--icon-size:2.3rem] block text-[#a8c47d]" aria-hidden="true"></span>
-            <p className="mt-6 text-[1.5rem] font-extrabold leading-tight text-white">
-              A Clear Brief{' '}
-              <br />
-              for Your Property
-            </p>
-            <p className="mt-3 text-base leading-relaxed text-white/70">
-              Agree the facts, keep changes current and give new questions a clear route.
-            </p>
-
-            <ul className="mt-6 list-none divide-y divide-white/15 border-t border-white/15">
-              {BRIEF.map((item) => (
-                <li key={item.title} className="py-4">
-                  <h3 className="text-[1rem] font-bold text-[#a8c47d]">{item.title}</h3>
-                  <p className="mt-1 text-base leading-relaxed text-white/70">{item.body}</p>
-                </li>
-              ))}
-            </ul>
-          </div>
+          {/* Shown whole rather than cropped: the labels on the illustration
+              name the same areas as the list beside it. */}
+          <figure>
+            <img
+              src="/images/sk.png"
+              alt="A cutaway of a hotel labelling the areas receptionists answer on: rooms, facilities, breakfast, pets, check-in, hotel team, parking and accessibility"
+              width={1024}
+              height={1536}
+              loading="lazy"
+              decoding="async"
+              className="h-auto w-full rounded-xl"
+            />
+          </figure>
 
           <ul className="grid list-none grid-cols-1 gap-x-7 gap-y-5 sm:grid-cols-2">
             {TOPICS.map((topic) => (

@@ -4,8 +4,8 @@ import Link from 'next/link'
 const SERVICES = [
   {
     icon: 'icon-user-plus',
-    title: 'New Customer Enquiries',
-    body: 'First impressions matter when someone contacts your business for the first time. We collect their name, contact details and the service they are interested in so your sales team can review the enquiry and follow up.',
+    title: 'New Customer Inquiries',
+    body: 'First impressions matter when someone contacts your business for the first time. We collect their name, contact details and the service they are interested in so your sales team can review the inquiry and follow up.',
   },
   {
     icon: 'icon-user',
@@ -29,8 +29,8 @@ const SERVICES = [
   },
   {
     icon: 'icon-report',
-    title: 'Billing and Account Enquiries',
-    body: 'Billing questions and account requests need to reach the right person. We record the caller\u2019s details and the reason for their enquiry, then forward the message to your designated billing or support contact.',
+    title: 'Billing and Account Inquiries',
+    body: 'Billing questions and account requests need to reach the right person. We record the caller\u2019s details and the reason for their inquiry, then forward the message to your designated billing or support contact.',
   },
   {
     icon: 'icon-phone-forward',

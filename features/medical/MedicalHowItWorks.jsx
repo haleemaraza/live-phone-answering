@@ -19,7 +19,7 @@ const STEPS = [
     number: '03',
     icon: 'icon-list-check',
     title: 'Follow Your Approved Call Plan',
-    body: 'We follow your instructions for different call types, from appointment requests to after-hours enquiries. Each call is directed according to your agreed process, without receptionists making clinical decisions.',
+    body: 'We follow your instructions for different call types, from appointment requests to after-hours inquiries. Each call is directed according to your agreed process, without receptionists making clinical decisions.',
     tag: 'Your booking and routing rules',
   },
   {

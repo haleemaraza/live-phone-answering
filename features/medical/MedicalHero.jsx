@@ -20,14 +20,14 @@ const CRUMBS = [
 ]
 
 const CHECKS = [
-  'Answer new and existing patient enquiries',
+  'Answer new and existing patient inquiries',
   'Capture appointment requests and important messages',
   'Route urgent calls according to your approved instructions',
 ]
 
 // A worked example of the summary a practice receives, labelled as one.
 const SUMMARY_ROWS = [
-  { label: 'Practice', value: 'Example Medical Centre' },
+  { label: 'Practice', value: 'Example Medical Center' },
   { label: 'Request', value: 'New patient appointment' },
   { label: 'Next step', value: 'Reception team to follow up' },
 ]
@@ -154,7 +154,7 @@ export default function MedicalHero() {
           <figure className="relative flex h-full flex-col overflow-hidden rounded-xl">
             <span className="relative block min-h-[22rem] flex-grow">
               <img
-                src="/images/office-receptionists.webp"
+                src="/images/medical.jpeg"
                 alt="A live receptionist taking a patient call for a medical practice"
                 width={1200}
                 height={1200}
@@ -165,25 +165,7 @@ export default function MedicalHero() {
               />
             </span>
 
-            <figcaption className="bg-[#1d4b37] px-6 py-5">
-              <span className="block rounded-lg bg-white px-5 py-4">
-                <span className="block text-[0.62rem] font-bold uppercase tracking-[0.16em] text-[#5f7a3a]">
-                  Illustrative call summary
-                </span>
-                <span className="mt-1 block text-[1.15rem] font-extrabold text-[#1a2e35]">Appointment request</span>
-                <span className="mt-3 grid grid-cols-[minmax(0,5.5rem)_minmax(0,1fr)] gap-x-4 gap-y-2 border-t border-gray-200 pt-3">
-                  {SUMMARY_ROWS.map((row) => (
-                    <span key={row.label} className="contents">
-                      <span className="text-base font-bold text-[#1a2e35]">{row.label}</span>
-                      <span className="text-base text-gray-600">{row.value}</span>
-                    </span>
-                  ))}
-                </span>
-                <span className="mt-3 inline-block rounded bg-[#eef2e6] px-3 py-1.5 text-sm font-semibold text-[#4f6630]">
-                  Request captured &middot; Not yet booked
-                </span>
-              </span>
-            </figcaption>
+           
           </figure>
         </div>
       </div>

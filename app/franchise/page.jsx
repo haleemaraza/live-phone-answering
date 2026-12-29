@@ -25,10 +25,6 @@ export const metadata = {
   description:
     'Route every franchise call to the right location using your approved brand greeting, local rules, and backup workflows. Plan your call setup today. Call now!',
   alternates: { canonical: '/franchise' },
-  // Kept out of search for now: noindex tells Google not to list the page,
-  // while follow still lets it reach the linked pages. Remove this line (and
-  // restore the route in app/sitemap.js) when the page should go public.
-  robots: { index: false, follow: true },
   openGraph: {
     type: 'website',
     siteName: 'LivePhoneAnswering',
@@ -65,7 +61,7 @@ const pageSchema = [
     name: 'Franchise Answering Service',
     serviceType: 'Franchise call answering, territory routing and multi-location message handling',
     description:
-      'Live receptionists answer calls for franchise networks using the brand-approved greeting, capture customer enquiries and appointment requests, then route each request to the responsible franchise location or capture a message using the instructions the brand has agreed.',
+      'Live receptionists answer calls for franchise networks using the brand-approved greeting, capture customer inquiries and appointment requests, then route each request to the responsible franchise location or capture a message using the instructions the brand has agreed.',
     url: `${BASE_URL}/franchise`,
     areaServed: { '@type': 'Country', name: 'United States' },
     provider: {
@@ -102,12 +98,12 @@ export default function FranchiseAnsweringServicePage() {
       <PlanPricing
         headingId="franchise-pricing-heading"
         heading="Franchise Answering Service Plans That Grow With Your Business"
-        intro="Whether you manage one franchise location or oversee several, every customer call matters. Our franchise answering service helps you manage incoming enquiries, capture new leads and connect callers with the right location."
+        intro="Whether you manage one franchise location or oversee several, every customer call matters. Our franchise answering service helps you manage incoming inquiries, capture new leads and connect callers with the right location."
         descriptions={{
           'Starter Virtual Receptionist':
             'For individual franchise owners who need reliable phone support and professional customer service.',
           'Growth Virtual Receptionist':
-            'For growing franchise locations that receive regular customer enquiries and need help managing daily calls.',
+            'For growing franchise locations that receive regular customer inquiries and need help managing daily calls.',
           'Business Virtual Receptionist':
             'For established franchise businesses and multi-location operators that need more organised call handling across their operations.',
         }}

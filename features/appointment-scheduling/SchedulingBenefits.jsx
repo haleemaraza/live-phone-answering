@@ -56,7 +56,7 @@ export default function SchedulingBenefits() {
           <figure className="overflow-hidden rounded-2xl">
             <img
               src="/images/ac.png"
-              alt="A receptionist in a green blazer smiling as she takes notes for a visitor at a front desk, above the line: Be present for the people you serve. Let your receptionists handle the first enquiry."
+              alt="A receptionist in a green blazer smiling as she takes notes for a visitor at a front desk, above the line: Be present for the people you serve. Let your receptionists handle the first inquiry."
               width={1100}
               height={892}
               loading="lazy"

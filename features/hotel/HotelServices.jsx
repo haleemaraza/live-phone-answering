@@ -4,7 +4,7 @@ import Link from 'next/link'
 const SERVICES = [
   {
     icon: 'icon-calendar-check',
-    title: 'Reservation Enquiries',
+    title: 'Reservation Inquiries',
     body: 'Capture stay dates, guest numbers, room preferences and contact details for your reservations team.',
   },
   {
@@ -29,8 +29,8 @@ const SERVICES = [
   },
   {
     icon: 'icon-users',
-    title: 'Group & Corporate Enquiries',
-    body: 'Capture room-block, event and business-stay requirements for the team handling group enquiries.',
+    title: 'Group & Corporate Inquiries',
+    body: 'Capture room-block, event and business-stay requirements for the team handling group inquiries.',
   },
   {
     icon: 'icon-chats',
@@ -63,7 +63,7 @@ export default function HotelServices() {
             We Can Handle
           </h2>
           <p className="mt-3 text-lg leading-relaxed text-gray-600">
-            Give each hotel enquiry a clear route to approved information, a reservation request or the right member of
+            Give each hotel inquiry a clear route to approved information, a reservation request or the right member of
             your team.
           </p>
 

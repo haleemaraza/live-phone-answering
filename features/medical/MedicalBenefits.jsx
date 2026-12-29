@@ -3,8 +3,8 @@ import Link from 'next/link'
 const BENEFITS = [
   {
     icon: 'icon-user-plus',
-    title: 'Capture More New Patient Enquiries',
-    body: 'We answer incoming calls and collect patient interests, preferred locations and callback details. Your team gets the information needed to review enquiries and follow up with potential patients.',
+    title: 'Capture More New Patient Inquiries',
+    body: 'We answer incoming calls and collect patient interests, preferred locations and callback details. Your team gets the information needed to review inquiries and follow up with potential patients.',
   },
   {
     icon: 'icon-calendar-check',
@@ -55,7 +55,7 @@ export default function MedicalBenefits() {
           <figure className="flex flex-col overflow-hidden rounded-xl sm:col-span-2 lg:col-span-1 lg:row-span-2">
             <span className="relative block min-h-[14rem] flex-grow">
               <img
-                src="/images/real-human-empathy-live-phone-answering-service.webp"
+                src="/images/aaa.jpeg"
                 alt="A practice manager working at a laptop without being interrupted by the phone"
                 width={1200}
                 height={1200}
@@ -64,26 +64,7 @@ export default function MedicalBenefits() {
                 className="absolute inset-0 h-full w-full object-cover"
               />
             </span>
-            <figcaption className="bg-[#1d4b37] px-6 py-6">
-              <span className="block text-[1.35rem] font-extrabold leading-tight text-white">
-                More room to focus on the{' '}
-                <br />
-                people already in your practice
-              </span>
-              <span className="mt-2 block text-base leading-relaxed text-white/70">
-                Our receptionists handle agreed incoming calls, collect patient information and pass messages to the
-                right team member.
-              </span>
-              <span className="mt-5 flex items-center gap-4 border-t border-white/15 pt-4">
-                <span
-                  className="icon-mask icon-clock [--icon-size:1.6rem] flex-shrink-0 border-r border-white/20 pr-4 text-[#a8c47d]"
-                  aria-hidden="true"
-                ></span>
-                <span className="text-[0.62rem] font-bold uppercase tracking-[0.16em] text-[#a8c47d]">
-                  Reliable support for your team
-                </span>
-              </span>
-            </figcaption>
+           
           </figure>
 
           {BENEFITS.map((benefit) => (

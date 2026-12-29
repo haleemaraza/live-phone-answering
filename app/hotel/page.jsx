@@ -20,12 +20,8 @@ const BASE_URL = 'https://livephoneanswering.com'
 export const metadata = {
   title: 'Hotel Answering Service for Reservations & Guest Calls | Live Phone Answering',
   description:
-    'Hotel answering service for reservation enquiries and guest calls. Live receptionists answer in your property name, share approved hotel information and pass guest requests to your team.',
+    'Hotel answering service for reservation inquiries and guest calls. Live receptionists answer in your property name, share approved hotel information and pass guest requests to your team.',
   alternates: { canonical: '/hotel' },
-  // Kept out of search for now: noindex tells Google not to list the page,
-  // while follow still lets it reach the linked pages. Remove this line (and
-  // restore the route in app/sitemap.js) when the page should go public.
-  robots: { index: false, follow: true },
   openGraph: {
     type: 'website',
     siteName: 'LivePhoneAnswering',
@@ -33,7 +29,7 @@ export const metadata = {
     url: '/hotel',
     title: 'Hotel Answering Service for Reservations and Guest Calls',
     description:
-      'A welcoming answer when your front desk needs cover — reservation enquiries, approved property answers and guest messages handled on your instructions.',
+      'A welcoming answer when your front desk needs cover — reservation inquiries, approved property answers and guest messages handled on your instructions.',
     images: [
       {
         url: '/images/Phone Answering Services.webp',
@@ -47,7 +43,7 @@ export const metadata = {
     card: 'summary_large_image',
     title: 'Hotel Answering Service for Reservations and Guest Calls',
     description:
-      'A welcoming answer when your front desk needs cover — reservation enquiries, approved property answers and guest messages handled on your instructions.',
+      'A welcoming answer when your front desk needs cover — reservation inquiries, approved property answers and guest messages handled on your instructions.',
     images: ['/images/Phone Answering Services.webp'],
   },
 }
@@ -60,9 +56,9 @@ const pageSchema = [
     '@context': 'https://schema.org',
     '@type': 'Service',
     name: 'Hotel Answering Service',
-    serviceType: 'Hotel reservation enquiry handling and guest call answering',
+    serviceType: 'Hotel reservation inquiry handling and guest call answering',
     description:
-      "Live receptionists answer calls for hotels using the property's approved greeting, capture reservation enquiries and booking change requests, answer approved property questions, and pass guest messages to the designated hotel contact under the instructions the property has agreed.",
+      "Live receptionists answer calls for hotels using the property's approved greeting, capture reservation inquiries and booking change requests, answer approved property questions, and pass guest messages to the designated hotel contact under the instructions the property has agreed.",
     url: `${BASE_URL}/hotel`,
     areaServed: { '@type': 'Country', name: 'United States' },
     provider: {
@@ -103,7 +99,7 @@ export default function HotelAnsweringServicePage() {
           'Starter Virtual Receptionist':
             'For smaller properties that need live call answering, guest message taking and basic call screening.',
           'Growth Virtual Receptionist':
-            'For properties that need reservation enquiry capture, approved property answers and guest requests.',
+            'For properties that need reservation inquiry capture, approved property answers and guest requests.',
           'Business Virtual Receptionist':
             'For higher call volumes, multiple properties and more detailed duty routing and escalation requirements.',
         }}

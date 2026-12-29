@@ -25,7 +25,7 @@ const BASE_URL = 'https://livephoneanswering.com'
 export const metadata = {
   title: 'Call Routing & Transfer Answering Service | Live Phone Answering',
   description:
-    'Call routing and transfer answering for US businesses. Live receptionists screen enquiries, follow your routing rules to reach the right person, and take a clear message when nobody is available.',
+    'Call routing and transfer answering for US businesses. Live receptionists screen inquiries, follow your routing rules to reach the right person, and take a clear message when nobody is available.',
   alternates: { canonical: '/call-routing' },
   openGraph: {
     type: 'website',
@@ -61,7 +61,7 @@ const serviceSchema = {
   name: 'Call Routing & Transfer Answering Service',
   serviceType: 'Call screening, routing and transfer',
   description:
-    'Live receptionists answer business calls, screen the enquiry, and follow the routing instructions a business has agreed to connect callers with the right staff member or department, taking a message when nobody is available.',
+    'Live receptionists answer business calls, screen the inquiry, and follow the routing instructions a business has agreed to connect callers with the right staff member or department, taking a message when nobody is available.',
   url: `${BASE_URL}/call-routing`,
   areaServed: { '@type': 'Country', name: 'United States' },
   provider: {

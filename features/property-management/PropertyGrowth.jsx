@@ -7,12 +7,12 @@ const GROWTH = [
   {
     icon: 'icon-phone-ring',
     title: '1. Never Miss Important Business Calls',
-    body: 'When you’re busy with customers, meetings or daily work, answering every call isn’t always possible. Our live receptionists make sure incoming calls are answered promptly, so you don’t lose valuable leads or potential customers. We can capture caller details, understand their needs and help arrange the next step, giving you more opportunities to turn enquiries into paying customers.',
+    body: 'When you’re busy with customers, meetings or daily work, answering every call isn’t always possible. Our live receptionists make sure incoming calls are answered promptly, so you don’t lose valuable leads or potential customers. We can capture caller details, understand their needs and help arrange the next step, giving you more opportunities to turn inquiries into paying customers.',
   },
   {
     icon: 'icon-calendar',
     title: '2. Turn More Inquiries Into Appointments',
-    body: 'A missed call could mean a missed appointment or a lost customer. Our receptionists handle incoming enquiries, collect important information and help callers schedule appointments. This makes it easier for potential customers to take action when they’re ready. You can focus on serving existing clients while we help bring new business opportunities directly to your calendar.',
+    body: 'A missed call could mean a missed appointment or a lost customer. Our receptionists handle incoming inquiries, collect important information and help callers schedule appointments. This makes it easier for potential customers to take action when they’re ready. You can focus on serving existing clients while we help bring new business opportunities directly to your calendar.',
   },
   {
     icon: 'icon-smile',
@@ -27,7 +27,7 @@ const GROWTH = [
   {
     icon: 'icon-clock',
     title: '5. Stay Available Beyond Regular Business Hours',
-    body: 'Customers don’t always call during your working hours. Some may need assistance in the evening, on weekends or during holidays. Our answering service helps your business stay accessible when your office is closed. With live call handling and timely message delivery, you can respond to important enquiries and urgent requests without having to stay beside your phone.',
+    body: 'Customers don’t always call during your working hours. Some may need assistance in the evening, on weekends or during holidays. Our answering service helps your business stay accessible when your office is closed. With live call handling and timely message delivery, you can respond to important inquiries and urgent requests without having to stay beside your phone.',
   },
   {
     icon: 'icon-report',

@@ -137,7 +137,7 @@ export default function MessageTakingHero() {
           <figure className="flex h-full flex-col overflow-hidden rounded-xl">
             <span className="relative block min-h-[22rem] flex-grow">
               <img
-                src="/images/zero-bot-frustration-live-answering-service.webp"
+                src="/images/bb.jpeg"
                 alt="A live receptionist wearing a headset taking a message for a business"
                 width={1200}
                 height={1200}

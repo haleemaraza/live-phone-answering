@@ -23,10 +23,6 @@ export const metadata = {
   description:
     'Make ordering easy with our professional order taking service. We capture customer details, product choices and orders while your team focuses on business.',
   alternates: { canonical: '/order-taking' },
-  // Kept out of search for now: noindex tells Google not to list the page,
-  // while follow still lets it reach the linked pages. Remove this line (and
-  // restore the route in app/sitemap.js) when the page should go public.
-  robots: { index: false, follow: true },
   openGraph: {
     type: 'website',
     siteName: 'LivePhoneAnswering',
@@ -61,7 +57,7 @@ const pageSchema = [
     '@context': 'https://schema.org',
     '@type': 'Service',
     name: 'Order Taking Answering Service',
-    serviceType: 'Phone order taking and order enquiry handling',
+    serviceType: 'Phone order taking and order inquiry handling',
     description:
       'Live receptionists answer order calls in a business’s name, capture product choices, variants, quantities and delivery preferences against the approved catalogue, record the order status and follow the agreed route for acceptance, payment and exceptions.',
     url: `${BASE_URL}/order-taking`,
@@ -101,14 +97,14 @@ export default function OrderTakingPage() {
       <PlanPricing
         headingId="order-taking-pricing-heading"
         heading="Choose an Order Taking Plan That Fits Your Business"
-        intro="Whether you receive a few phone orders each day or handle regular customer enquiries, we have plans to suit different business needs. Choose a monthly minute allowance based on your expected call volume and the level of receptionist support you need."
+        intro="Whether you receive a few phone orders each day or handle regular customer inquiries, we have plans to suit different business needs. Choose a monthly minute allowance based on your expected call volume and the level of receptionist support you need."
         descriptions={{
           'Starter Virtual Receptionist':
             'A practical choice for small businesses that need help answering calls, recording order requests and handling basic product questions. Get professional phone support without hiring an additional receptionist.',
           'Growth Virtual Receptionist':
-            'Ideal for growing businesses that receive more customer calls and need additional support. This plan offers custom call instructions, lead qualification, appointment scheduling and better coordination of customer enquiries.',
+            'Ideal for growing businesses that receive more customer calls and need additional support. This plan offers custom call instructions, lead qualification, appointment scheduling and better coordination of customer inquiries.',
           'Business Virtual Receptionist':
-            'Designed for businesses with higher call volumes, wholesale enquiries and more detailed order handling needs. Get additional support for managing customer calls, capturing order information and coordinating requests across your team.',
+            'Designed for businesses with higher call volumes, wholesale inquiries and more detailed order handling needs. Get additional support for managing customer calls, capturing order information and coordinating requests across your team.',
         }}
         customTitle="Need More Than 1,000 Minutes or a Custom Order Setup?"
         customBody="Talk to our team about your requirements and we'll help you explore a suitable arrangement."

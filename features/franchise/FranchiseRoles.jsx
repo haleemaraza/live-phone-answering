@@ -20,7 +20,7 @@ const ROLES = [
     icon: 'icon-building',
     eyebrow: 'Support for your location',
     title: 'For Individual Franchisees',
-    body: 'Handle local customer enquiries, messages and booking requests in line with your brand’s approved procedures.',
+    body: 'Handle local customer inquiries, messages and booking requests in line with your brand’s approved procedures.',
     checks: ['Coverage during peak overflow and set hours', 'On-brand call handling on every interaction'],
   },
 ]

@@ -19,7 +19,7 @@ const CRUMBS = [
   { label: 'Industries', href: '/industries-served' },
 ]
 
-const CHECKS = ['Reservation enquiries', 'Approved property answers', 'Guest messages']
+const CHECKS = ['Reservation inquiries', 'Approved property answers', 'Guest messages']
 
 // Tells Google where this page sits in the site, which is what produces the
 // Home > Industries > Hotels trail in search results.
@@ -93,7 +93,7 @@ export default function HotelHero() {
 
             <p className="mt-4 max-w-lg text-lg leading-relaxed text-gray-600">
               Give prospective and staying guests a helpful response when your team is busy or away from the phone.
-              Handle reservation enquiries, property questions and guest messages using your hotel&rsquo;s instructions.
+              Handle reservation inquiries, property questions and guest messages using your hotel&rsquo;s instructions.
             </p>
 
             <ul className="mt-6 list-none space-y-3">
@@ -132,7 +132,7 @@ export default function HotelHero() {
           <figure className="flex h-full flex-col overflow-hidden rounded-xl">
             <span className="relative block min-h-[22rem] flex-grow">
               <img
-                src="/images/office-receptionists.webp"
+                src="/images/hhhh.png"
                 alt="A receptionist answering a reservation call at a hotel front desk"
                 width={1200}
                 height={1200}

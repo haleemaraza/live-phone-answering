@@ -21,21 +21,6 @@ const CRUMBS = [
 
 const CHECKS = ['Consistent brand greetings', 'Calls routed to the right location', 'Clear messages and follow-ups']
 
-// Placeholder photography: swap for real franchise location shots when they
-// are available — the labels below each image stay the same.
-const LOCATIONS = [
-  {
-    label: 'Franchise location 01',
-    src: '/images/recognition-handshake.webp',
-    alt: 'A franchise team member greeting a customer at a local branch',
-  },
-  {
-    label: 'Franchise location 02',
-    src: '/images/customer-support-operations.webp',
-    alt: 'A franchise team member helping a customer at a second location',
-  },
-]
-
 // Tells Google where this page sits in the site, which is what produces the
 // Home > Industries > Franchise Answering trail in search results.
 const breadcrumbSchema = {
@@ -83,7 +68,7 @@ export default function FranchiseHero() {
           </ol>
         </nav>
 
-        <div className="grid grid-cols-1 items-center gap-10 pt-10 pb-16 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.05fr)] lg:gap-12 lg:pt-14 lg:pb-20">
+        <div className="grid grid-cols-1 items-center gap-10 pt-10 pb-16 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.05fr)] lg:items-stretch lg:gap-12 lg:pt-14 lg:pb-20">
           <div>
             <p className="icon-mask icon-buildings-arrow inline-flex items-center gap-2 bg-white/70 backdrop-blur-sm text-[#295657] rounded-full text-xs sm:text-sm font-bold uppercase tracking-wider px-5 py-2 mb-6 shadow-sm border border-white/50">
               Live call support for franchise networks
@@ -112,7 +97,7 @@ export default function FranchiseHero() {
             <p className="mt-4 max-w-lg text-lg leading-relaxed text-gray-600">
               Keep your customers connected and your local teams focused on running the business. Our receptionists
               answer calls in your brand&rsquo;s name, listen to customer needs, capture important details and direct
-              each enquiry to the right franchise location.
+              each inquiry to the right franchise location.
             </p>
 
             <p className="mt-4 max-w-lg text-lg leading-relaxed text-gray-600">
@@ -149,66 +134,25 @@ export default function FranchiseHero() {
                 See How It Works
               </Link>
             </div>
-
           </div>
 
-          {/* The answering team on the left, two locations stacked beside it,
-              with the connecting line drawn between them. */}
-          <div>
-            <div className="grid grid-cols-1 gap-4 sm:grid-cols-[minmax(0,1.25fr)_minmax(0,1fr)]">
-              <figure className="relative overflow-hidden rounded-xl">
-                <img
-                  src="/images/office-receptionists.webp"
-                  alt="A live receptionist answering calls for a franchise network"
-                  width={1200}
-                  height={1200}
-                  loading="eager"
-                  fetchPriority="high"
-                  decoding="async"
-                  className="h-full min-h-[18rem] w-full object-cover"
-                />
-                <figcaption className="absolute bottom-3 left-3 rounded-lg bg-white/95 px-4 py-2 text-sm font-bold text-[#1a2e35] shadow-sm">
-                  Your answering team
-                </figcaption>
-              </figure>
+          {/* The photo grows to fill whatever height the copy beside it takes,
+              so both columns end level. */}
+          <div className="flex flex-col">
+            <figure className="relative min-h-[18rem] flex-grow overflow-hidden rounded-xl">
+              <img
+                src="/images/jhbhb.png"
+                alt="A live receptionist answering calls for a franchise network"
+                width={1200}
+                height={1200}
+                loading="eager"
+                fetchPriority="high"
+                decoding="async"
+                className="absolute inset-0 h-full w-full object-cover"
+              />
+            </figure>
 
-              <ul className="grid list-none grid-cols-1 gap-4">
-                {LOCATIONS.map((location) => (
-                  <li key={location.label} className="relative">
-                    {/* The link back to the answering team, drawn only where
-                        the two columns sit side by side. */}
-                    <span
-                      aria-hidden="true"
-                      className="pointer-events-none absolute left-0 top-1/2 hidden h-px w-4 -translate-x-4 bg-[#8CA365] sm:block"
-                    ></span>
-                    <span
-                      aria-hidden="true"
-                      className="pointer-events-none absolute left-0 top-1/2 hidden h-2.5 w-2.5 -translate-x-1/2 -translate-y-1/2 rounded-full border-2 border-white bg-[#8CA365] sm:block"
-                    ></span>
-
-                    <figure className="relative overflow-hidden rounded-xl">
-                      <img
-                        src={location.src}
-                        alt={location.alt}
-                        width={800}
-                        height={600}
-                        loading="eager"
-                        fetchPriority="low"
-                        decoding="async"
-                        className="h-full min-h-[8.5rem] w-full object-cover"
-                      />
-                      <figcaption className="absolute bottom-3 left-3 rounded-lg bg-white/95 px-3.5 py-1.5 text-sm font-bold text-[#1a2e35] shadow-sm">
-                        {location.label}
-                      </figcaption>
-                    </figure>
-                  </li>
-                ))}
-              </ul>
-            </div>
-
-            <p className="mt-4 rounded-xl bg-[#1d4b37] px-6 py-4 text-center text-[1.15rem] font-extrabold text-white">
-              Your calls answered. Every location connected.
-            </p>
+          
           </div>
         </div>
       </div>

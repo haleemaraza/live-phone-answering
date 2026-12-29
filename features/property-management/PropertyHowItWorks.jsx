@@ -12,7 +12,7 @@ const STEPS = [
     number: '02',
     icon: 'icon-intake-list',
     title: 'Collect Important Information',
-    body: 'We ask the questions you approve and record the caller’s contact details, property or unit number, and the reason for their call. These details help your team clearly understand each enquiry.',
+    body: 'We ask the questions you approve and record the caller’s contact details, property or unit number, and the reason for their call. These details help your team clearly understand each inquiry.',
     tag: 'Property-specific details',
   },
   {
