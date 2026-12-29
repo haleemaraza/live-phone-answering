@@ -9,7 +9,7 @@ const POINTS = [
   {
     icon: 'icon-intake-list',
     title: 'Attentive Administrative Intake',
-    body: 'We follow your approved questions to collect appointment requests, contact details, service enquiries and messages for specific clinicians. Your team receives clear records for easy follow-up.',
+    body: 'We follow your approved questions to collect appointment requests, contact details, service inquiries and messages for specific clinicians. Your team receives clear records for easy follow-up.',
   },
   {
     icon: 'icon-doc-check',
@@ -24,7 +24,7 @@ const POINTS = [
 ]
 
 const FOOTER_ITEMS = [
-  { icon: 'icon-users', label: 'New patient enquiries' },
+  { icon: 'icon-users', label: 'New patient inquiries' },
   { icon: 'icon-calendar', label: 'Appointment requests' },
   { icon: 'icon-mail', label: 'Practice messages' },
 ]
@@ -38,7 +38,7 @@ export default function MedicalReceptionist() {
           <figure className="relative flex flex-col overflow-hidden rounded-xl">
             <span className="relative block min-h-[20rem] flex-grow">
               <img
-                src="/images/zero-bot-frustration-live-answering-service.webp"
+                src="/images/mg.jpeg"
                 alt="A virtual receptionist wearing a headset answering a call for a healthcare practice"
                 width={1200}
                 height={1200}
@@ -46,28 +46,10 @@ export default function MedicalReceptionist() {
                 decoding="async"
                 className="absolute inset-0 h-full w-full object-cover"
               />
-              <span className="absolute left-4 top-4 rounded-full bg-[#c9dfb0] px-4 py-2 text-[0.62rem] font-bold uppercase tracking-[0.14em] text-[#1a2e35] shadow-sm">
-                Your clinic&rsquo;s name. Your approved greeting.
-              </span>
+             
             </span>
 
-            <figcaption className="bg-[#1d4b37] px-6 py-6">
-              <span className="block rounded-lg bg-white px-5 py-4">
-                <span className="block text-[0.62rem] font-bold uppercase tracking-[0.16em] text-[#5f7a3a]">
-                  Illustrative example appointment enquiry
-                </span>
-                <span className="mt-2 block text-base leading-relaxed text-gray-700">
-                  <span className="font-bold text-[#1a2e35]">Caller:</span> &ldquo;I&rsquo;d like to move my
-                  appointment from Wednesday to Saturday, will it be okay?&rdquo;
-                </span>
-                <span className="mt-2 block text-base leading-relaxed text-gray-700">
-                  <span className="font-bold text-[#1a2e35]">Receptionist:</span> &ldquo;Of course. I&rsquo;ll check
-                  the practice&rsquo;s availability for Saturday. If the slot is available, you will receive
-                  confirmation.&rdquo;
-                </span>
-                <span className="mt-2 block text-sm italic text-gray-600">Illustrative conversation</span>
-              </span>
-            </figcaption>
+           
           </figure>
 
           <div>

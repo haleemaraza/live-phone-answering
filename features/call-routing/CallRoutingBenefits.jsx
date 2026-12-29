@@ -4,7 +4,7 @@ const BENEFITS = [
   {
     icon: 'icon-split-arrows',
     title: 'A clearer path for your callers',
-    body: 'Help callers reach the right person without unnecessary transfers or confusion. We use the reason for their call and your approved contact list to guide each enquiry to the appropriate team member or department.',
+    body: 'Help callers reach the right person without unnecessary transfers or confusion. We use the reason for their call and your approved contact list to guide each inquiry to the appropriate team member or department.',
   },
   {
     icon: 'icon-report',

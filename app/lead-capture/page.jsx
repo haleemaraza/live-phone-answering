@@ -35,7 +35,7 @@ export const metadata = {
     url: '/lead-capture',
     title: 'Lead Capture Answering Service for Your Business',
     description:
-      'Give every new enquiry a clear next step — live receptionists collect contact details, ask your intake questions, and capture what your team needs to follow up.',
+      'Give every new inquiry a clear next step — live receptionists collect contact details, ask your intake questions, and capture what your team needs to follow up.',
     images: [
       {
         url: '/images/Phone Answering Services.webp',
@@ -62,7 +62,7 @@ const serviceSchema = {
   name: 'Lead Capture Answering Service',
   serviceType: 'Lead capture call answering',
   description:
-    'Live receptionists answer new business enquiries, collect contact and service details using the intake questions a business approves, and pass qualified leads on through the agreed routing rules.',
+    'Live receptionists answer new business inquiries, collect contact and service details using the intake questions a business approves, and pass qualified leads on through the agreed routing rules.',
   url: `${BASE_URL}/lead-capture`,
   areaServed: { '@type': 'Country', name: 'United States' },
   provider: {
@@ -77,7 +77,7 @@ export default function LeadCapturePage() {
   return (
     <main className="w-full">
       <LeadCaptureHero />
-      <RatingsTrustBar label="Trusted by 5,000+ US businesses capturing new enquiries by phone" />
+      <RatingsTrustBar label="Trusted by 5,000+ US businesses capturing new inquiries by phone" />
       <LeadCaptureServices />
       <LeadCaptureHowItWorks />
       <LeadCaptureDetails />

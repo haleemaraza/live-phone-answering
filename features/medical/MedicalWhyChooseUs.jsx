@@ -14,12 +14,12 @@ const REASONS = [
   {
     icon: 'icon-report',
     title: 'Detailed Call Records and Messages',
-    body: 'Your team needs clear information to understand each enquiry and decide what to do next. We capture caller names, contact details, reasons for calling and any other information you request. Messages are delivered through your approved channels, making it easier for your staff to review enquiries, return calls and manage follow-ups.',
+    body: 'Your team needs clear information to understand each inquiry and decide what to do next. We capture caller names, contact details, reasons for calling and any other information you request. Messages are delivered through your approved channels, making it easier for your staff to review inquiries, return calls and manage follow-ups.',
   },
   {
     icon: 'icon-doc-check',
-    title: 'Clear Boundaries for Patient Enquiries',
-    body: 'Not every patient question should be answered by a receptionist. We establish clear guidelines on which routine enquiries our team can handle and which must be directed to a qualified healthcare professional. Questions about medical results, prescriptions, diagnosis or treatment decisions are passed to your team without offering clinical advice.',
+    title: 'Clear Boundaries for Patient Inquiries',
+    body: 'Not every patient question should be answered by a receptionist. We establish clear guidelines on which routine inquiries our team can handle and which must be directed to a qualified healthcare professional. Questions about medical results, prescriptions, diagnosis or treatment decisions are passed to your team without offering clinical advice.',
   },
   {
     icon: 'icon-layers',
@@ -52,7 +52,7 @@ export default function MedicalWhyChooseUs() {
             </h2>
           </div>
           <p className="text-lg leading-relaxed text-white/70 lg:pt-14">
-            Your healthcare practice has its own way of managing appointments, patient enquiries and daily calls. You
+            Your healthcare practice has its own way of managing appointments, patient inquiries and daily calls. You
             need an answering service that understands those differences instead of using the same script for every
             business.
           </p>
@@ -77,7 +77,7 @@ export default function MedicalWhyChooseUs() {
               Your practice. Your standards. Better call handling.
             </span>
             <span className="mt-1 block text-lg text-white/70">
-              Let&rsquo;s create a call handling process that keeps your team informed and patient enquiries organized.
+              Let&rsquo;s create a call handling process that keeps your team informed and patient inquiries organized.
             </span>
           </p>
 

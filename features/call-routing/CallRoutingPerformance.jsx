@@ -7,7 +7,7 @@ const METRICS = [
     icon: 'icon-phone-ring',
     stat: '44%',
     label: 'Of inbound business calls go unanswered',
-    body: 'Every unanswered call could be a potential customer looking for your services. Our live receptionists make sure incoming calls are answered, callers are heard, and enquiries are directed to the right person. This helps your business stay accessible even when your team is busy.',
+    body: 'Every unanswered call could be a potential customer looking for your services. Our live receptionists make sure incoming calls are answered, callers are heard, and inquiries are directed to the right person. This helps your business stay accessible even when your team is busy.',
   },
   {
     icon: 'icon-bolt',
@@ -25,7 +25,7 @@ const METRICS = [
     icon: 'icon-clock',
     stat: '7 min',
     label: 'Average call, including talk and follow-up work',
-    body: 'Answering calls throughout the day can interrupt meetings, delay tasks, and make it difficult for your team to concentrate. Our receptionists handle initial calls, screen enquiries, and manage transfers so your employees can spend more time on their actual responsibilities.',
+    body: 'Answering calls throughout the day can interrupt meetings, delay tasks, and make it difficult for your team to concentrate. Our receptionists handle initial calls, screen inquiries, and manage transfers so your employees can spend more time on their actual responsibilities.',
   },
   {
     icon: 'icon-check-circle',
@@ -37,7 +37,7 @@ const METRICS = [
     icon: 'icon-report',
     stat: '69%',
     label: 'Of missed calls get no callback within 48 hours',
-    body: "When the person a caller needs is unavailable, the enquiry shouldn't end there. Our receptionists collect the caller's name, contact details, and reason for calling, then pass the message to your team. This gives you a clearer record of enquiries and prevents follow-ups from being overlooked.",
+    body: "When the person a caller needs is unavailable, the inquiry shouldn't end there. Our receptionists collect the caller's name, contact details, and reason for calling, then pass the message to your team. This gives you a clearer record of inquiries and prevents follow-ups from being overlooked.",
   },
 ]
 
@@ -58,7 +58,7 @@ export default function CallRoutingPerformance() {
             With the Right Support
           </h2>
           <p className="mt-3 text-lg leading-relaxed text-gray-600">
-            Discover how professional call routing and transfers help your business handle enquiries, connect callers
+            Discover how professional call routing and transfers help your business handle inquiries, connect callers
             faster, and give your team more time to focus on daily operations.
           </p>
         </div>

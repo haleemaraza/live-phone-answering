@@ -16,19 +16,19 @@ const ROUTES = [
   { path: '/lead-capture', changeFrequency: 'monthly', priority: 0.9 },
   { path: '/call-routing', changeFrequency: 'monthly', priority: 0.9 },
   { path: '/appointment-scheduling', changeFrequency: 'monthly', priority: 0.9 },
-  // { path: '/message-taking', changeFrequency: 'monthly', priority: 0.9 },
-  // { path: '/order-taking', changeFrequency: 'monthly', priority: 0.9 },
-  // { path: '/real-estate', changeFrequency: 'monthly', priority: 0.9 },
-  // { path: '/franchise', changeFrequency: 'monthly', priority: 0.9 },
-  // { path: '/hotel', changeFrequency: 'monthly', priority: 0.9 },
+  { path: '/message-taking', changeFrequency: 'monthly', priority: 0.9 },
+  { path: '/order-taking', changeFrequency: 'monthly', priority: 0.9 },
+  { path: '/real-estate', changeFrequency: 'monthly', priority: 0.9 },
+  { path: '/franchise', changeFrequency: 'monthly', priority: 0.9 },
+  { path: '/hotel', changeFrequency: 'monthly', priority: 0.9 },
   { path: '/about-us', changeFrequency: 'monthly', priority: 0.8 },
   { path: '/industries-served', changeFrequency: 'monthly', priority: 0.8 },
   { path: '/how-it-works', changeFrequency: 'monthly', priority: 0.8 },
   { path: '/contact-us', changeFrequency: 'monthly', priority: 0.8 },
-  // Noindexed for now, so they are left out of the sitemap as well — a sitemap
-  // should only list pages that are meant to be indexed.
-  // { path: '/blog', changeFrequency: 'weekly', priority: 0.8 },
-  // ...BLOG_POSTS.map((post) => ({ path: `/blog/${post.slug}`, changeFrequency: 'monthly', priority: 0.7 })),
+  { path: '/blog', changeFrequency: 'weekly', priority: 0.8 },
+  ...BLOG_POSTS.map((post) => ({ path: `/blog/${post.slug}`, changeFrequency: 'monthly', priority: 0.7 })),
+  // Noindexed, so left out of the sitemap as well — a sitemap should only list
+  // pages that are meant to be indexed.
   // { path: '/privacy-policy', changeFrequency: 'yearly', priority: 0.3 },
 ]
 

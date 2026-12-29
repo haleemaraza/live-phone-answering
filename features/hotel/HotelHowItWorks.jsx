@@ -18,7 +18,7 @@ const STEPS = [
     number: '03',
     icon: 'icon-clipboard-check',
     title: 'Follow the Hotel Call Plan',
-    body: 'We answer approved questions, capture enquiries and follow the actions agreed for each call type.',
+    body: 'We answer approved questions, capture inquiries and follow the actions agreed for each call type.',
   },
   {
     number: '04',

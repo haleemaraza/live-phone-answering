@@ -5,7 +5,7 @@ const POINTS = [
   {
     icon: 'icon-chat',
     title: 'Who Called and Why',
-    body: 'Know the caller\u2019s name and understand the reason behind their enquiry. This helps your team identify the request quickly and prepare before making a return call.',
+    body: 'Know the caller\u2019s name and understand the reason behind their inquiry. This helps your team identify the request quickly and prepare before making a return call.',
   },
   {
     icon: 'icon-phone-chat',
@@ -19,15 +19,6 @@ const POINTS = [
   },
 ]
 
-// A worked example, labelled as fictional on screen.
-const MESSAGE_ROWS = [
-  { label: 'Caller', value: 'Jordan Taylor' },
-  { label: 'Callback number', value: '+1 202 555 0146' },
-  { label: 'Reason for calling', value: 'Requested a callback about a service quote.' },
-  { label: 'Preferred callback', value: "Today, after 2 pm — caller's request" },
-  { label: 'Message recipient', value: 'Sales team' },
-]
-
 export default function MessageSample() {
   return (
     <section
@@ -36,7 +27,7 @@ export default function MessageSample() {
       aria-labelledby="message-sample-heading"
     >
       <div className="site-container">
-        <div className="grid grid-cols-1 items-start gap-8 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] lg:gap-12">
+        <div className="grid grid-cols-1 items-start gap-8 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] lg:items-stretch lg:gap-12">
           <div>
             <p className="icon-mask icon-mail [--icon-size:1rem] inline-flex items-center gap-2 bg-[#8CA365]/10 text-[#5f7a3a] rounded-full text-sm font-semibold px-4 py-1.5">
               Your messaging details we note
@@ -80,48 +71,19 @@ export default function MessageSample() {
             </Link>
           </div>
 
-          <div>
-            <div className="overflow-hidden rounded-xl border border-gray-300/50 bg-white">
-              <p className="flex items-center gap-4 bg-[#1d4b37] px-5 py-4 sm:px-6">
-                <span
-                  className="icon-mask icon-mail [--icon-size:1.6rem] flex-shrink-0 border-r border-white/20 pr-4 text-[#a8c47d]"
-                  aria-hidden="true"
-                ></span>
-                <span className="min-w-0">
-                  <span className="block text-[0.62rem] font-bold uppercase tracking-[0.16em] text-[#a8c47d]">
-                    Sample call message
-                  </span>
-                  <span className="mt-0.5 block text-[1.3rem] font-extrabold leading-snug text-white">
-                    New quote enquiry
-                  </span>
-                </span>
-              </p>
-
-              <dl className="grid grid-cols-[minmax(0,10rem)_minmax(0,1fr)]">
-                {MESSAGE_ROWS.map((row) => (
-                  <div key={row.label} className="contents">
-                    <dt className="border-b border-gray-200 px-5 py-3.5 text-base font-bold text-[#1a2e35] sm:px-6">
-                      {row.label}
-                    </dt>
-                    <dd className="border-b border-gray-200 px-5 py-3.5 text-base text-gray-600 sm:px-6">
-                      {row.value}
-                    </dd>
-                  </div>
-                ))}
-              </dl>
-
-              <div className="m-4 rounded-lg bg-[#eef2e6] px-5 py-4">
-                <p className="text-[0.62rem] font-bold uppercase tracking-[0.16em] text-[#5f7a3a]">Next step</p>
-                <p className="mt-1 text-base text-gray-700">Sales team reviews the enquiry and returns the call.</p>
-              </div>
-            </div>
-
-            {/* The message is an example, so it is labelled as one rather than
-                read as a record of a real caller. */}
-            <p className="mt-2.5 text-[0.76rem] text-gray-500">
-              This is a fictional example. Message fields and delivery preferences are agreed during setup.
-            </p>
-          </div>
+          {/* The image is contained to the height of the points beside it
+              rather than setting the row's height itself. */}
+          <figure className="relative h-[26rem] overflow-hidden rounded-xl sm:h-[34rem] lg:h-full">
+            <img
+              src="/images/ss.jpeg"
+              alt="A receptionist noting the details of a caller's message"
+              width={911}
+              height={1088}
+              loading="lazy"
+              decoding="async"
+              className="absolute inset-0 h-full w-full object-cover object-center"
+            />
+          </figure>
         </div>
 
         <p className="mt-8 border-t border-gray-300/50 pt-6 text-[1.05rem] font-bold text-[#1b4332]">

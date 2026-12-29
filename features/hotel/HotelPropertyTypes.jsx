@@ -6,7 +6,7 @@ const TYPES = [
   {
     icon: 'icon-building',
     title: 'Independent Hotels',
-    body: 'Support reservation enquiries and guest calls around your front-desk availability.',
+    body: 'Support reservation inquiries and guest calls around your front-desk availability.',
   },
   {
     icon: 'icon-home',
@@ -21,17 +21,17 @@ const TYPES = [
   {
     icon: 'icon-id-card',
     title: 'Motels',
-    body: 'Handle arrival questions, stay enquiries and messages through your agreed call plan.',
+    body: 'Handle arrival questions, stay inquiries and messages through your agreed call plan.',
   },
   {
     icon: 'icon-sun',
     title: 'Resorts',
-    body: 'Direct enquiries and guest requests to reservations, reception or the agreed department.',
+    body: 'Direct inquiries and guest requests to reservations, reception or the agreed department.',
   },
   {
     icon: 'icon-buildings-arrow',
     title: 'Serviced Apartments',
-    body: 'Capture stay enquiries and guest requests using approved arrival and contact instructions.',
+    body: 'Capture stay inquiries and guest requests using approved arrival and contact instructions.',
   },
   {
     icon: 'icon-overlap',

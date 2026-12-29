@@ -10,7 +10,7 @@ const SUPPORT = [
   },
   {
     icon: 'icon-calendar-chat',
-    title: 'Reservation Enquiry Capture',
+    title: 'Reservation Inquiry Capture',
     body: 'Record stay dates, guest numbers and room preferences for your reservations team to confirm.',
   },
   {
@@ -19,15 +19,6 @@ const SUPPORT = [
     body: 'Complete reservation actions only where supported system access and agreed permissions allow.',
     note: 'Confirmed during setup.',
   },
-]
-
-// A worked example, labelled as fictional on screen.
-const ENQUIRY_ROWS = [
-  { label: 'Property', value: 'Example Hotel' },
-  { label: 'Stay requested', value: 'Two nights' },
-  { label: 'Guests', value: 'Two adults' },
-  { label: 'Room preference', value: 'Double room' },
-  { label: 'Callback details', value: 'Captured from the caller' },
 ]
 
 const RULES = [
@@ -71,46 +62,20 @@ export default function HotelReservationSupport() {
           ))}
         </ul>
 
-        <div className="mt-6 grid grid-cols-1 items-start gap-6 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,1fr)] lg:gap-10">
-          <div>
-            <div className="overflow-hidden rounded-xl bg-[#1d4b37]">
-              <p className="flex items-center gap-4 border-b border-white/15 px-6 py-5">
-                <span
-                  className="icon-mask icon-calendar-chat [--icon-size:1.6rem] flex-shrink-0 border-r border-white/20 pr-4 text-[#a8c47d]"
-                  aria-hidden="true"
-                ></span>
-                <span className="min-w-0">
-                  <span className="block text-[0.62rem] font-bold uppercase tracking-[0.16em] text-[#a8c47d]">
-                    Sample reservation enquiry
-                  </span>
-                  <span className="mt-0.5 block text-[1.25rem] font-extrabold leading-snug text-white">
-                    A stay request for your team
-                  </span>
-                </span>
-              </p>
-
-              <dl className="grid grid-cols-[minmax(0,10rem)_minmax(0,1fr)] px-6 py-2">
-                {ENQUIRY_ROWS.map((row) => (
-                  <div key={row.label} className="contents">
-                    <dt className="border-b border-white/10 py-3 text-base font-bold text-white">{row.label}</dt>
-                    <dd className="border-b border-white/10 py-3 text-base text-white/75">{row.value}</dd>
-                  </div>
-                ))}
-              </dl>
-
-              <div className="m-5 rounded-lg bg-[#eef2e6] px-5 py-4">
-                <p className="text-[0.62rem] font-bold uppercase tracking-[0.16em] text-[#5f7a3a]">Status</p>
-                <p className="mt-1 text-[1.02rem] font-bold text-[#1a2e35]">
-                  Enquiry recorded &mdash; booking not yet confirmed
-                </p>
-                <p className="mt-1 text-base text-gray-700">Next step: Reservations team contacts the guest.</p>
-              </div>
-            </div>
-
-            <p className="mt-2.5 text-[0.76rem] text-gray-500">
-              Fictional example. Fields are agreed with your hotel.
-            </p>
-          </div>
+        <div className="mt-6 grid grid-cols-1 items-start gap-6 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,1fr)] lg:items-stretch lg:gap-10">
+          {/* Sized to the booking rules beside it rather than setting the
+              row's height itself. */}
+          <figure className="relative h-[24rem] overflow-hidden rounded-xl sm:h-[30rem] lg:h-full">
+            <img
+              src="/images/jhj.png"
+              alt="A reservation inquiry recorded for the hotel's reservations team"
+              width={1424}
+              height={1105}
+              loading="lazy"
+              decoding="async"
+              className="absolute inset-0 h-full w-full rounded-xl object-cover object-center"
+            />
+          </figure>
 
           <div>
             <h3 className="text-[1.6rem] font-extrabold leading-snug text-[#1b4332]">
@@ -135,13 +100,13 @@ export default function HotelReservationSupport() {
             </ul>
 
             <p className="mt-5 text-base leading-relaxed text-gray-600">
-              If system access is unavailable, follow the agreed enquiry and handoff process.
+              If system access is unavailable, follow the agreed inquiry and handoff process.
             </p>
           </div>
         </div>
 
         <div className="mt-8 flex flex-col items-start gap-5 border-t border-gray-300/50 pt-6 sm:flex-row sm:items-center sm:justify-between">
-          <p className="text-[1.15rem] font-extrabold text-[#1b4332]">A clear enquiry. An authorised next step.</p>
+          <p className="text-[1.15rem] font-extrabold text-[#1b4332]">A clear inquiry. An authorised next step.</p>
           <Link
             prefetch={false}
             href="/contact-us"

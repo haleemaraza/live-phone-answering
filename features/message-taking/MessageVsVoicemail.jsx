@@ -17,7 +17,7 @@ const COMPARISONS = [
   {
     icon: 'icon-clipboard-check',
     title: 'Complete Details vs. Missed Information',
-    body: 'Callers may forget to mention important information in a voicemail. Receptionists follow your approved questions to collect names, contact numbers, enquiry details and other information your team needs.',
+    body: 'Callers may forget to mention important information in a voicemail. Receptionists follow your approved questions to collect names, contact numbers, inquiry details and other information your team needs.',
   },
   {
     icon: 'icon-smile',
@@ -27,7 +27,7 @@ const COMPARISONS = [
   {
     icon: 'icon-mail',
     title: 'Organized Messages vs. Listening to Recordings',
-    body: 'Checking multiple voicemail recordings can take time, especially during busy periods. A message taking service sends clear written messages to your chosen contacts, making it easier to review enquiries and plan callbacks.',
+    body: 'Checking multiple voicemail recordings can take time, especially during busy periods. A message taking service sends clear written messages to your chosen contacts, making it easier to review inquiries and plan callbacks.',
   },
   {
     icon: 'icon-split-arrows',

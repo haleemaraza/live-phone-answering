@@ -90,7 +90,7 @@ export default function MessageTakingReceptionist() {
               Need More Than a Message Taking Service?
             </span>
             <span className="mt-1 block text-base text-white/70">
-              Explore our virtual receptionist services for additional call handling, customer enquiries, appointment
+              Explore our virtual receptionist services for additional call handling, customer inquiries, appointment
               scheduling and lead capture.
             </span>
           </p>

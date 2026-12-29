@@ -22,7 +22,7 @@ function ToolCard({ tool }) {
   return (
     <li className={CARD}>
       <img
-        src={`/icons/logo/${tool.logo}`}
+        src={tool.logo.startsWith('/') ? tool.logo : `/icons/logo/${tool.logo}`}
         alt={`${tool.name} logo`}
         width={120}
         height={28}
@@ -35,7 +35,7 @@ function ToolCard({ tool }) {
   )
 }
 
-// Three cards of equal height with two gaps put the outer card centres at
+// Three cards of equal height with two gaps put the outer card centers at
 // ~15% and ~85% of the column, which is where the spine has to start and stop.
 function Bracket({ side }) {
   const left = side === 'left'

@@ -6,7 +6,7 @@ import Link from 'next/link'
 const SERVICES = [
   {
     icon: 'icon-home',
-    title: 'Rental and Leasing Enquiries',
+    title: 'Rental and Leasing Inquiries',
     body: 'Collect details about the property a caller is interested in, their expected move-in date and the best way to contact them. Your leasing team can use these details to contact qualified prospects, share further information and arrange the next step in the rental process.',
   },
   {
@@ -32,7 +32,7 @@ const SERVICES = [
   {
     icon: 'icon-user',
     title: 'Landlord and Property Owner Calls',
-    body: 'Record enquiries from property owners and send account-related or property-specific messages to the right person. They transfer the call or send a message to the appropriate property manager. This helps your team keep owner communication organized and ensures requests are available for follow-up.',
+    body: 'Record inquiries from property owners and send account-related or property-specific messages to the right person. They transfer the call or send a message to the appropriate property manager. This helps your team keep owner communication organized and ensures requests are available for follow-up.',
   },
   {
     icon: 'icon-doc-reply',

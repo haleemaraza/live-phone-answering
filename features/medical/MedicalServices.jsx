@@ -5,7 +5,7 @@ import Link from 'next/link'
 const SERVICES = [
   {
     icon: 'icon-user-plus',
-    title: 'New Patient Calls and Enquiries',
+    title: 'New Patient Calls and Inquiries',
     body: 'We collect new callers’ names, contact details, preferred locations and service interests. Your team receives the information needed to follow up and help potential patients take the next step.',
   },
   {
@@ -16,7 +16,7 @@ const SERVICES = [
   {
     icon: 'icon-doc-reply',
     title: 'Messages from Existing Patients',
-    body: 'We record patient details, reasons for calling and callback requests. Messages are sent to the appropriate person so your staff can review the enquiry and respond.',
+    body: 'We record patient details, reasons for calling and callback requests. Messages are sent to the appropriate person so your staff can review the inquiry and respond.',
   },
   {
     icon: 'icon-moon',
@@ -26,17 +26,17 @@ const SERVICES = [
   {
     icon: 'icon-doc-check',
     title: 'Referral and Document Requests',
-    body: 'We collect details about referral enquiries, medical documents and administrative requests. Each enquiry is passed to the responsible staff member without making decisions about clinical documents.',
+    body: 'We collect details about referral inquiries, medical documents and administrative requests. Each inquiry is passed to the responsible staff member without making decisions about clinical documents.',
   },
   {
     icon: 'icon-clipboard-check',
-    title: 'Prescription and Test Result Enquiries',
+    title: 'Prescription and Test Result Inquiries',
     body: 'We record calls about prescriptions, test results and other clinical matters. Requests are directed to your designated healthcare professionals. Our receptionists do not provide medical advice or interpret results.',
   },
   {
     icon: 'icon-price-tag',
     title: 'Billing and General Practice Questions',
-    body: 'We answer approved questions about fees, payment arrangements, office hours and practice policies using your supplied information. Enquiries requiring account access or staff assistance are passed to the right team.',
+    body: 'We answer approved questions about fees, payment arrangements, office hours and practice policies using your supplied information. Inquiries requiring account access or staff assistance are passed to the right team.',
   },
   {
     icon: 'icon-phone-chat',
@@ -65,7 +65,7 @@ export default function MedicalServices() {
           </h2>
           <p className="mt-3 text-lg leading-relaxed text-gray-600">
             Our medical receptionists handle different types of administrative calls using your approved instructions.
-            We collect the information your team needs and make sure each enquiry reaches the right person.
+            We collect the information your team needs and make sure each inquiry reaches the right person.
           </p>
 
           <ul className="mt-5 flex list-none flex-wrap items-center justify-center gap-x-3 gap-y-2">

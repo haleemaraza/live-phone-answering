@@ -488,11 +488,11 @@ export const medicalFaq = {
   "items": [
     {
       "q": "What is a medical answering service?",
-      "a": "A medical answering service provides live receptionists who answer calls on behalf of healthcare practices. They handle administrative enquiries, collect patient details, take messages, and follow your approved instructions for appointment requests and call routing."
+      "a": "A medical answering service provides live receptionists who answer calls on behalf of healthcare practices. They handle administrative inquiries, collect patient details, take messages, and follow your approved instructions for appointment requests and call routing."
     },
     {
       "q": "What calls can a medical answering service handle?",
-      "a": "Receptionists can handle new patient enquiries, appointment requests, scheduling changes, general practice questions, referral enquiries, billing questions, and patient messages. They can also follow approved after-hours and on-call contact instructions."
+      "a": "Receptionists can handle new patient inquiries, appointment requests, scheduling changes, general practice questions, referral inquiries, billing questions, and patient messages. They can also follow approved after-hours and on-call contact instructions."
     },
     {
       "q": "Can you answer calls using our practice name?",
@@ -528,7 +528,7 @@ export const medicalFaq = {
     },
     {
       "q": "Is a medical answering service suitable for a small clinic?",
-      "a": "Yes. Small clinics can use live answering support to manage incoming enquiries without placing every call-handling responsibility on their in-house receptionist. The Starter plan is designed for practices that need basic call answering and message support."
+      "a": "Yes. Small clinics can use live answering support to manage incoming inquiries without placing every call-handling responsibility on their in-house receptionist. The Starter plan is designed for practices that need basic call answering and message support."
     }
   ]
 }
@@ -545,7 +545,7 @@ export const franchiseFaq = {
   "items": [
     {
       "q": "What is a franchise answering service?",
-      "a": "A franchise answering service handles incoming calls for franchise businesses. Receptionists answer customer enquiries, capture leads, take messages, and direct calls to the right location."
+      "a": "A franchise answering service handles incoming calls for franchise businesses. Receptionists answer customer inquiries, capture leads, take messages, and direct calls to the right location."
     },
     {
       "q": "Can you handle calls for multiple franchise locations?",
@@ -557,7 +557,7 @@ export const franchiseFaq = {
     },
     {
       "q": "Can you capture leads from incoming calls?",
-      "a": "Yes. We collect customer details and enquiry information based on your instructions, helping your franchise team follow up with potential customers."
+      "a": "Yes. We collect customer details and inquiry information based on your instructions, helping your franchise team follow up with potential customers."
     },
     {
       "q": "Can you transfer calls to individual franchise owners?",
@@ -611,7 +611,7 @@ export const messageTakingFaq = {
     },
     {
       "q": "Can messages be sent to different departments?",
-      "a": "Yes. You can define message recipients for different types of enquiries during setup. For example, sales enquiries can go to sales while billing questions are directed to your accounts contact."
+      "a": "Yes. You can define message recipients for different types of inquiries during setup. For example, sales inquiries can go to sales while billing questions are directed to your accounts contact."
     },
     {
       "q": "Is message taking suitable for small businesses?",
@@ -621,7 +621,7 @@ export const messageTakingFaq = {
 }
 export const hotelFaq = {
   "heading": "Frequently Asked Questions About Hotel Answering Services",
-  "intro": "Everything you need to know about reservation enquiries, approved property answers, and how guest requests reach your team.",
+  "intro": "Everything you need to know about reservation inquiries, approved property answers, and how guest requests reach your team.",
   "sideTitle": "Have a specific question?",
   "sideBody": "Our team is here to help you build a call plan around your property and your front desk.",
   "linkText": "Contact Support",
@@ -629,11 +629,11 @@ export const hotelFaq = {
   "items": [
     {
       "q": "What is a hotel answering service?",
-      "a": "A hotel answering service gives prospective and staying guests a live response when your front desk is busy or away from the phone. Receptionists answer in your hotel's name, handle reservation enquiries, answer approved property questions and pass guest messages to the right member of your team."
+      "a": "A hotel answering service gives prospective and staying guests a live response when your front desk is busy or away from the phone. Receptionists answer in your hotel's name, handle reservation inquiries, answer approved property questions and pass guest messages to the right member of your team."
     },
     {
-      "q": "Can you confirm a reservation, or only take the enquiry?",
-      "a": "Both are possible, and the boundary is agreed with you. By default we capture stay dates, guest numbers, room preferences and callback details as an enquiry for your reservations team to confirm. Reservation actions are completed only where supported system access and agreed permissions allow, which is confirmed during setup."
+      "q": "Can you confirm a reservation, or only take the inquiry?",
+      "a": "Both are possible, and the boundary is agreed with you. By default we capture stay dates, guest numbers, room preferences and callback details as an inquiry for your reservations team to confirm. Reservation actions are completed only where supported system access and agreed permissions allow, which is confirmed during setup."
     },
     {
       "q": "What property questions can receptionists answer?",
@@ -657,7 +657,7 @@ export const hotelFaq = {
     },
     {
       "q": "What happens if your team cannot reach our system or our duty contact?",
-      "a": "If system access is unavailable we follow the agreed enquiry and handoff process instead. If a duty contact cannot be reached, we follow the contact order, supported retries and fallback steps you set during setup."
+      "a": "If system access is unavailable we follow the agreed inquiry and handoff process instead. If a duty contact cannot be reached, we follow the contact order, supported retries and fallback steps you set during setup."
     }
   ]
 }
@@ -725,7 +725,7 @@ export const propertyFaq = {
       "a": "Yes. Receptionists follow your emergency call instructions and contact your designated on-call staff."
     },
     {
-      "q": "Can an answering service help with rental and leasing enquiries?",
+      "q": "Can an answering service help with rental and leasing inquiries?",
       "a": "Yes. Receptionists collect information from potential tenants, including their preferred property, contact details and expected move-in date."
     },
     {
@@ -734,7 +734,7 @@ export const propertyFaq = {
     },
     {
       "q": "Can an answering service manage calls for multiple properties?",
-      "a": "Yes. You can provide separate greetings, property details and contact instructions for different locations. This helps receptionists direct enquiries to the right team."
+      "a": "Yes. You can provide separate greetings, property details and contact instructions for different locations. This helps receptionists direct inquiries to the right team."
     },
     {
       "q": "Can an answering service answer calls outside regular business hours?",
@@ -746,7 +746,7 @@ export const propertyFaq = {
     },
     {
       "q": "Can an answering service take calls from landlords and property owners?",
-      "a": "Yes. Receptionists can record owner enquiries, property-related questions and requests for updates. They then forward the information to the appropriate property manager."
+      "a": "Yes. Receptionists can record owner inquiries, property-related questions and requests for updates. They then forward the information to the appropriate property manager."
     },
     {
       "q": "Can an answering service handle calls from contractors and maintenance vendors?",

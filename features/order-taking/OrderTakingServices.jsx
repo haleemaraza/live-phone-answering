@@ -34,7 +34,7 @@ const SERVICES = [
   },
   {
     icon: 'icon-check-search',
-    title: 'Existing Order Enquiries',
+    title: 'Existing Order Inquiries',
     body: 'Customers sometimes call to check on an order they have already placed. We collect their order reference, understand what information they need and share approved updates where access to the relevant information is available.',
   },
   {

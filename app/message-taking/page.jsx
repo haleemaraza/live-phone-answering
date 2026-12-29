@@ -21,10 +21,6 @@ export const metadata = {
   description:
     'Live message taking service for US businesses. Receptionists answer in your business name, capture who called, why they called and the callback details your team needs to follow up.',
   alternates: { canonical: '/message-taking' },
-  // Kept out of search for now: noindex tells Google not to list the page,
-  // while follow still lets it reach the linked pages. Remove this line (and
-  // restore the route in app/sitemap.js) when the page should go public.
-  robots: { index: false, follow: true },
   openGraph: {
     type: 'website',
     siteName: 'LivePhoneAnswering',
@@ -97,14 +93,14 @@ export default function MessageTakingPage() {
       <PlanPricing
         headingId="message-taking-pricing-heading"
         heading="Find a Message Taking Plan That Works for Your Business"
-        intro="Whether you need help with occasional calls or regular customer enquiries, we have different plans to support your business. Choose the monthly minute allowance that suits your call volume and the level of receptionist support you need."
+        intro="Whether you need help with occasional calls or regular customer inquiries, we have different plans to support your business. Choose the monthly minute allowance that suits your call volume and the level of receptionist support you need."
         descriptions={{
           'Starter Virtual Receptionist':
             'A good starting point for small businesses that need someone to answer incoming calls, take messages and handle basic customer questions.',
           'Growth Virtual Receptionist':
             'The plan includes custom call instructions, lead qualification, appointment scheduling and better coordination of incoming customer requests.',
           'Business Virtual Receptionist':
-            'Get additional support for managing enquiries, routing calls, recording customer details and keeping your team informed.',
+            'Get additional support for managing inquiries, routing calls, recording customer details and keeping your team informed.',
         }}
         customTitle="Need More Than 1,000 Minutes or a Custom Setup?"
         customBody="Contact our team to discuss your coverage hours, message instructions, recipients and additional support needs."

@@ -9,7 +9,7 @@ const BENEFITS = [
   {
     icon: 'icon-clock',
     title: 'Reduce Interruptions During Busy Hours',
-    body: 'Your employees don\u2019t need to stop their work every time an order call comes in. Our receptionists handle incoming order enquiries, allowing your team to focus on customers, inventory, packing and other important business tasks.',
+    body: 'Your employees don\u2019t need to stop their work every time an order call comes in. Our receptionists handle incoming order inquiries, allowing your team to focus on customers, inventory, packing and other important business tasks.',
   },
   {
     icon: 'icon-list-check',
@@ -50,7 +50,7 @@ export default function OrderTakingBenefits() {
             {/* Placeholder: swap for a photo of your own packing bench or
                 counter when one is available. */}
             <img
-              src="/images/higher-close-rates-live-phone-answering-service.webp"
+              src="/images/ii.jpeg "
               alt="A small business owner packing customer orders"
               width={1200}
               height={1200}
@@ -58,7 +58,6 @@ export default function OrderTakingBenefits() {
               decoding="async"
               className="h-full min-h-[18rem] w-full rounded-xl object-cover"
             />
-            <figcaption className="mt-2.5 text-sm text-gray-600">More room to focus on your business.</figcaption>
           </figure>
 
           <ul className="list-none divide-y divide-gray-300/50 border-t border-gray-300/50">

@@ -8,16 +8,17 @@ const PHONE_SYSTEMS = [
 ]
 
 // No logo files for these yet, so the product name is set as text in the same
-// card. Dropping a logo into /public/icons/logo and adding `logo:` is enough.
+// card. Dropping a logo into /public/icons/logo and adding `logo:` is enough:
+// either a bare file name or a full path from /public.
 const PROPERTY_TOOLS = [
-  { name: 'AppFolio', detail: 'Property management platform' },
-  { name: 'Buildium', detail: 'Rental property management software' },
-  { name: 'PropertyMe', detail: 'Property management software' },
+  { name: 'AppFolio', detail: 'Property management platform', logo: '/icons/logo/dsds.png', mark: true },
+  { name: 'Buildium', detail: 'Rental property management software', logo: '/icons/logo/dff.png', mark: true },
+  { name: 'PropertyMe', detail: 'Property management software', logo: '/icons/logo/ks.png', mark: true },
 ]
 
 const FLOW = [
   'Identify the caller and the property they need',
-  'Record rental enquiries and maintenance details',
+  'Record rental inquiries and maintenance details',
   'Send messages or follow your approved routing',
 ]
 
@@ -27,9 +28,19 @@ const CARD =
 function ToolCard({ tool }) {
   return (
     <li className={CARD}>
-      {tool.logo ? (
+      {tool.logo && tool.mark ? (
         <img
-          src={`/icons/logo/${tool.logo}`}
+          src={tool.logo.startsWith('/') ? tool.logo : `/icons/logo/${tool.logo}`}
+          alt={`${tool.name} logo`}
+          width={44}
+          height={44}
+          loading="lazy"
+          decoding="async"
+          className="h-11 w-11 rounded object-contain"
+        />
+      ) : tool.logo ? (
+        <img
+          src={tool.logo.startsWith('/') ? tool.logo : `/icons/logo/${tool.logo}`}
           alt={`${tool.name} logo`}
           width={120}
           height={28}
@@ -45,7 +56,7 @@ function ToolCard({ tool }) {
   )
 }
 
-// Three cards of equal height with two gaps put the outer card centres at
+// Three cards of equal height with two gaps put the outer card centers at
 // ~15% and ~85% of the column, which is where the spine has to start and stop.
 function Bracket({ side }) {
   const left = side === 'left'

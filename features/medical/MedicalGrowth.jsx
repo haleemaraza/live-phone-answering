@@ -3,8 +3,8 @@
 const BENEFITS = [
   {
     icon: 'icon-user-plus',
-    title: 'Fewer Missed Patient Enquiries',
-    body: 'When your reception team is busy, even a short delay can affect someone’s decision to contact your practice again. Live receptionists capture new patient enquiries, collect callback details and pass the information to your team for follow-up.',
+    title: 'Fewer Missed Patient Inquiries',
+    body: 'When your reception team is busy, even a short delay can affect someone’s decision to contact your practice again. Live receptionists capture new patient inquiries, collect callback details and pass the information to your team for follow-up.',
   },
   {
     icon: 'icon-headset',
@@ -14,7 +14,7 @@ const BENEFITS = [
   {
     icon: 'icon-doc-reply',
     title: 'Better Organisation of Patient Messages',
-    body: 'Unclear messages can create extra work for your staff. Our receptionists follow your agreed intake questions and record the details your team needs. This creates a more consistent process and makes it easier for staff to understand and respond to each enquiry.',
+    body: 'Unclear messages can create extra work for your staff. Our receptionists follow your agreed intake questions and record the details your team needs. This creates a more consistent process and makes it easier for staff to understand and respond to each inquiry.',
   },
   {
     icon: 'icon-moon',

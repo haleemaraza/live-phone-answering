@@ -22,7 +22,7 @@ const STEPS = [
 const PLAN_ROWS = [
   {
     icon: 'icon-home',
-    title: 'Property Buying Enquiry',
+    title: 'Property Buying Inquiry',
     first: 'Sales & Acquisitions Team',
     fallback: 'Collect client preferences for a fast callback',
   },

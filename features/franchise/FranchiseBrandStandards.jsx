@@ -16,7 +16,7 @@ const SHARED = [
   {
     icon: 'icon-clipboard-check',
     title: 'Required Lead Questions',
-    body: 'Gather all essential customer details before routing or handing off an enquiry.',
+    body: 'Gather all essential customer details before routing or handing off an inquiry.',
   },
   {
     icon: 'icon-headset',

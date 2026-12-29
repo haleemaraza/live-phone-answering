@@ -80,7 +80,7 @@ export default function OrderTakingReceptionist() {
           <div>
             <figure className="overflow-hidden rounded-xl">
               <img
-                src="/images/zero-bot-frustration-live-answering-service.webp"
+                src="/images/fg.jpeg"
                 alt="A virtual receptionist wearing a headset taking an order call"
                 width={1200}
                 height={1200}
@@ -90,21 +90,7 @@ export default function OrderTakingReceptionist() {
               />
             </figure>
 
-            <div className="mt-4 flex items-start gap-4 rounded-xl bg-[#c9dfb0] px-6 py-5">
-              <span
-                className="icon-mask icon-clipboard-check [--icon-size:1.6rem] mt-0.5 flex-shrink-0 text-[#1d4b37]"
-                aria-hidden="true"
-              ></span>
-              <span className="min-w-0">
-                <span className="block text-[1.15rem] font-extrabold text-[#1a2e35]">
-                  Your Team Stays in Control
-                </span>
-                <span className="mt-1 block text-base leading-relaxed text-[#1a2e35]/80">
-                  Your team remains responsible for order acceptance, special approvals, payment and fulfilment unless
-                  additional tasks are specifically agreed.
-                </span>
-              </span>
-            </div>
+     
           </div>
         </div>
       </div>

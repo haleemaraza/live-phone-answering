@@ -5,7 +5,7 @@ import Link from 'next/link'
 const BENEFITS = [
   {
     icon: 'icon-home',
-    title: 'Book More Rental Enquiries',
+    title: 'Book More Rental Inquiries',
     body: "Don’t let potential tenants slip away when your leasing team is busy. Our receptionists collect the caller’s name, contact information, property of interest and expected move-in date. Your leasing team receives these details and has the information needed to follow up with interested prospects.",
   },
   {
@@ -42,7 +42,7 @@ export default function PropertyBenefits() {
             Properties. Give Every Caller Better Support.
           </h2>
           <p className="mt-3 text-lg leading-relaxed text-gray-600">
-            Our team handles tenant questions, rental enquiries, maintenance requests and owner communications, keeps
+            Our team handles tenant questions, rental inquiries, maintenance requests and owner communications, keeps
             important details organized and gives your team more time to focus on its work.
           </p>
         </div>
@@ -52,7 +52,7 @@ export default function PropertyBenefits() {
           <figure className="flex flex-col overflow-hidden rounded-xl sm:col-span-2 lg:col-span-1 lg:row-span-2">
             <span className="relative block min-h-[14rem] flex-grow">
               <img
-                src="/images/real-human-empathy-live-phone-answering-service.webp"
+                src="/images/property.jpeg"
                 alt="A property manager working at a laptop without being interrupted by the phone"
                 width={1200}
                 height={1200}
@@ -61,26 +61,7 @@ export default function PropertyBenefits() {
                 className="absolute inset-0 h-full w-full object-cover"
               />
             </span>
-            <figcaption className="bg-[#1d4b37] px-6 py-6">
-              <span className="block text-[1.35rem] font-extrabold leading-tight text-white">
-                Spend more time managing{' '}
-                <br />
-                your properties
-              </span>
-              <span className="mt-2 block text-base leading-relaxed text-white/70">
-                Let our receptionists handle incoming calls while your team takes care of inspections, tenant
-                relationships and everyday property management tasks.
-              </span>
-              <span className="mt-5 flex items-center gap-4 border-t border-white/15 pt-4">
-                <span
-                  className="icon-mask icon-clock [--icon-size:1.6rem] flex-shrink-0 border-r border-white/20 pr-4 text-[#a8c47d]"
-                  aria-hidden="true"
-                ></span>
-                <span className="text-[0.62rem] font-bold uppercase tracking-[0.16em] text-[#a8c47d]">
-                  Support that makes your team&rsquo;s work easier
-                </span>
-              </span>
-            </figcaption>
+            
           </figure>
 
           {BENEFITS.map((benefit) => (

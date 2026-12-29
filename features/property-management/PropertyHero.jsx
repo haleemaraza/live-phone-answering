@@ -20,7 +20,7 @@ const CRUMBS = [
 ]
 
 const CHECKS = [
-  'Answer rental and leasing enquiries',
+  'Answer rental and leasing inquiries',
   'Record tenant concerns and maintenance requests',
   'Direct calls to the right person using your instructions',
 ]
@@ -99,7 +99,7 @@ export default function PropertyHero() {
             </p>
 
             <p className="mt-4 max-w-lg text-lg leading-relaxed text-gray-600">
-              Managing properties means handling calls from tenants, rental enquiries, maintenance requests and
+              Managing properties means handling calls from tenants, rental inquiries, maintenance requests and
               prospective renters. Our property management answering service helps you stay on top of every call
               without interrupting your daily work. We answer calls in your business name, collect important details
               and make sure messages reach the right person.
@@ -149,7 +149,7 @@ export default function PropertyHero() {
           <figure className="relative flex h-full flex-col overflow-hidden rounded-xl">
             <span className="relative block min-h-[22rem] flex-grow">
               <img
-                src="/images/office-receptionists.webp"
+                src="/images/real.jpeg"
                 alt="A live receptionist taking a tenant call for a property management team"
                 width={1200}
                 height={1200}
@@ -158,34 +158,10 @@ export default function PropertyHero() {
                 decoding="async"
                 className="absolute inset-0 h-full w-full object-cover"
               />
-              <span className="absolute right-4 top-4 rounded-lg bg-[#c9dfb0] px-4 py-2 text-sm font-bold leading-snug text-[#1a2e35] shadow-sm">
-                Answered in your
-                <br />
-                business name
-              </span>
+             
             </span>
 
-            <figcaption className="bg-[#1d4b37] px-6 py-5">
-              <span className="block rounded-lg bg-white px-5 py-4">
-                <span className="block text-[0.62rem] font-bold uppercase tracking-[0.16em] text-[#5f7a3a]">
-                  Example call summary
-                </span>
-                <span className="mt-1 block text-[1.15rem] font-extrabold text-[#1a2e35]">
-                  Tenant maintenance request
-                </span>
-                <span className="mt-3 grid grid-cols-[minmax(0,5.5rem)_minmax(0,1fr)] gap-x-4 gap-y-2 border-t border-gray-200 pt-3">
-                  {SUMMARY_ROWS.map((row) => (
-                    <span key={row.label} className="contents">
-                      <span className="text-base font-bold text-[#1a2e35]">{row.label}</span>
-                      <span className="text-base text-gray-600">{row.value}</span>
-                    </span>
-                  ))}
-                </span>
-                <span className="mt-3 inline-block rounded bg-[#eef2e6] px-3 py-1.5 text-sm font-semibold text-[#4f6630]">
-                  Awaiting acknowledgment
-                </span>
-              </span>
-            </figcaption>
+           
           </figure>
         </div>
       </div>

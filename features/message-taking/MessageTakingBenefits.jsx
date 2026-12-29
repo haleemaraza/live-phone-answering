@@ -48,7 +48,7 @@ export default function MessageTakingBenefits() {
         <div className="mt-8 grid grid-cols-1 items-stretch gap-7 lg:grid-cols-[minmax(0,0.85fr)_minmax(0,1.4fr)] lg:gap-10">
           <figure className="overflow-hidden rounded-xl">
             <img
-              src="/images/real-human-empathy-live-phone-answering-service.webp"
+              src="/images/h.jpeg"
               alt="A business owner working at a laptop without being interrupted by the phone"
               width={1200}
               height={1200}

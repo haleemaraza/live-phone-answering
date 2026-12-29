@@ -16,8 +16,8 @@ const STEPS = [
   {
     number: '03',
     icon: 'icon-check-search',
-    title: 'Identify the Right Enquiries',
-    body: 'We follow your guidelines to understand which enquiries need priority attention and which require a different response, so your team can focus on relevant sales opportunities.',
+    title: 'Identify the Right Inquiries',
+    body: 'We follow your guidelines to understand which inquiries need priority attention and which require a different response, so your team can focus on relevant sales opportunities.',
   },
   {
     number: '04',
@@ -27,7 +27,7 @@ const STEPS = [
   },
 ]
 
-const RULES = ['Intake questions tailored to your services', 'Service areas and coverage requirements', 'Priority leads and urgent enquiries', 'Approved transfer contacts and callback instructions']
+const RULES = ['Intake questions tailored to your services', 'Service areas and coverage requirements', 'Priority leads and urgent inquiries', 'Approved transfer contacts and callback instructions']
 
 export default function LeadCaptureHowItWorks() {
   return (
@@ -41,10 +41,10 @@ export default function LeadCaptureHowItWorks() {
           Answering Service Works
         </>
       }
-      intro="Every new enquiry is an opportunity to connect with a potential customer. We make sure callers are welcomed, their needs are understood, and their details reach your team."
+      intro="Every new inquiry is an opportunity to connect with a potential customer. We make sure callers are welcomed, their needs are understood, and their details reach your team."
       steps={STEPS}
       ctaLabel="Plan My Lead Capture Setup"
-      footnote="Tell us about your business, the enquiries you receive, and how you’d like us to handle them."
+      footnote="Tell us about your business, the inquiries you receive, and how you’d like us to handle them."
     >
       {/* Outlined rather than filled, so the bar reads as part of the dark band. */}
       <div className="mt-9 rounded-xl border border-[#8CA365]/50 px-6 py-5">
@@ -74,7 +74,7 @@ export default function LeadCaptureHowItWorks() {
           </div>
 
           <p className="text-base leading-relaxed text-white/70 lg:border-l lg:border-white/15 lg:pl-8">
-            If your team can&rsquo;t take a call, we&rsquo;ll make sure the enquiry is recorded and sent to the right person for follow-up.
+            If your team can&rsquo;t take a call, we&rsquo;ll make sure the inquiry is recorded and sent to the right person for follow-up.
           </p>
         </div>
       </div>

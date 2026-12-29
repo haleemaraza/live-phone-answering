@@ -4,7 +4,7 @@ const REASONS = [
   {
     icon: 'icon-sliders',
     title: 'A Call Plan for Your Property',
-    body: 'Agree your greeting, guest information and call types. Give reservation enquiries and guest requests a defined next step.',
+    body: 'Agree your greeting, guest information and call types. Give reservation inquiries and guest requests a defined next step.',
   },
   {
     icon: 'icon-calendar-check',
@@ -18,7 +18,7 @@ const REASONS = [
   },
   {
     icon: 'icon-doc-check',
-    title: 'Useful Call & Enquiry Records',
+    title: 'Useful Call & Inquiry Records',
     body: 'Receive the agreed caller details, reason for calling and action taken so your team can follow up with context.',
   },
   {
@@ -76,7 +76,7 @@ export default function HotelWhyChooseUs() {
               Your property. Your instructions. A clear next step.
             </span>
             <span className="mt-1 block text-lg text-[#a8c47d]">
-              Let&rsquo;s define how reservation enquiries and guest requests reach your team.
+              Let&rsquo;s define how reservation inquiries and guest requests reach your team.
             </span>
           </p>
 

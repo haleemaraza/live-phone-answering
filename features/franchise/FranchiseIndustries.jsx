@@ -12,20 +12,20 @@ const CATEGORIES = [
   {
     icon: 'icon-heart',
     title: 'Health & Wellbeing',
-    items: ['Fitness Clubs', 'Wellness Centres', 'Physiotherapy', 'Allied Health', 'Dental Practices', 'Home Care'],
-    typical: 'Membership enquiries, appointment requests and administrative messages.',
+    items: ['Fitness Clubs', 'Wellness Centers', 'Physiotherapy', 'Allied Health', 'Dental Practices', 'Home Care'],
+    typical: 'Membership inquiries, appointment requests and administrative messages.',
   },
   {
     icon: 'icon-gear',
     title: 'Automotive',
-    items: ['Repair Centres', 'Tyre & Tire Services', 'Vehicle Detailing', 'Car Wash', 'Vehicle Maintenance'],
+    items: ['Repair Centers', 'Tyre & Tire Services', 'Vehicle Detailing', 'Car Wash', 'Vehicle Maintenance'],
     typical: 'Booking requests, opening hours and service-team callbacks.',
   },
   {
     icon: 'icon-chats',
     title: 'Education & Family',
     items: ['Tutoring', 'Language Schools', "Children's Activities", 'Sports Coaching', 'Childcare Administration'],
-    typical: 'Programme enquiries, trial-session requests and parent callbacks.',
+    typical: 'Programme inquiries, trial-session requests and parent callbacks.',
   },
   {
     icon: 'icon-building',

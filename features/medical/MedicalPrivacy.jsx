@@ -6,7 +6,7 @@ const ITEMS = [
   {
     icon: 'icon-list-check',
     title: 'Agreed Intake Fields',
-    body: 'Different calls require different information. We agree on the questions receptionists should ask for new patient enquiries, existing patient messages and appointment requests. This helps your team receive relevant details without collecting unnecessary information.',
+    body: 'Different calls require different information. We agree on the questions receptionists should ask for new patient inquiries, existing patient messages and appointment requests. This helps your team receive relevant details without collecting unnecessary information.',
   },
   {
     icon: 'icon-id-card',
@@ -16,12 +16,12 @@ const ITEMS = [
   {
     icon: 'icon-user-clock',
     title: 'Access and Permissions',
-    body: 'We review the access needed for agreed call-handling tasks, including who can receive messages, view notifications and manage enquiries. This helps keep responsibilities clear and supports your existing procedures.',
+    body: 'We review the access needed for agreed call-handling tasks, including who can receive messages, view notifications and manage inquiries. This helps keep responsibilities clear and supports your existing procedures.',
   },
   {
     icon: 'icon-doc-reply',
     title: 'Approved Delivery Routes',
-    body: 'You decide who receives appointment requests, general enquiries and after-hours messages. We agree on approved delivery channels and the information each notification should include.',
+    body: 'You decide who receives appointment requests, general inquiries and after-hours messages. We agree on approved delivery channels and the information each notification should include.',
   },
   {
     icon: 'icon-calendar-clock',
@@ -34,8 +34,6 @@ const ITEMS = [
     body: 'We review the staff, hosting arrangements and third-party services involved in handling information. We also discuss relevant agreements and responsibilities so your practice understands the arrangements before launch.',
   },
 ]
-
-const PANEL_CHECKS = ['Agreed patient intake questions', 'Approved message recipients', 'Clearly defined responsibilities']
 
 export default function MedicalPrivacy() {
   return (
@@ -60,40 +58,17 @@ export default function MedicalPrivacy() {
         </div>
 
         <div className="mt-8 grid grid-cols-1 items-stretch gap-5 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.6fr)] lg:gap-7">
-          <div className="rounded-xl bg-[#1d4b37] p-7">
-            <span
-              className="icon-mask icon-doc-check [--icon-size:2.3rem] block text-[#a8c47d]"
-              aria-hidden="true"
-            ></span>
-            <p className="mt-6 text-[0.62rem] font-bold uppercase tracking-[0.16em] text-[#a8c47d]">
-              Built around your practice
-            </p>
-            <p className="mt-2 text-[1.5rem] font-extrabold leading-tight text-white">
-              Decide what we collect{' '}
-              <br />
-              and who receives it.
-            </p>
-            <p className="mt-3 text-base leading-relaxed text-white/70">
-              Set clear instructions for the information we collect, who receives each message and how different
-              enquiries should be handled.
-            </p>
-
-            <ul className="mt-5 list-none space-y-2.5">
-              {PANEL_CHECKS.map((check) => (
-                <li key={check} className="flex items-center gap-3">
-                  <span
-                    className="icon-mask icon-check [--icon-size:0.7rem] flex h-5 w-5 flex-shrink-0 items-center justify-center rounded-full bg-[#8CA365] text-white"
-                    aria-hidden="true"
-                  ></span>
-                  <span className="text-base text-white/85">{check}</span>
-                </li>
-              ))}
-            </ul>
-
-            <p className="mt-6 border-t border-white/15 pt-4 text-base text-white/60">
-              Review and approve your call handling process before setup.
-            </p>
-          </div>
+          <figure className="relative min-h-[20rem] overflow-hidden rounded-xl">
+            <img
+              src="/images/v.jpeg"
+              alt="A patient safety checklist and intake forms on a clipboard at a medical practice"
+              width={1024}
+              height={1024}
+              loading="lazy"
+              decoding="async"
+              className="absolute inset-0 h-full w-full rounded-xl object-cover object-center"
+            />
+          </figure>
 
           <ul className="grid list-none grid-cols-1 gap-x-7 gap-y-5 sm:grid-cols-2">
             {ITEMS.map((item) => (

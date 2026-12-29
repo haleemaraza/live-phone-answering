@@ -23,7 +23,7 @@ export const metadata = {
   // append would push it past where Google truncates.
   title: 'Medical Answering Service | Reliable Healthcare Call Support',
   description:
-    'Get reliable medical answering support for patient enquiries, appointment requests, messages, and after-hours calls. Keep your practice connected. Call now!',
+    'Get reliable medical answering support for patient inquiries, appointment requests, messages, and after-hours calls. Keep your practice connected. Call now!',
   alternates: { canonical: '/medical' },
   openGraph: {
     type: 'website',
@@ -34,7 +34,7 @@ export const metadata = {
     ],
     title: 'Medical Answering Service | Reliable Healthcare Call Support',
     description:
-      'Get reliable medical answering support for patient enquiries, appointment requests, messages, and after-hours calls. Keep your practice connected. Call now!',
+      'Get reliable medical answering support for patient inquiries, appointment requests, messages, and after-hours calls. Keep your practice connected. Call now!',
     url: '/medical',
   },
   twitter: {
@@ -42,7 +42,7 @@ export const metadata = {
     images: ['/images/Phone Answering Services.webp'],
     title: 'Medical Answering Service | Reliable Healthcare Call Support',
     description:
-      'Get reliable medical answering support for patient enquiries, appointment requests, messages, and after-hours calls. Keep your practice connected. Call now!',
+      'Get reliable medical answering support for patient inquiries, appointment requests, messages, and after-hours calls. Keep your practice connected. Call now!',
   },
 }
 
@@ -56,7 +56,7 @@ const pageSchema = [
     name: 'Medical Answering Service',
     serviceType: 'Medical call answering, appointment request handling and on-call routing',
     description:
-      'Live receptionists answer calls for healthcare practices, capturing patient enquiries, appointment requests and practice messages, then routing calls or delivering summaries using the instructions the practice has approved.',
+      'Live receptionists answer calls for healthcare practices, capturing patient inquiries, appointment requests and practice messages, then routing calls or delivering summaries using the instructions the practice has approved.',
     url: `${BASE_URL}/medical`,
     areaServed: { '@type': 'Country', name: 'United States' },
     provider: {

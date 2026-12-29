@@ -3,9 +3,15 @@
 <IfModule mod_rewrite.c>
     RewriteEngine On
 
-    # Force HTTPS
-    RewriteCond %{HTTPS} off
-    RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+    # One canonical home for every visitor: https://livephoneanswering.com
+    # Covers http, https, www and non-www. Both conditions are OR'd and the
+    # target is spelled out rather than reusing %{HTTP_HOST}, so a www request
+    # over http is fixed in a single 301 instead of two hops (http://www ->
+    # https://www -> https://). Must stay the first rule: everything below it
+    # assumes the request is already on the canonical scheme and host.
+    RewriteCond %{HTTPS} off [OR]
+    RewriteCond %{HTTP_HOST} ^www\. [NC]
+    RewriteRule ^ https://livephoneanswering.com%{REQUEST_URI} [L,R=301]
 
     # Renamed routes. These URLs were live before the rename, so they are
     # redirected rather than left to 404. They run before the generic rules

@@ -29,7 +29,7 @@ export default function LeadCaptureReceptionists() {
       <div className="site-container grid grid-cols-1 items-start gap-9 lg:grid-cols-[minmax(0,1fr)_minmax(0,0.75fr)] lg:gap-12">
         <div>
           <p className="icon-mask icon-headset [--icon-size:1rem] inline-flex items-center gap-2 bg-[#8CA365]/10 text-[#5f7a3a] rounded-full text-sm font-semibold px-4 py-1.5">
-            A human voice for new enquiries
+            A human voice for new inquiries
           </p>
 
           <h2

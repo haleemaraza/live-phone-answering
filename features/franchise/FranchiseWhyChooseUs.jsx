@@ -4,7 +4,7 @@ const REASONS = [
   {
     icon: 'icon-sliders',
     title: 'A Custom Call Plan for Your Franchise',
-    body: 'We configure approved greetings, qualifying questions and routing rules around your brand standards and branch locations. Every incoming customer call follows a structured path so enquiries always reach the exact person responsible.',
+    body: 'We configure approved greetings, qualifying questions and routing rules around your brand standards and branch locations. Every incoming customer call follows a structured path so inquiries always reach the exact person responsible.',
   },
   {
     icon: 'icon-phone-forward',
@@ -76,7 +76,7 @@ export default function FranchiseWhyChooseUs() {
               Your brand. Your locations. A clear handoff.
             </span>
             <span className="mt-1 block text-lg text-white/70">
-              Let&rsquo;s map out exactly how customer enquiries reach the right franchise team.
+              Let&rsquo;s map out exactly how customer inquiries reach the right franchise team.
             </span>
           </p>
 

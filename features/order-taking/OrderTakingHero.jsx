@@ -143,7 +143,7 @@ export default function OrderTakingHero() {
           <figure className="flex h-full flex-col overflow-hidden rounded-xl">
             <span className="relative block min-h-[22rem] flex-grow">
               <img
-                src="/images/office-receptionists.webp"
+                src="/images/dd.jpeg"
                 alt="A receptionist taking a phone order at a desk"
                 width={1200}
                 height={1200}
